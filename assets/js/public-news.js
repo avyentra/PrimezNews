@@ -2,7 +2,20 @@
 (function(){
  'use strict';
  const api=window.PrimezAPI,el=id=>document.getElementById(id),box=el('newsContent'),message=el('newsMessage');
- const id=new URLSearchParams(location.search).get('story')||document.documentElement?.dataset.storyId;const routeSlug=decodeURIComponent((location.pathname||'').split('/').filter(Boolean).at(-1)||'');let records=[],ads=[],refreshing=false,sequence=0;
+ const legacyStory=new URLSearchParams(location.search).get('story');
+ const fallback=document.documentElement?.dataset.newsFallback;
+ const missingPath=/^\/news\/([^/]+)\/?$/.exec(location.pathname.replace(/^\/PrimezNews(?=\/)/,''));
+ if(fallback&&(!missingPath||!/^[-a-z0-9%]+$/i.test(missingPath[1])))return;
+ if(legacyStory){
+  const robots=document.querySelector('meta[name="robots"]')||document.createElement('meta');
+  robots.name='robots';
+  robots.content='noindex,follow';
+  if(!robots.parentNode)document.head.append(robots);
+ }
+ const id=legacyStory||document.documentElement?.dataset.storyId;
+ let routeSlug=missingPath?.[1]||'';
+ try{routeSlug=decodeURIComponent(routeSlug);}catch{return;}
+ let records=[],ads=[],refreshing=false,loaded=false,sequence=0;
  const lang=()=>window.PrimezLanguage?.get()||'pa';
  const copy=(pa,hi,en)=>({pa,hi,en}[lang()]);
  const headline=s=>lang()==='en'?(s.en||s.title):(lang()==='pa'?s.pa||s.title:s.title)||s.en;
@@ -49,9 +62,33 @@
  let fontSize=18;function adjustFont(step){fontSize=Math.min(24,Math.max(16,fontSize+step));box.style.setProperty('--article-font',fontSize+'px');}
  function listing(){const staticHeading=document.querySelector('h1[style*="clip:rect"]');if(staticHeading&&!box.contains(staticHeading))staticHeading.remove();box.className='reader-news-list';box.append(node('h1',copy('ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ','ताज़ा खबरें','Latest news')));const grid=node('div',null,'reader-list-grid');for(const story of records){const card=node('article',null,'reader-list-card'),a=link((window.PrimezNewsURLs?window.PrimezNewsURLs.href({...story,cloudId:story.id}):'news/?story='+encodeURIComponent(story.id)));const img=image(story);img.loading='lazy';a.append(img,node('span',category(story),'reader-list-category'),node('h2',headline(story)));card.append(a,node('small',story.district+' · '+date(story)));grid.append(card);}box.append(grid);document.title=copy('ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ','ताज़ा खबरें','Latest news')+' | PrimezNews';}
  function related(){const host=el('readerRelated'),items=records.filter(s=>s.id!==id).slice(0,3);host.hidden=!items.length;host.replaceChildren();if(!items.length)return;host.append(node('h2',copy('ਹੋਰ ਖ਼ਬਰਾਂ','अन्य खबरें','More news')));items.forEach((s,i)=>{const a=link((window.PrimezNewsURLs?window.PrimezNewsURLs.href({...s,cloudId:s.id}):'news/?story='+encodeURIComponent(s.id)),null,'reader-related-link');const text=node('span');text.append(node('small',category(s)),node('strong',headline(s)));a.append(node('b',String(i+1).padStart(2,'0')),text);host.append(a);});}
- function render(){box.replaceChildren();message.textContent='';if(id||document.documentElement?.dataset.newsFallback){const story=records.find(s=>s.id===id||s.slug===routeSlug||s.slug_aliases?.includes(routeSlug));if(story&&window.PrimezNewsURLs&&(new URLSearchParams(location.search).has('story')||story.slug_aliases?.includes(routeSlug))&&story.slug){location.replace(window.PrimezNewsURLs.href({...story,cloudId:story.id}));return;}if(!story){message.textContent=copy('ਇਹ ਖ਼ਬਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।','यह खबर उपलब्ध नहीं है।','This story is unavailable, unpublished or not yet due.');return;}article(story);}else{listing();if(!records.length)message.textContent=copy('ਹਾਲੇ ਕੋਈ ਖ਼ਬਰ ਪ੍ਰਕਾਸ਼ਿਤ ਨਹੀਂ ਹੋਈ।','अभी कोई खबर प्रकाशित नहीं हुई है।','No stories have been published yet.');}related();renderAds();document.dispatchEvent(new CustomEvent('primez-reader-updated'));}
+ function render(){
+  if(!loaded)return;
+  const story=(id||fallback)&&records.find(s=>id?s.id===id:s.slug===routeSlug||s.slug_aliases?.includes(routeSlug));
+  if(!story&&fallback)return;
+  if(!story&&id&&!legacyStory&&box.querySelector('h1'))return;
+  if(story&&window.PrimezNewsURLs&&(legacyStory||story.slug_aliases?.includes(routeSlug))&&story.slug){
+   const destination=new URL(window.PrimezNewsURLs.href({...story,cloudId:story.id}),document.baseURI);
+   if(destination.href!==location.href){location.replace(destination.href);return;}
+  }
+  box.replaceChildren();
+  message.textContent='';
+  if(story){article(story);}
+  else if(legacyStory){
+   // GitHub Pages serves the legacy query through the listing's HTTP 200 route.
+   // Use a path outside the generated article slug grammar for a true 404.
+   location.replace(new URL('news/_unavailable/',document.baseURI).href);
+   return;
+  }else{
+   listing();
+   if(!records.length)message.textContent=copy('ਹਾਲੇ ਕੋਈ ਖ਼ਬਰ ਪ੍ਰਕਾਸ਼ਿਤ ਨਹੀਂ ਹੋਈ।','अभी कोई खबर प्रकाशित नहीं हुई है।','No stories have been published yet.');
+  }
+  related();
+  renderAds();
+  document.dispatchEvent(new CustomEvent('primez-reader-updated'));
+ }
  function renderAds(){for(const host of document.querySelectorAll('[data-reader-ad]')){const ad=ads.find(a=>a.slot===host.dataset.readerAd&&a.enabled);if(!ad||!api.safeUrl(ad.image))continue;const img=node('img');img.src=api.safeUrl(ad.image);img.alt=copy('ਇਸ਼ਤਿਹਾਰ','विज्ञापन','Advertisement');img.loading='lazy';host.replaceChildren();if(api.safeUrl(ad.href)){const a=link(api.safeUrl(ad.href));a.target='_blank';a.rel='sponsored noopener noreferrer';a.append(img);host.append(a);}else host.append(img);host.classList.add('reader-configured-ad');}}
- async function refresh(){if(refreshing)return;refreshing=true;const request=++sequence;try{if(!api?.configured)throw Error('Not configured');const rows=await api.publicStories();if(request!==sequence)return;records=Array.isArray(rows)?rows:[];const seed=window.PRIMEZ_SEED_STORIES?.find(s=>s.id===id);if(seed&&!records.some(s=>s.id===id))records.push({...seed,publish_at:seed.published,author:seed.source||'PrimezNews'});render();}catch{if(box.childNodes.length)return;message.textContent=copy('ਖ਼ਬਰਾਂ ਲੋਡ ਨਹੀਂ ਹੋਈਆਂ। ਕਿਰਪਾ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।','खबरें लोड नहीं हुईं। फिर कोशिश करें।','News could not be loaded. Please try again shortly.');}finally{refreshing=false;}}
+ async function refresh(){if(refreshing)return;refreshing=true;const request=++sequence;try{if(!api?.configured)throw Error('Not configured');const rows=await api.publicStories();if(request!==sequence)return;records=Array.isArray(rows)?rows:[];loaded=true;const seed=window.PRIMEZ_SEED_STORIES?.find(s=>s.id===id);if(seed&&!records.some(s=>s.id===id))records.push({...seed,publish_at:seed.published,author:seed.source||'PrimezNews'});render();}catch{if(box.childNodes.length)return;message.textContent=copy('ਖ਼ਬਰਾਂ ਲੋਡ ਨਹੀਂ ਹੋਈਆਂ। ਕਿਰਪਾ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।','खबरें लोड नहीं हुईं। फिर कोशिश करें।','News could not be loaded. Please try again shortly.');}finally{refreshing=false;}}
  window.PrimezReader={stories:()=>records,headline};document.addEventListener('primez-language-change',render);document.addEventListener('primez-saved-change',updateSave);
  if(api?.configured)(async()=>{try{const result=await api.db().from('advertisements').select('*').eq('enabled',true);if(result.error)throw result.error;ads=result.data||[];renderAds();}catch{/* Labelled sample placements remain until an enabled ad is configured. */}})();
  if(document.documentElement?.dataset.storyId && box.childNodes?.length)window.PrimezViews?.mount(box,id);
