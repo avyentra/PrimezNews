@@ -118,9 +118,19 @@
     const empty = document.getElementById('blogEmpty'); if (empty) empty.hidden = visible > 0;
   }
   if (chips.length) {
-    chips.forEach(c => c.addEventListener('click', () => { show(c.dataset.blogTag); try { history.replaceState(null, '', c.dataset.blogTag ? '#' + c.dataset.blogTag : location.pathname); } catch {} }));
-    const start = decodeURIComponent(location.hash.slice(1));
-    if (start && chips.some(c => c.dataset.blogTag === start)) show(start);
+    chips.forEach(c => c.addEventListener('click', () => {
+      const tag = c.dataset.blogTag;
+      show(tag);
+      const url = new URL(location.href);
+      url.hash = tag;
+      history.replaceState(null, '', url);
+    }));
+    function syncTopic() {
+      const tag = location.hash.slice(1);
+      show(chips.some(c => c.dataset.blogTag === tag) ? tag : '');
+    }
+    window.addEventListener('hashchange', syncTopic);
+    syncTopic();
   }
   document.querySelectorAll('.bl-copy').forEach(btn => btn.addEventListener('click', async () => {
     const url = btn.closest('.bl-share')?.dataset.url || location.href;

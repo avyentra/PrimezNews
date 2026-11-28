@@ -66,6 +66,7 @@
   if(!loaded)return;
   const story=(id||fallback)&&records.find(s=>id?s.id===id:s.slug===routeSlug||s.slug_aliases?.includes(routeSlug));
   if(!story&&fallback)return;
+  if(!id&&!records.length&&el('staticNewsList')?.childElementCount)return;
   if(!story&&id&&!legacyStory&&box.querySelector('h1'))return;
   if(story&&window.PrimezNewsURLs&&(legacyStory||story.slug_aliases?.includes(routeSlug))&&story.slug){
    const destination=new URL(window.PrimezNewsURLs.href({...story,cloudId:story.id}),document.baseURI);

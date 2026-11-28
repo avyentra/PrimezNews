@@ -122,10 +122,28 @@ def page(template,s,share_image=None):
     out=out.replace('<section id="newsContent" aria-label="ਖ਼ਬਰਾਂ"></section>','<section id="newsContent" class="reader-article" aria-label="ਖ਼ਬਰਾਂ">'+body+'</section>').replace('ਖ਼ਬਰਾਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ…','')
     return out.replace('<use href="#', '<use href="assets/images/reader-icons.svg#')
 
-def write_news_index(template):
-    """/news/ = the latest-news list (same page as news.html), so the browser never shows .html."""
-    page_html=template.replace('<head>','<head><base href="../">',1)
-    (ROOT/'news'/'index.html').write_text(page_html.replace('<use href="#', '<use href="assets/images/reader-icons.svg#'))
+def recovery_script_version(markup):
+    return re.sub(r'public-news\.js\?v=[^"]+', 'public-news.js?v=20261129-task18', markup)
+
+
+def write_news_index(template, rows):
+    """Render published news links before the live feed loads."""
+    links = ''.join(
+        f'<li><a href="news/{row["slug"]}/">{escape(row.get("pa") or row["title"])}</a></li>'
+        for row in rows
+    )
+    page_html = template.replace('<head>', '<head><base href="../">', 1)
+    page_html = re.sub(r'<h1 style="[^"]+">.*?</h1>', '', page_html, count=1)
+    page_html = page_html.replace('ਖ਼ਬਰਾਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ…', '', 1)
+    page_html = page_html.replace(
+        '<section id="newsContent" aria-label="ਖ਼ਬਰਾਂ"></section>',
+        '<section id="newsContent" class="reader-news-list" aria-label="ਖ਼ਬਰਾਂ">'
+        '<h1>ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ</h1><ul id="staticNewsList">' + links + '</ul></section>',
+        1,
+    )
+    (ROOT/'news'/'index.html').write_text(
+        recovery_script_version(page_html).replace('<use href="#', '<use href="assets/images/reader-icons.svg#')
+    )
 
 def write_home_headlines(rows):
     """Give readers real article links before the interactive homepage loads."""
@@ -215,8 +233,8 @@ def build():
     fallback=fallback.replace('<section id="newsContent" aria-label="ਖ਼ਬਰਾਂ"></section>', '<section id="newsContent" aria-label="ਖ਼ਬਰਾਂ"><h1>ਪੰਨਾ ਨਹੀਂ ਮਿਲਿਆ / Page not found</h1><p><a href="./">ਮੁੱਖ ਪੰਨਾ / Home</a> · <a href="news/">ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ / Latest news</a></p></section>')
     fallback=re.sub(r'<h1 style="[^"]+">.*?</h1>', '', fallback, count=1)
     fallback=re.sub(r'(<p id="newsMessage" role="status">).*?(</p>)', r'\1\2', fallback, count=1)
-    (ROOT/'404.html').write_text(fallback.replace('<use href="#', '<use href="assets/images/reader-icons.svg#'))
-    write_news_index(template)
+    (ROOT/'404.html').write_text(recovery_script_version(fallback).replace('<use href="#', '<use href="assets/images/reader-icons.svg#'))
+    write_news_index(template, rows)
     write_lead_preload(rows)
     # Only genuine public articles and established public pages enter the sitemap.
     # Clean URLs (no .html): GitHub Pages serves about-us.html at /about-us

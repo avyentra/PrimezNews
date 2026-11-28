@@ -164,10 +164,10 @@ def word_count(body):
     return n
 
 
-def toc_html(body):
+def toc_html(body, slug):
     items = [b['h2'] for b in body if 'h2' in b]
     if len(items) < 3: return ''
-    lis = ''.join(f'<li><a href="#s{i}">{L(h)}</a></li>' for i, h in enumerate(items, 1))
+    lis = ''.join(f'<li><a href="health-blog/{slug}/#s{i}">{L(h)}</a></li>' for i, h in enumerate(items, 1))
     return ('<nav class="bl-toc" aria-label="Contents"><details open><summary>' + L(T('ਇਸ ਲੇਖ ਵਿੱਚ', 'इस लेख में', 'In this article')) + f'</summary><ol>{lis}</ol></details></nav>')
 
 
@@ -224,10 +224,12 @@ def build():
         seen.add(p['slug']); image_path(p['image']); date.fromisoformat(p['date'])
         if p['tag'] not in tags: raise ValueError(f'Unknown tag {p["tag"]} in {p["slug"]}')
     head, pre, post_html = shell()
+    head = head.replace('topic-page.js?v=20261120k', 'topic-page.js?v=20261129-task18')
     OUT.mkdir(exist_ok=True)
 
     # ---- list page ----
     lead, rest = (posts[0] if posts else None), posts[1:]
+    active_tags = {key: value for key, value in tags.items() if any(p['tag'] == key for p in posts)}
     chips = f'<button type="button" class="hb-chip active" data-blog-tag="" aria-pressed="true">{L(T("ਸਭ", "सभी", "All"))}</button>' + ''.join(
         f'<button type="button" class="hb-chip" data-blog-tag="{e(k)}" aria-pressed="false">{L(v)}</button>' for k, v in tags.items() if any(p['tag'] == k for p in posts))
     list_main = (
@@ -244,7 +246,7 @@ def build():
         '<h2 class="bl-sec">' + L(T('ਹੋਰ ਲੇਖ', 'और लेख', 'More articles')) + '</h2>'
         '<div class="bl-grid" id="blogGrid">' + ''.join(card(p, tags) for p in rest) + '</div>'
         '<p class="bl-empty" id="blogEmpty" hidden>' + L(T('ਇਸ ਵਿਸ਼ੇ ’ਤੇ ਲੇਖ ਜਲਦੀ ਆਉਣਗੇ।', 'इस विषय पर लेख जल्द आएँगे।', 'Articles on this topic are coming soon.')) + '</p>'
-        + AD_WIDE + '</div>' + side(tags) + '</div></main>')
+        + AD_WIDE + '</div>' + side(active_tags) + '</div></main>')
     list_title = 'Health & Beauty Blog | ਸਿਹਤ ਤੇ ਸੁੰਦਰਤਾ ਬਲੌਗ — PrimezNews'
     list_desc = 'Simple health, fitness, diet, mental-health and beauty articles from PrimezNews in Punjabi, Hindi and English.'
     ld = {'@context': 'https://schema.org', '@type': 'Blog', 'name': 'PrimezNews Health & Beauty Blog', 'url': f'{SITE}/health-blog/', 'inLanguage': ['pa', 'hi', 'en'],
@@ -277,12 +279,12 @@ def build():
             '<div class="bl-byline"><span class="bl-avatar" aria-hidden="true">PN</span><span><b>' + L(p['author']) + '</b><small>' + L(nice_date(p['date'])) + f' · {p["minutes"]} ' + L(T('ਮਿੰਟ ਪੜ੍ਹੋ', 'मिनट पढ़ें', 'min read')) + '</small></span></div>'
             f'<figure class="bl-figure"><img src="{image_path(p["image"])}" alt="" width="1200" height="675" fetchpriority="high" decoding="async"></figure>'
             '<section class="bl-points"><h2>' + L(T('ਮੁੱਖ ਗੱਲਾਂ', 'मुख्य बातें', 'Key points')) + f'</h2><ul>{points}</ul></section>'
-            + toc_html(p['body']) +
+            + toc_html(p['body'], p['slug']) +
             '<div class="bl-body">' + body_html(p['body']) + '</div>'
             + faq_html(p) +
             f'<p class="topic-note">{L(DISCLAIMER)}</p>' + author_box(p) + share + AD_WIDE +
             '<section class="bl-related"><h2 class="topic-section-title">' + L(T('ਹੋਰ ਪੜ੍ਹੋ', 'और पढ़ें', 'Read more')) + '</h2><div class="bl-grid">' + ''.join(card(q, tags) for q in related) + '</div></section>'
-            '</article>' + side(tags) + '</div></main>')
+            '</article>' + side(active_tags) + '</div></main>')
         ld = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': p['title']['en'], 'description': p['excerpt']['en'],
               'image': share_url, 'url': url, 'datePublished': p['date'], 'inLanguage': ['pa', 'hi', 'en'],
               'author': {'@type': 'Organization', 'name': 'PrimezNews', 'url': f'{SITE}/about-us'}, 'publisher': {'@type': 'Organization', 'name': 'PrimezNews', 'logo': {'@type': 'ImageObject', 'url': f'{SITE}/assets/images/primznews-logo-new.webp'}},

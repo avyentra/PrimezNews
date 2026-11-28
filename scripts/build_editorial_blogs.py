@@ -146,7 +146,7 @@ def listing(root, rows):
         if not articles:
             continue
         anchor = category_id(category)
-        links.append(f'<a href="#{anchor}">{escape(category)}</a>')
+        links.append(f'<a href="/blogs/#{anchor}">{escape(category)}</a>')
         archive = ('<a class="blog-archive-link" href="/health-blog/">View archive →</a>'
                    if category == 'Health & Beauty' else '')
         sections.append(f'<section id="{anchor}"><div class="blog-section-heading">'
