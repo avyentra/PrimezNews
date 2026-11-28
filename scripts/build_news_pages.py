@@ -68,6 +68,24 @@ def article_author(story):
     return {'@type': kind, 'name': byline}
 
 
+PUNJABI_META_DESCRIPTIONS = {
+    'punjab-reports-distribution-over-2-07-lakh-quintals-subsidised': 'ਖੇਤੀਬਾੜੀ ਮੰਤਰੀ ਦੇ ਹਵਾਲੇ ਨਾਲ ਰਿਪੋਰਟ ਮੁਤਾਬਕ ਪੰਜਾਬ ਵਿੱਚ 2.07 ਲੱਖ ਕੁਇੰਟਲ ਤੋਂ ਵੱਧ ਸਬਸਿਡੀ ਵਾਲਾ ਕਣਕ ਦਾ ਬੀਜ ਵੰਡਿਆ ਗਿਆ।',
+    'jalandhar-hosts-state-school-kurash-martial-arts-competitions': 'ਜਲੰਧਰ ਵਿੱਚ ਕਰਵਾਏ ਗਏ ਸੂਬਾ ਪੱਧਰੀ ਸਕੂਲ ਕੁਰਾਸ਼ ਮੁਕਾਬਲਿਆਂ ਅਤੇ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਭਾਗੀਦਾਰੀ ਬਾਰੇ ਪੜ੍ਹੋ।',
+    'sgpc-plans-15-programmes-guru-ravidas-s-650th-birth': 'ਸ੍ਰੀ ਗੁਰੂ ਰਵਿਦਾਸ ਜੀ ਦੇ 650ਵੇਂ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਨੂੰ ਸਮਰਪਿਤ ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਵੱਲੋਂ ਉਲੀਕੇ 15 ਸਮਾਗਮਾਂ ਬਾਰੇ ਜਾਣੋ।',
+    'punjab-plans-over-56-000-school-computers-by-december': 'ਪੰਜਾਬ ਦੇ ਸਰਕਾਰੀ ਸਕੂਲਾਂ ਵਿੱਚ ਦਸੰਬਰ ਤੱਕ 56 ਹਜ਼ਾਰ ਤੋਂ ਵੱਧ ਕੰਪਿਊਟਰ ਉਪਲਬਧ ਕਰਵਾਉਣ ਦੀ ਯੋਜਨਾ ਬਾਰੇ ਪੜ੍ਹੋ।',
+    'mea-says-national-policy-will-guide-clearance-mann-s': 'ਵਿਦੇਸ਼ ਮੰਤਰਾਲੇ ਮੁਤਾਬਕ ਭਗਵੰਤ ਮਾਨ ਦੇ ਵਿਦੇਸ਼ ਦੌਰੇ ਦੀ ਮਨਜ਼ੂਰੀ ਬਾਰੇ ਫ਼ੈਸਲਾ ਕੌਮੀ ਨੀਤੀ ਅਨੁਸਾਰ ਹੋਵੇਗਾ।',
+    'jalandhar-s-12th-yuvaa-rang-utsav-begins-november-14': 'ਜਲੰਧਰ ਵਿੱਚ 14 ਨਵੰਬਰ ਤੋਂ ਸ਼ੁਰੂ ਹੋਏ 12ਵੇਂ ਯੁਵਾ ਰੰਗ ਉਤਸਵ ਅਤੇ ਇਸ ਦੇ ਰੰਗਮੰਚ ਪ੍ਰੋਗਰਾਮ ਬਾਰੇ ਪੜ੍ਹੋ।',
+    'jalandhar-literature-festival-focus-women-writers-november-29': '29 ਨਵੰਬਰ ਨੂੰ ਜਲੰਧਰ ਵਿੱਚ ਹੋਣ ਵਾਲੇ ਸਾਹਿਤ ਉਤਸਵ ਵਿੱਚ ਮਹਿਲਾ ਲੇਖਿਕਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਰਚਨਾਵਾਂ ਉੱਤੇ ਕੇਂਦਰਿਤ ਚਰਚਾ ਬਾਰੇ ਜਾਣੋ।',
+    'machine-tipper-seized-alleged-illegal-mining-case-rasulpur': 'ਰਸੂਲਪੁਰ ਵਿੱਚ ਕਥਿਤ ਗ਼ੈਰਕਾਨੂੰਨੀ ਖਣਨ ਦੇ ਮਾਮਲੇ ਵਿੱਚ ਮਸ਼ੀਨ ਅਤੇ ਟਿੱਪਰ ਜ਼ਬਤ ਕਰਨ ਦੀ ਕਾਰਵਾਈ ਬਾਰੇ ਪੜ੍ਹੋ।',
+    'nhm-staff-protest-ludhiana-ahead-november-17-meeting': '17 ਨਵੰਬਰ ਦੀ ਮੀਟਿੰਗ ਤੋਂ ਪਹਿਲਾਂ ਲੁਧਿਆਣਾ ਵਿੱਚ ਕੌਮੀ ਸਿਹਤ ਮਿਸ਼ਨ ਦੇ ਮੁਲਾਜ਼ਮਾਂ ਦੇ ਪ੍ਰਦਰਸ਼ਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਮੰਗਾਂ ਬਾਰੇ ਪੜ੍ਹੋ।',
+    'punjab-recorded-515-farm-fires-november-11-report': 'ਰਿਪੋਰਟ ਮੁਤਾਬਕ 11 ਨਵੰਬਰ ਨੂੰ ਪੰਜਾਬ ਵਿੱਚ ਪਰਾਲੀ ਸਾੜਨ ਦੀਆਂ 515 ਘਟਨਾਵਾਂ ਦਰਜ ਹੋਈਆਂ। ਸੂਬੇ ਦੇ ਅੰਕੜਿਆਂ ਬਾਰੇ ਪੜ੍ਹੋ।',
+    'abohar-paddy-procurement-protest-leads-case-over-highway-blockade': 'ਅਬੋਹਰ ਵਿੱਚ ਝੋਨੇ ਦੀ ਖ਼ਰੀਦ ਨੂੰ ਲੈ ਕੇ ਹੋਏ ਧਰਨੇ ਦੌਰਾਨ ਹਾਈਵੇ ਜਾਮ ਕਰਨ ਦੇ ਮਾਮਲੇ ਵਿੱਚ ਪੁਲਿਸ ਕਾਰਵਾਈ ਬਾਰੇ ਪੜ੍ਹੋ।',
+    'amritsar-revisits-maharaja-ranjit-singh-s-legacy-through-books': 'ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਰਾਮ ਬਾਗ ਵਿੱਚ ਵਿਦਿਆਰਥੀਆਂ ਅਤੇ ਇਤਿਹਾਸ ਪ੍ਰੇਮੀਆਂ ਨੇ ਕਲਾ ਤੇ ਪੁਸਤਕਾਂ ਰਾਹੀਂ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਵਿਰਾਸਤ ਬਾਰੇ ਵਿਚਾਰ ਕੀਤਾ।',
+    'ed-arrests-former-adc-mining-businessman-laundering-case-report': 'ਰਿਪੋਰਟ ਮੁਤਾਬਕ ਈਡੀ ਨੇ ਮਨੀ ਲਾਂਡਰਿੰਗ ਮਾਮਲੇ ਵਿੱਚ ਪਠਾਨਕੋਟ ਦੇ ਸਾਬਕਾ ਏਡੀਸੀ ਕੁਲਦੀਪ ਸਿੰਘ ਅਤੇ ਖਣਨ ਕਾਰੋਬਾਰ ਨਾਲ ਜੁੜੇ ਨਿਪੁਣ ਮਹਾਜਨ ਨੂੰ ਗ੍ਰਿਫ਼ਤਾਰ ਕੀਤਾ।',
+    'punjab-terminates-253-master-cadre-teachers-after-revised-merit': 'ਰਿਪੋਰਟ ਮੁਤਾਬਕ ਅਦਾਲਤੀ ਹੁਕਮਾਂ ਅਧੀਨ ਵਿਸ਼ਾਵਾਰ ਮੈਰਿਟ ਸੂਚੀਆਂ ਸੋਧਣ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਸਿੱਖਿਆ ਵਿਭਾਗ ਨੇ 253 ਮਾਸਟਰ ਕਾਡਰ ਅਧਿਆਪਕਾਂ ਦੀਆਂ ਸੇਵਾਵਾਂ ਖ਼ਤਮ ਕੀਤੀਆਂ।',
+}
+
+
 def page(template,s,share_image=None):
     # The listing's visually hidden heading must not duplicate the article headline.
     template = re.sub(r'<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect\(0 0 0 0\);white-space:nowrap">ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ — PrimezNews</h1>', '', template, count=1)
@@ -77,6 +95,7 @@ def page(template,s,share_image=None):
     summary = ' '.join((s.get('summary') or '').split())
     excerpt = ' '.join((s.get('body') or '').split())
     desc = (excerpt if excerpt and summary.strip('* ') in ('', title.strip('* ')) else summary) or title
+    desc = PUNJABI_META_DESCRIPTIONS.get(s['slug'], desc)
     if len(desc) > 200:
         desc = desc[:200].rsplit(' ', 1)[0] + '…'
     metadata='<link rel="canonical" href="'+url+'">'
