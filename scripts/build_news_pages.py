@@ -56,6 +56,18 @@ def paragraph_html(text):
     return '<p>' + escape(text) + '</p>'
 
 
+ORGANIZATION_BYLINES = {
+    'news desk', 'primeznews desk', 'primeznews', 'the tribune',
+    'punjabi tribune', 'punjab news express',
+}
+
+def article_author(story):
+    byline = (story.get('author') or story.get('source') or 'PrimezNews').strip() or 'PrimezNews'
+    byline = re.sub(r'^RSS Desk.*$', 'PrimezNews Desk', byline, flags=re.I)
+    kind = 'Organization' if byline.casefold() in ORGANIZATION_BYLINES else 'Person'
+    return {'@type': kind, 'name': byline}
+
+
 def page(template,s,share_image=None):
     # The listing's visually hidden heading must not duplicate the article headline.
     template = re.sub(r'<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect\(0 0 0 0\);white-space:nowrap">ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ — PrimezNews</h1>', '', template, count=1)
@@ -70,7 +82,8 @@ def page(template,s,share_image=None):
     metadata='<link rel="canonical" href="'+url+'">'
     for key,value in [('og:type','article'),('og:title',title),('og:description',desc),('og:url',url),('og:image',share_image),('og:image:secure_url',share_image),('og:image:type','image/jpeg'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt',title),('og:locale','pa_IN'),('og:site_name','PrimezNews'),('twitter:card','summary_large_image'),('twitter:title',title),('twitter:description',desc),('twitter:image',share_image),('twitter:image:alt',title)]:
         metadata+='<meta '+('name' if key.startswith('twitter:') else 'property')+'="'+key+'" content="'+escape(value)+'">'
-    data={'@context':'https://schema.org','@type':'NewsArticle','headline':title,'description':desc,'url':url,'mainEntityOfPage':url,'image':[share_image],'datePublished':s.get('publish_at') or s.get('published'),'dateModified':s.get('updated_at') or s.get('publish_at') or s.get('published'),'author':{'@type':'Person','name':s.get('author') or s.get('source') or 'PrimezNews Editorial Desk'},'publisher':{'@type':'NewsMediaOrganization','name':'PrimezNews','url':BASE,'logo':{'@type':'ImageObject','url':BASE+'assets/images/primznews-logo-new.webp'}},'inLanguage':'pa'}
+    author = article_author(s)
+    data={'@context':'https://schema.org','@type':'NewsArticle','headline':title,'description':desc,'url':url,'mainEntityOfPage':url,'image':[share_image],'datePublished':s.get('publish_at') or s.get('published'),'dateModified':s.get('updated_at') or s.get('publish_at') or s.get('published'),'author':author,'publisher':{'@type':'NewsMediaOrganization','name':'PrimezNews','url':BASE,'logo':{'@type':'ImageObject','url':BASE+'assets/images/primznews-logo-new.webp'}},'inLanguage':'pa'}
     metadata+='<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':[data,{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'PrimezNews','item':BASE},{'@type':'ListItem','position':2,'name':'News','item':BASE+'news/'},{'@type':'ListItem','position':3,'name':title,'item':url}]}]},ensure_ascii=False).replace('<','\\u003c')+'</script>'
     template=re.sub(r'<link rel="canonical"[^>]*>|<meta (?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>','',template)
     template=template.replace('<meta charset="utf-8">','')
@@ -81,7 +94,7 @@ def page(template,s,share_image=None):
     if summary.strip('* ')!=title.strip('* '):body+='<p class="reader-deck">'+escape(s.get('summary',''))+'</p>'
     body+='</header>'
     body+='<figure class="reader-figure"><img class="reader-hero-image" fetchpriority="high" decoding="async" src="'+escape(photo)+'" alt="'+escape(title)+'"></figure>'
-    body+='<p class="reader-meta">'+escape(re.sub(r'^RSS Desk.*$','PrimezNews Desk',s.get('author') or s.get('source') or 'PrimezNews',flags=re.I))+(' · '+escape(s['district']) if s.get('district') and s['district'] != 'District unconfirmed' else '')+' · '+escape(nice_date(s.get('publish_at') or s.get('published')))+'</p><div class="reader-body">'
+    body+='<p class="reader-meta">'+escape(author['name'])+(' · '+escape(s['district']) if s.get('district') and s['district'] != 'District unconfirmed' else '')+' · '+escape(nice_date(s.get('publish_at') or s.get('published')))+'</p><div class="reader-body">'
     body+=''.join(paragraph_html(p) for p in s.get('body','').split('\n\n') if p.strip())+'</div>'
     source_url = s.get('source_url') or s.get('sourceUrl')
     source_name = s.get('source_name') or s.get('source') or 'Source report'
