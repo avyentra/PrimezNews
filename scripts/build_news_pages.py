@@ -227,6 +227,7 @@ def build():
     (ROOT/'assets/js/news-routes.js').write_text('window.PRIMEZ_NEWS_ROUTES='+json.dumps(routes,ensure_ascii=False,separators=(',',':'))+';\nwindow.PRIMEZ_PUBLIC_BASE='+json.dumps(BASE)+';\n')
     fallback_template=re.sub(r'<script>\(function\(l\).*?</script>', '', template, count=1)
     fallback_template=re.sub(r'<meta name="robots"[^>]*>','',fallback_template)
+    fallback_template=re.sub(r'<script\b[^>]*\bsrc="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js[^"]*"[^>]*></script>','',fallback_template)
     fallback=fallback_template.replace('<html lang="pa">','<html lang="pa" data-news-fallback="true">').replace('<head>','<head><base href="/"><script>if(location.hostname==="avyentra.github.io")document.querySelector("base").href="/PrimezNews/";</script><meta name="robots" content="noindex">')
     fallback=re.sub(r'<link rel="canonical"[^>]*>', '', fallback)
     fallback=re.sub(r'<title>.*?</title>', '<title>Page not found | PrimezNews</title>', fallback, count=1)
