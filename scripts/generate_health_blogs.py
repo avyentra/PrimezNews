@@ -254,7 +254,7 @@ def _rotate_model():
     log(f"[INFO] Switching Gemini model -> {nxt} (quota is per model)")
 
 
-def call_json(prompt, max_tokens, state):
+def call_json_with_retries(prompt, max_tokens, state):
     """Gemini call with spacing, waits on 429/503 (per-minute limits) and model rotation (daily limits)."""
     gap = 12  # seconds between calls: keeps tokens-per-minute under the free-tier limit
     wait_left = gap - (time.time() - state["last_call"]) if state.get("last_call") else 0
@@ -289,6 +289,19 @@ def call_json(prompt, max_tokens, state):
                 continue
             raise
     raise QuotaExhausted("Gemini kept failing after several waits")
+
+
+def call_json(prompt, max_tokens, state):
+    try:
+        return call_json_with_retries(prompt, max_tokens, state)
+    except QuotaExhausted:
+        backup = os.environ.get("BLOG_BACKUP_API_KEY")
+        if not backup or backup == (state.get("api_key") or os.environ["GEMINI_API_KEY"]):
+            raise
+        log("[INFO] Retrying the current article step with the backup Gemini key.")
+        state["api_key"] = backup
+        rss._DEAD_MODELS.clear()
+        return call_json_with_retries(prompt, max_tokens, state)
 
 
 def clean_body(body):
@@ -387,14 +400,7 @@ def generate_slot(day, slot):
     titles.extend(item["title"]["en"] for item in load(DATA, {"posts":[]})["posts"])
     keywords = COMMERCIAL_KEYWORDS[tag]
     keyword = keywords[(index // len(topics)) % len(keywords)]
-    try:
-        post, words = generate_post(topic, titles, {}, 800, keyword, [])
-    except QuotaExhausted:
-        backup = os.environ.get("BLOG_BACKUP_API_KEY")
-        if not backup or backup == os.environ.get("GEMINI_API_KEY"):
-            raise
-        log("[INFO] Retrying this blog slot with the backup Gemini quota.")
-        post, words = generate_post(topic, titles, {"api_key": backup}, 800, keyword, [])
+    post, words = generate_post(topic, titles, {}, 800, keyword, [])
     if any(norm(t) == norm(post["title"]["en"]) for t in titles):
         raise ValueError("Gemini repeated an existing title")
     post.update(slug=post["slug"][:62].rstrip("-") + "-" + slot_id, image=topic["images"][0],

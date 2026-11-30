@@ -32,10 +32,15 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_BLOGS || secrets.GEMINI_API_KEY }}
           BLOG_BACKUP_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BLOG_SLOT: ${{ inputs.slot }}
+          BLOG_CRON: ${{ github.event.schedule }}
         run: |
           if [ -z "$BLOG_SLOT" ]; then
             now=$(TZ=Asia/Kolkata date +%H%M)
-            if [[ "$now" < "1010" ]]; then
+            if [[ "$BLOG_CRON" == "40 4 * * *" ]]; then
+              export BLOG_SLOT=morning
+            elif [[ "$BLOG_CRON" == "40 10 * * *" ]]; then
+              export BLOG_SLOT=evening
+            elif [[ "$now" < "1010" ]]; then
               export BLOG_DAY=$(TZ=Asia/Kolkata date -d yesterday +%F) BLOG_SLOT=evening
             elif [[ "$now" < "1610" ]]; then export BLOG_SLOT=morning; else export BLOG_SLOT=evening; fi
           fi
