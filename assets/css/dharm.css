@@ -72,3 +72,32 @@
  .dharm-page .pn-compact .pn-langs {grid-row:3;grid-column:2}
  .dharm-page .pn-footgrid {grid-template-columns:1fr}
 }
+
+.dharm-tile:not([hidden]) {display:flex;flex-direction:column}
+.dharm-tile > div {display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.dharm-tile img.dharm-mantra-art {object-position:center 28%}
+.dharm-read {align-self:flex-end;margin-top:auto;padding:4px 11px;border:1px solid #a57932;border-radius:7px;color:#744907;font-weight:700}
+.dharm-tile:hover .dharm-read,.dharm-tile:focus-visible .dharm-read {background:#865508;color:white}
+
+.hanuman-reader {width:min(1024px,calc(100% - 32px))}
+.hanuman-reader > a {color:#674007;font-weight:700;text-underline-offset:3px}
+.hanuman-reader article {padding:0;border:0;background:none}
+.hanuman-hero {display:grid;grid-template-columns:1fr 1.1fr;align-items:stretch;overflow:hidden;border-radius:14px;border:1px solid #e2ccaa;background:#f7e9ce}
+.hanuman-hero > div {align-self:center;padding:clamp(18px,4vw,48px)}
+.hanuman-reader .hanuman-hero h1 {font-size:clamp(30px,5vw,58px);margin:0}
+.hanuman-hero p {margin:12px 0 0;padding-top:10px;border-top:1px solid #b88843}
+.hanuman-hero img {display:block;width:100%;height:100%;min-height:220px;object-fit:cover;object-position:center}
+.hanuman-jumps {display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin:10px 0}
+.hanuman-jumps a {display:inline-flex;align-items:center;min-height:44px;padding:4px 8px;color:#744907;font-weight:700;text-underline-offset:4px}
+.hanuman-paper {padding:clamp(16px,4vw,44px);border:1px solid #e2ccaa;border-radius:14px;background:#fffdfa}
+.hanuman-paper section + section {margin-top:44px}
+.hanuman-paper h2 {display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,20px);margin:0 0 20px;text-align:center;font-size:clamp(20px,3vw,30px);scroll-margin-top:24px}
+.hanuman-paper h2::before,.hanuman-paper h2::after {content:"";flex:1;max-width:110px;height:1px;background:#b88843}
+.hanuman-paper .dharm-verses {margin-bottom:22px}
+.hanuman-context {max-width:68ch;margin-inline:auto}
+@media(max-width:580px) {
+ .hanuman-hero {grid-template-columns:1fr}
+ .hanuman-hero img {height:auto;min-height:0;aspect-ratio:2.45}
+ .hanuman-jumps {gap:0 7px}
+ .hanuman-jumps a {padding-inline:5px}
+}
