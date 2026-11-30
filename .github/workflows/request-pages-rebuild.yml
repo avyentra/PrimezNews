@@ -1,0 +1,23 @@
+name: Request PrimezNews Pages rebuild
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/request-pages-rebuild.yml'
+permissions:
+  contents: read
+  pages: write
+concurrency:
+  group: primeznews-pages-rebuild
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Request a GitHub Pages build
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" --jq '{status, url}'
+      - name: Read latest Pages build status
+        run: gh api "repos/${GITHUB_REPOSITORY}/pages/builds/latest" --jq '{status, commit, error}'
