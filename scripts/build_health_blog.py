@@ -234,6 +234,34 @@ def side(tags, current=None):
             f'</aside>')
 
 
+def list_archive(posts, tags):
+    order = ['health-news','beauty','fitness','diet','mind','skin-care']
+    icons = {'health-news':'♡','beauty':'✿','fitness':'↔','diet':'◉','mind':'◎','skin-care':'✧'}
+    active = sorted((k for k in tags if any(p['tag']==k for p in posts)), key=lambda k: order.index(k) if k in order else 99)
+    def chip(k, label):
+        on = ' active' if not k else ''
+        pressed = 'false' if k else 'true'
+        return f'<button type="button" class="hb-chip{on}" data-list-tag="{e(k)}" aria-pressed="{pressed}"><span class="blog-list-icon" aria-hidden="true">{icons.get(k, "•" if k else "")}</span>{label}</button>'
+    def topic(k):
+        return f'<a class="blog-list-topic" href="#{e(k)}"><span aria-hidden="true">{icons.get(k,"•")}</span><b>{L(tags[k])}</b><i aria-hidden="true">›</i></a>'
+    def archive_card(p, featured=False):
+        html_card = card(p,tags,'bl-card bl-featured' if featured else 'bl-card')
+        if featured:
+            html_card = html_card.replace('loading="lazy"','fetchpriority="high"',1)
+            html_card = html_card.replace('</span><span class="bl-card-body">','<span class="blog-list-feature-label">'+L(T('ਖ਼ਾਸ ਲੇਖ','विशेष लेख','Featured'))+'</span></span><span class="bl-card-body">',1)
+            html_card = html_card.removesuffix('</span></a>')+'<span class="blog-list-read">'+L(T('ਪੂਰਾ ਪੜ੍ਹੋ →','पूरा पढ़ें →','Read article →'))+'</span></span></a>'
+        return html_card
+    def pick(p):
+        return f'<a class="blog-list-pick" href="health-blog/{p["slug"]}/"><img src="{image_path(p["image"])}" alt="" width="160" height="110" loading="lazy" decoding="async"><span><b>{L(p["title"])}</b><small>{p["minutes"]} {L(T("ਮਿੰਟ ਪੜ੍ਹੋ","मिनट पढ़ें","min read"))}</small></span></a>'
+    template = (ROOT/'scripts/blog-list-layout.html').read_text()
+    return (template.replace('@@CHIPS@@',chip('',L(T('ਸਾਰੇ ਲੇਖ','सभी लेख','All articles')))+''.join(chip(k,L(tags[k])) for k in active))
+        .replace('@@FEATURE@@',archive_card(posts[0],True) if posts else '')
+        .replace('@@CARDS@@',''.join(archive_card(p) for p in posts[1:]))
+        .replace('@@TOPICS@@',''.join(topic(k) for k in active))
+        .replace('@@PICKS@@',''.join(pick(p) for p in posts[1:4]))
+        .replace('@@AD@@',AD_WIDE))
+
+
 def build():
     data = json.loads(DATA.read_text())
     tags = data['tags']
@@ -251,30 +279,14 @@ def build():
     # ---- list page ----
     lead, rest = (posts[0] if posts else None), posts[1:]
     active_tags = {key: value for key, value in tags.items() if any(p['tag'] == key for p in posts)}
-    chips = f'<button type="button" class="hb-chip active" data-blog-tag="" aria-pressed="true">{L(T("ਸਭ", "सभी", "All"))}</button>' + ''.join(
-        f'<button type="button" class="hb-chip" data-blog-tag="{e(k)}" aria-pressed="false">{L(v)}</button>' for k, v in tags.items() if any(p['tag'] == k for p in posts))
-    list_main = (
-        '<main class="topic hb bl">'
-        '<nav class="bl-crumbs" aria-label="Breadcrumb"><a href="./">' + L(T('ਮੁੱਖ ਪੰਨਾ', 'मुख्य पृष्ठ', 'Home')) + '</a> / <a href="health-beauty">' + L(T('ਸਿਹਤ ਤੇ ਸੁੰਦਰਤਾ', 'स्वास्थ्य व सौंदर्य', 'Health & Beauty')) + '</a> / <span>' + L(T('ਬਲੌਗ', 'ब्लॉग', 'Blog')) + '</span></nav>'
-        '<section class="bl-hero"><span class="hb-kicker">PrimezNews · ' + L(T('ਸਿਹਤ ਬਲੌਗ', 'हेल्थ ब्लॉग', 'Health blog')) + '</span>'
-        '<h1>' + L(T('ਸਿਹਤ ਤੇ ਸੁੰਦਰਤਾ ਬਲੌਗ', 'स्वास्थ्य व सौंदर्य ब्लॉग', 'Health & Beauty Blog')) + '</h1>'
-        '<p>' + L(T('ਤੰਦਰੁਸਤੀ, ਖੁਰਾਕ, ਮਨ ਦੀ ਸਿਹਤ ਅਤੇ ਸੁੰਦਰਤਾ ਬਾਰੇ ਆਸਾਨ ਭਾਸ਼ਾ ਵਿੱਚ ਲੇਖ — ਪੰਜਾਬੀ, ਹਿੰਦੀ ਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ।', 'सेहत, आहार, मानसिक स्वास्थ्य और सौंदर्य पर आसान भाषा में लेख — पंजाबी, हिंदी व अंग्रेज़ी में।', 'Easy reads on fitness, food, mental health and beauty — in Punjabi, Hindi and English.')) + '</p>'
-        f'<ul class="bl-stats"><li><b>{len(posts)}</b><span>' + L(T('ਲੇਖ', 'लेख', 'Articles')) + f'</span></li><li><b>{len({p["tag"] for p in posts})}</b><span>' + L(T('ਵਿਸ਼ੇ', 'विषय', 'Topics')) + '</span></li><li><b>3</b><span>' + L(T('ਭਾਸ਼ਾਵਾਂ', 'भाषाएँ', 'Languages')) + '</span></li><li><b>' + L(T('ਰੋਜ਼', 'रोज़', 'Daily')) + '</b><span>' + L(T('ਨਵੇਂ ਲੇਖ', 'नए लेख', 'New posts')) + '</span></li></ul>'
-        f'<div class="hb-chips bl-chips" role="group" aria-label="Topics">{chips}</div></section>'
-        '<div class="hb-grid"><div class="hb-main">'
-        '<h2 class="bl-sec">' + L(T('ਤਾਜ਼ਾ ਲੇਖ', 'ताज़ा लेख', 'Latest article')) + '</h2>'
-        + (card(lead, tags, 'bl-card bl-featured') if lead else '') +
-        '<h2 class="bl-sec">' + L(T('ਹੋਰ ਲੇਖ', 'और लेख', 'More articles')) + '</h2>'
-        '<div class="bl-grid" id="blogGrid">' + ''.join(card(p, tags) for p in rest) + '</div>'
-        '<p class="bl-empty" id="blogEmpty" hidden>' + L(T('ਇਸ ਵਿਸ਼ੇ ’ਤੇ ਲੇਖ ਜਲਦੀ ਆਉਣਗੇ।', 'इस विषय पर लेख जल्द आएँगे।', 'Articles on this topic are coming soon.')) + '</p>'
-        + AD_WIDE + '</div>' + side(active_tags) + '</div></main>')
+    list_main = list_archive(posts, tags)
     list_title = 'Health & Beauty Blog | ਸਿਹਤ ਤੇ ਸੁੰਦਰਤਾ ਬਲੌਗ — PrimezNews'
     list_desc = 'Simple health, fitness, diet, mental-health and beauty articles from PrimezNews in Punjabi, Hindi and English.'
     ld = {'@context': 'https://schema.org', '@type': 'Blog', 'name': 'PrimezNews Health & Beauty Blog', 'url': f'{SITE}/health-blog/', 'inLanguage': ['pa', 'hi', 'en'],
           'blogPost': [{'@type': 'BlogPosting', 'headline': p['title']['en'], 'url': f'{SITE}/health-blog/{p["slug"]}/', 'datePublished': p['date']} for p in posts]}
     h = set_meta(head, '../', list_title, list_desc, f'{SITE}/health-blog/', (f'{SITE}/media/share/blog-{lead["slug"]}.jpg' if lead else f'{SITE}/assets/images/primznews-logo-new.webp'), 'website',
                  '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>')
-    (OUT / 'index.html').write_text(h + '</head>\n' + pre + list_main + '\n' + post_html)
+    (OUT / 'index.html').write_text(h + '<link rel="stylesheet" href="/assets/css/blog-list.css?v=20261201a"><script defer src="/assets/js/blog-list.js?v=20261201a"></script>' + '</head>\n' + pre + list_main + '\n' + post_html)
 
     # ---- post pages ----
     for i, p in enumerate(posts):

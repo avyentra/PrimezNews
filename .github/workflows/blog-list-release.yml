@@ -1,0 +1,34 @@
+name: Verify and request blog archive deployment
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/css/blog-list.css'
+      - 'assets/js/blog-list.js'
+      - '.github/workflows/blog-list-release.yml'
+permissions:
+  contents: read
+  pages: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check assets/js/blog-list.js
+      - run: python3 -m py_compile scripts/build_health_blog.py
+      - name: Check all archive editions
+        run: |
+          python3 - <<'PY'
+          import pathlib,json
+          posts=json.loads(pathlib.Path('data/health-blog.json').read_text())['posts']
+          for path in ['health-blog/index.html','en/health-blog/index.html','hi/health-blog/index.html']:
+              s=pathlib.Path(path).read_text()
+              assert 'bl-list-v2' in s and 'blog-list.css' in s and s.count('<h1>')==1,path
+              for p in posts:
+                  assert p['slug']+'/' in s,(path,p['slug'])
+          PY
+      - name: Request Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" --jq '{status,url}'
