@@ -423,7 +423,11 @@ def export_approved():
                 if prior.get("first_public_date"):
                     published[slug]["first_public_date"] = prior["first_public_date"]
             else:
-                validate(post, 800)
+                try:
+                    validate(post, 800)
+                except ValueError as exc:
+                    log(f"::warning::Health blog {slug!r} was held back from publication: {exc}")
+                    continue
                 fresh.append(dict(post, first_public_date=datetime.now(IST).date().isoformat()))
         if len(rows) < 100:
             break
