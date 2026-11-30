@@ -134,18 +134,22 @@
   }
 }
 
-.home-paath {margin:0 0 24px}
-.home-paath h3 {margin:0 0 12px;font-size:clamp(18px,2vw,24px)}
-.home-paath-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.home-paath-grid a {min-width:0;display:block;overflow:hidden;border:1px solid #ded6c7;border-radius:12px;background:#fffcf6;color:#142137;text-decoration:none}
+.home-paath {position:relative;margin:0 0 24px}
+.home-paath-grid {display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px)/3);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.home-paath-grid::-webkit-scrollbar {display:none}
+.home-paath-grid a {min-width:0;display:block;overflow:hidden;scroll-snap-align:start;border:1px solid #ded6c7;border-radius:12px;background:#fffcf6;color:#142137;text-decoration:none}
 .home-paath-grid a:hover,.home-paath-grid a:focus-visible {border-color:#865508;color:#865508}
 .home-paath-grid img {display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover}
-.home-paath-grid a > span {display:block;padding:11px 12px;font-size:clamp(16px,2vw,22px);font-weight:750;line-height:1.4}
-.home-paath-links {display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px}
-.home-paath-links a {display:inline-flex;align-items:center;min-height:44px;color:#744a0b;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.home-paath-grid a > span {display:block;padding:11px 12px;font-size:clamp(16px,2vw,22px);font-weight:750;line-height:1.4;overflow-wrap:anywhere}
+.home-paath-grid .home-paath-text {display:grid;place-items:center;text-align:center;background:#f7edda}
+.home-paath-arrow {position:absolute;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #fff;border-radius:50%;background:#10203ae8;color:#fff;font:30px/1 system-ui;cursor:pointer}
+.home-paath-arrow[hidden] {display:none}
+.home-paath-arrow[disabled] {opacity:.55;cursor:default}
+.home-paath-arrow[data-paath-step="-1"] {left:8px}
+.home-paath-arrow[data-paath-step="1"] {right:8px}
+.home-paath-arrow:focus-visible {outline:3px solid #b17a22;outline-offset:2px}
 @media(max-width:560px) {
- .home-paath-grid {grid-template-columns:1fr;gap:8px}
- .home-paath-grid a {display:grid;grid-template-columns:minmax(64px,26%) minmax(0,1fr);align-items:center}
- .home-paath-grid img {height:100%;min-height:64px;aspect-ratio:auto}
- .home-paath-grid a > span {overflow-wrap:anywhere}
+ .home-paath-grid {grid-auto-columns:100%}
+ .home-paath-grid img {aspect-ratio:2.8/1}
+ .home-paath-grid .home-paath-text {min-height:118px;padding-inline:50px}
 }
