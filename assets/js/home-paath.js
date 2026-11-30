@@ -24,7 +24,8 @@
     arrows[0].setAttribute('aria-label', previous);
     arrows[1].setAttribute('aria-label', next);
     toggle.setAttribute('aria-label', playing ? pause : play);
-    toggle.textContent = playing ? 'Ⅱ' : '▶';
+    const icon = playing ? 'Ⅱ' : '▶';
+    if (toggle.textContent !== icon) toggle.textContent = icon;
     for (const control of [...arrows, toggle]) control.hidden = !hasOverflow();
   }
 
