@@ -38,12 +38,21 @@
     if (!reading || renderedEntry === entry || !Array.isArray(entry?.lines)) return;
     const meanings = Array.isArray(entry.meanings) && entry.meanings.length === entry.lines.length
       ? entry.meanings : null;
+    const punjabi = Array.isArray(entry.punjabi_meanings) && entry.punjabi_meanings.length === entry.lines.length
+      ? entry.punjabi_meanings : null;
     const rows = entry.lines.map((line, index) => {
       const row = document.createElement('div');
       const gurmukhi = document.createElement('p');
       gurmukhi.lang = 'pa';
       gurmukhi.textContent = line;
       row.append(gurmukhi);
+      if (punjabi) {
+        const meaning = document.createElement('p');
+        meaning.lang = 'pa';
+        meaning.className = 'hukam-punjabi-meaning';
+        meaning.textContent = punjabi[index];
+        row.append(meaning);
+      }
       if (meanings) {
         const english = document.createElement('p');
         english.lang = 'en';
@@ -59,7 +68,7 @@
     source.href = 'https://banidb.com/';
     source.textContent = 'BaniDB';
     credit.replaceChildren('Gurmukhi text: ', source, meanings
-      ? '. English meaning: PrimezNews.'
+      ? (punjabi ? '. Punjabi and English meanings: PrimezNews.' : '. English meaning: PrimezNews.')
       : '. For the English translation, open the full Hukamnama link below.');
     credit.hidden = false;
     renderedEntry = entry;

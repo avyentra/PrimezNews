@@ -70,8 +70,10 @@ def main():
     path = date.fromisoformat(today).strftime('%Y/%m/%d')
     with urlopen(f'https://api.banidb.com/v2/hukamnamas/{path}', timeout=25) as response:
         entry['lines'] = get_lines(json.load(response), entry)
-    if previous.get('date') == today and previous.get('lines') == entry['lines'] and 'meanings' in previous:
-        entry['meanings'] = previous['meanings']
+    if previous.get('date') == today and previous.get('lines') == entry['lines']:
+        for field in ('meanings', 'punjabi_meanings'):
+            if field in previous:
+                entry[field] = previous[field]
     DESTINATION.write_text(json.dumps(entry, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f"Verified SGPC Hukamnama for {today}, Ang {entry['ang']}.")
 
