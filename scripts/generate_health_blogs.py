@@ -342,6 +342,28 @@ def merge(en, pa, hi):
 
 
 def generate_post(topic, avoid_titles, state, min_words, keyword, hints):
+    prompt = build_prompt(topic, avoid_titles, min_words, keyword, hints)
+    prompt += """
+Return one JSON object with keys en, pa and hi. The en value is the complete
+English article in the format above. The pa and hi values use the same article
+format and are complete translations into Gurmukhi Punjabi and Devanagari Hindi.
+Keep the body block keys, list lengths, key points and FAQ counts identical
+in all three versions. Translate every content string and preserve all facts.
+"""
+    try:
+        articles = call_json(prompt, 20000, state)
+        for language in LANGS:
+            article = articles[language]
+            article["body"] = clean_body(article["body"])
+        post = merge(articles["en"], articles["pa"], articles["hi"])
+        words = validate(post, min_words)
+    except (ValueError, KeyError, TypeError, AttributeError):
+        log("[WARN] Combined draft did not pass validation; generating each language separately.")
+        return generate_post_separately(topic, avoid_titles, state, min_words, keyword, hints)
+    return post, words
+
+
+def generate_post_separately(topic, avoid_titles, state, min_words, keyword, hints):
     note = ""
     for attempt in (1, 2, 3):  # an article that is too short is regenerated, never published
         en = call_json(build_prompt(topic, avoid_titles, min_words, keyword, hints, note), 14000, state)
