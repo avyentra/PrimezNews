@@ -71,25 +71,36 @@
   }
   async function confirmPublished(manifest, tags) {
     if (!manifest || !notices.length || confirming) return;
-    const post = notices.find(candidate => {
-      const live = manifest.get(candidate.slug);
-      if (!live) return false;
-      const {first_public_date, ...content} = live;
-      return same(content, candidate);
-    });
-    if (!post) return;
+    const matches = notices.map(post => {
+      const live = manifest.get(post.slug);
+      if (!live) return null;
+      const {first_public_date, image: oldImage, ...content} = live;
+      const {image, ...expected} = post;
+      if (!same(content, expected)) return null;
+      return {post, coverOnly: oldImage !== image};
+    }).filter(Boolean);
+    const match = matches.find(candidate => !candidate.coverOnly) || matches[0];
+    if (!match) return;
+    const {post, coverOnly} = match;
     confirming = true;
     let opened = false;
     try {
       const path = articlePath(post.slug);
       const response = await fetch(path, { method: 'HEAD', cache: 'no-store' });
       if (!response.ok || new URL(response.url, location.href).pathname !== path) return;
+      if (coverOnly) {
+        const {data, error} = await window.PrimezAPI.db().rpc('live_health_blog_covers', {blog_slugs:[post.slug]});
+        if (error || !data?.some(row => row.slug === post.slug && row.image === post.image)) return;
+        const cover = new Image();
+        cover.src = post.image;
+        await cover.decode();
+      }
       if (!notices.includes(post)) return;
       const lang = byId('healthReviewLanguage').value;
       const dialog = element('dialog', '');
       dialog.setAttribute('aria-labelledby', 'healthPublishNoticeTitle');
       dialog.style.cssText = 'width:min(420px,calc(100% - 32px));padding:24px;border:1px solid #dbe3ef;border-radius:14px;color:#17233a';
-      const title = element('h2', 'Blog published');
+      const title = element('h2', coverOnly ? 'Cover updated live' : 'Blog published');
       title.id = 'healthPublishNoticeTitle';
       const category = tags[post.tag]?.[lang] || tags[post.tag]?.en || post.tag || 'Not set';
       const country = post.target_country?.trim() || 'Not set';
@@ -149,7 +160,7 @@
       editing = false;
       await refresh(true);
       if (!message.dataset.failed) message.textContent = liveCoverChanged
-        ? 'Cover updated on the live website. Other saved changes go live after the website export.'
+        ? 'Cover saved. Checking the live update. Other changes go live after website export.'
         : 'Saved. Approved changes and removals go live after the website export.';
     } catch (error) { message.textContent = error.message; }
     finally { button.disabled = false; }
