@@ -69,6 +69,14 @@
   function articlePath(slug) {
     return '/health-blog/' + encodeURIComponent(slug) + '/';
   }
+  function liveArticleLink(slug, label = 'Live now') {
+    const link = element('a', label);
+    link.href = articlePath(slug);
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.className = 'btn blog-live-link';
+    return link;
+  }
   async function confirmPublished(manifest, tags) {
     if (!manifest || !notices.length || confirming) return;
     const matches = notices.map(post => {
@@ -104,11 +112,7 @@
       title.id = 'healthPublishNoticeTitle';
       const category = tags[post.tag]?.[lang] || tags[post.tag]?.en || post.tag || 'Not set';
       const country = post.target_country?.trim() || 'Not set';
-      const link = element('a', 'View live article');
-      link.href = path;
-      link.target = '_blank';
-      link.rel = 'noopener';
-      link.className = 'blog-live-link';
+      const link = liveArticleLink(post.slug);
       const close = action('Done', () => dialog.close());
       dialog.append(title, element('p', post.title[lang] || post.title.en),
         element('p', 'Category: ' + category), element('p', 'Target country: ' + country), link, close);
@@ -241,11 +245,8 @@
       status = row.status === 'deleted' ? 'Removal queued' : same(content, post) ? 'Published' : 'Published · changes queued';
       const date = first_public_date || row.first_public_date;
       if (date) status += ' · Publication date: ' + date;
-      const link = element('a','View live article');
-      link.href = articlePath(post.slug);
-      link.target = '_blank'; link.rel = 'noopener';
-      link.className = 'blog-live-link';
-      entry.append(link);
+      const label = status === 'Published' ? 'Live now' : 'View current live article';
+      entry.append(liveArticleLink(post.slug, label));
     } else if (row.status === 'approved') status += ' · Publication queued';
     entry.querySelector('summary').append(element('small',status));
     if (!live && row.received_at) {
