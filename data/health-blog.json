@@ -1847,7 +1847,7 @@
    ],
    "date": "2026-11-15",
    "slug": "winter-punjabi-diet-tips",
-   "image": "wheat",
+   "image": "https://ahontyzdvnvsygyswwyl.supabase.co/storage/v1/object/public/newsroom-media/bf73fe86-5605-4479-8681-ac0cd386b4ac/78082a07-7cf6-4462-8883-c805063496f5.webp",
    "title": {
     "en": "Winter Punjabi food: tasty and healthy",
     "hi": "सर्दियों का पंजाबी खाना: स्वाद भी, सेहत भी",
@@ -1880,7 +1880,8 @@
     "hi": "सरसों का साग, मक्की की रोटी, गाजर व मौसमी फल — सर्दियों की थाली को संतुलित कैसे रखें।",
     "pa": "ਸਰ੍ਹੋਂ ਦਾ ਸਾਗ, ਮੱਕੀ ਦੀ ਰੋਟੀ, ਗਾਜਰ ਤੇ ਮੌਸਮੀ ਫਲ — ਸਰਦੀਆਂ ਦੀ ਥਾਲੀ ਨੂੰ ਸੰਤੁਲਿਤ ਕਿਵੇਂ ਰੱਖੀਏ।"
    },
-   "minutes": 3
+   "minutes": 3,
+   "target_country": "USA"
   }
  ]
 }
