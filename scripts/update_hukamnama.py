@@ -40,6 +40,24 @@ def parse(source_html):
     raise ValueError('SGPC page did not contain a recognizable Hukamnama heading, date and Ang')
 
 
+def get_lines(payload, entry):
+    day = date.fromisoformat(entry['date'])
+    gregorian = payload['date']['gregorian']
+    if (gregorian['year'], gregorian['month'], gregorian['date']) != (day.year, day.month, day.day):
+        raise ValueError('BaniDB and SGPC dates differ')
+    shabads = payload['shabads']
+    if not shabads or shabads[0]['shabadInfo']['pageNo'] != entry['ang']:
+        raise ValueError('BaniDB and SGPC starting Ang differ')
+    lines = [verse['verse']['unicode'] for shabad in shabads for verse in shabad['verses']]
+    if not lines or len(lines) > 200 or any(not re.search(r'[\u0a00-\u0a7f]', line) for line in lines):
+        raise ValueError('BaniDB returned invalid Gurmukhi lines')
+    if not entry['heading'] or not any(
+        entry['heading'].replace(' ', '') == line.replace(' ', '') for line in lines[:3]
+    ):
+        raise ValueError('BaniDB and SGPC opening headings differ')
+    return lines
+
+
 def main():
     request = Request(SOURCE, headers={'User-Agent': 'PrimezNews/1.0', 'Cache-Control': 'no-cache'})
     with urlopen(request, timeout=25) as response:
@@ -48,6 +66,12 @@ def main():
     if entry['date'] != today:
         print(f"SGPC shows {entry['date']}; waiting for Amritsar date {today}.")
         return
+    previous = json.loads(DESTINATION.read_text(encoding='utf-8')) if DESTINATION.exists() else {}
+    path = date.fromisoformat(today).strftime('%Y/%m/%d')
+    with urlopen(f'https://api.banidb.com/v2/hukamnamas/{path}', timeout=25) as response:
+        entry['lines'] = get_lines(json.load(response), entry)
+    if previous.get('date') == today and previous.get('lines') == entry['lines'] and 'meanings' in previous:
+        entry['meanings'] = previous['meanings']
     DESTINATION.write_text(json.dumps(entry, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f"Verified SGPC Hukamnama for {today}, Ang {entry['ang']}.")
 

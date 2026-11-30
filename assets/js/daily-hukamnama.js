@@ -9,6 +9,9 @@
     hi: ['आज का हुकमनामा', 'पिछली पुष्टि', 'अंग'],
     en: ['Today’s Hukamnama', 'Last verified', 'Ang'],
   };
+  const reading = document.querySelector('[data-hukam-reading]');
+  const credit = document.querySelector('[data-hukam-credit]');
+  let renderedEntry;
   let entry;
 
   function render() {
@@ -27,8 +30,39 @@
     if (status && status.textContent !== label) status.textContent = label;
     if (heading) {
       heading.textContent = entry.heading;
-      heading.hidden = !entry.heading;
+      heading.hidden = !entry.heading || Boolean(reading && entry.lines?.length);
     }
+  }
+
+  function renderReading() {
+    if (!reading || renderedEntry === entry || !Array.isArray(entry?.lines)) return;
+    const meanings = Array.isArray(entry.meanings) && entry.meanings.length === entry.lines.length
+      ? entry.meanings : null;
+    const rows = entry.lines.map((line, index) => {
+      const row = document.createElement('div');
+      const gurmukhi = document.createElement('p');
+      gurmukhi.lang = 'pa';
+      gurmukhi.textContent = line;
+      row.append(gurmukhi);
+      if (meanings) {
+        const english = document.createElement('p');
+        english.lang = 'en';
+        english.textContent = meanings[index];
+        row.append(english);
+      }
+      return row;
+    });
+    reading.replaceChildren(...rows);
+    reading.hidden = false;
+    credit.lang = 'en';
+    const source = document.createElement('a');
+    source.href = 'https://banidb.com/';
+    source.textContent = 'BaniDB';
+    credit.replaceChildren('Gurmukhi text: ', source, meanings
+      ? '. English meaning: PrimezNews.'
+      : '. For the English translation, open the full Hukamnama link below.');
+    credit.hidden = false;
+    renderedEntry = entry;
   }
 
   async function refresh() {
@@ -39,8 +73,9 @@
       const data = await response.json();
       if (!/^\d{4}-\d{2}-\d{2}$/.test(data.date) || !Number.isInteger(data.ang)
           || data.ang < 1 || data.ang > 1430 || typeof data.heading !== 'string') return;
-      if (!entry || data.date >= entry.date) entry = data;
+      if (!entry || (data.date >= entry.date && JSON.stringify(data) !== JSON.stringify(entry))) entry = data;
       render();
+      renderReading();
     } catch {
       // Keep the last verified date and the source links when offline.
     }
