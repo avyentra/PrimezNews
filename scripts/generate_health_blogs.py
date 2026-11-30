@@ -385,8 +385,9 @@ def generate_post_separately(topic, avoid_titles, state, min_words, keyword, hin
     return post, words
 
 
-def reviews(method, query="", post=None):
-    base = rss.load_supabase_url() + "/rest/v1/health_blog_reviews"
+def reviews(method, query="", post=None, *, reserve=False):
+    table = "health_blog_reserve" if reserve else "health_blog_reviews"
+    base = rss.load_supabase_url() + "/rest/v1/" + table
     status, raw = rss.rest_request(method, base + query, os.environ["SUPABASE_SERVICE_KEY"],
                                    post, "resolution=ignore-duplicates,return=minimal" if post else None)
     if status not in (200, 201, 204):
@@ -405,11 +406,25 @@ COMMERCIAL_KEYWORDS = {
 }
 
 
-def generate_slot(day, slot):
+def generate_slot(day, slot, *, reserve=False):
     slot_id = f"{day}-{slot}"
     query = "?select=slot&slot=eq." + slot_id
     if reviews("GET", query):
         return
+    cached = reviews("GET", f"?select=post&slot=eq.{slot_id}", reserve=True)
+    if cached:
+        if reserve:
+            return
+        post = cached[0]["post"]
+        try:
+            validate(post, 800)
+        except ValueError as exc:
+            log(f"[WARN] Reserved draft {slot_id} failed validation: {exc}")
+        else:
+            save_for_review(slot_id, post)
+            reviews("DELETE", f"?slot=eq.{slot_id}", reserve=True)
+            log(f"[INFO] Moved reserved draft {slot_id} into Admin review.")
+            return
     markets = ("Canada", "United Kingdom", "United States", "Australia")
     topics = ("fitness", "diet", "mind") if slot == "morning" else ("skin-care", "beauty", "hair-care")
     index = day.toordinal()
@@ -419,6 +434,7 @@ def generate_slot(day, slot):
     topic["brief"] = f"Write for readers living in {market}. Focus on practical everyday {topic['name']}. Avoid product endorsements, medical treatment promises and India-specific services."
     history = reviews("GET", "?select=title:post->title->>en&order=slot.desc&limit=80")
     titles = [row["title"] for row in history if row.get("title")]
+    titles.extend(row["title"] for row in reviews("GET", "?select=title:post->title->>en", reserve=True) if row.get("title"))
     titles.extend(item["title"]["en"] for item in load(DATA, {"posts":[]})["posts"])
     keywords = COMMERCIAL_KEYWORDS[tag]
     keyword = keywords[(index // len(topics)) % len(keywords)]
@@ -428,9 +444,28 @@ def generate_slot(day, slot):
     post.update(slug=post["slug"][:62].rstrip("-") + "-" + slot_id, image=topic["images"][0],
                 date=str(day), tag=tag, minutes=max(3, round(words/200)), auto=True,
                 author=dict.fromkeys(LANGS, "PrimezNews Health Desk"))
+    if reserve:
+        reviews("POST", "?on_conflict=slot", {"slot":slot_id, "post":post}, reserve=True)
+        log(f"[INFO] Reserved draft {slot_id}.")
+    else:
+        save_for_review(slot_id, post)
+
+
+def save_for_review(slot_id, post):
     reviews("POST", "?on_conflict=slot", {"slot":slot_id, "post":post, "status":"draft"})
-    if not reviews("GET", query):
+    if not reviews("GET", f"?select=slot&slot=eq.{slot_id}"):
         raise RuntimeError("Draft could not be verified in dashboard queue")
+
+
+def refill_reserve(today):
+    future = reviews("GET", f"?select=slot&slot=gt.{today}-morning", reserve=True)
+    slots = {row["slot"] for row in future}
+    for offset in range(1, 4):
+        day = today + timedelta(days=offset)
+        for period in ("morning", "evening"):
+            if f"{day}-{period}" not in slots:
+                generate_slot(day, period, reserve=True)
+                return
 
 
 def export_approved():
@@ -481,4 +516,9 @@ if __name__ == "__main__":
             except Exception as exc:
                 log(f"[ERROR] {slot} draft failed: {type(exc).__name__}: {exc}")
                 failures.append(slot)
+        if not failures:
+            try:
+                refill_reserve(datetime.now(IST).date())
+            except (RuntimeError, ValueError) as exc:
+                log(f"[WARN] Reserve refill deferred: {exc}")
         sys.exit(bool(failures))
