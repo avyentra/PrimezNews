@@ -43,11 +43,11 @@
   function schedule() {
     clearTimeout(timer);
     if (!playing || !visible || document.hidden || !hasOverflow()
-      || carousel.matches(':hover, :focus-within')) return;
+      || carousel.querySelector(':focus-visible')) return;
     timer = setTimeout(() => {
       move(1);
       schedule();
-    }, 5000);
+    }, 6000);
   }
 
   for (const arrow of arrows) {
@@ -61,7 +61,7 @@
     updateControls();
     schedule();
   });
-  for (const event of ['pointerenter', 'pointerleave', 'focusin', 'pointerup']) {
+  for (const event of ['focusin', 'pointerup']) {
     carousel.addEventListener(event, schedule);
   }
   carousel.addEventListener('focusout', () => queueMicrotask(schedule));
@@ -76,7 +76,7 @@
     schedule();
   }).observe(track);
   new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
+    visible = entry.intersectionRatio >= .25;
     schedule();
   }, { threshold: .25 }).observe(carousel);
   new MutationObserver(updateControls).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
