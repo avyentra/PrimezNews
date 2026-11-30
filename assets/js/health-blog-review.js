@@ -59,11 +59,82 @@
     const keys = Object.keys(a);
     return keys.length === Object.keys(b).length && keys.every(k => same(a[k], b[k]));
   }
+  const noticeKey = 'primez-health-publish-notices';
+  let notices = [];
+  try { notices = JSON.parse(sessionStorage.getItem(noticeKey) || '[]'); } catch {}
+  let confirming = false;
+  function rememberNotices() {
+    try { sessionStorage.setItem(noticeKey, JSON.stringify(notices)); } catch {}
+  }
+  function articlePath(slug) {
+    return '/health-blog/' + encodeURIComponent(slug) + '/';
+  }
+  async function confirmPublished(manifest, tags) {
+    if (!manifest || !notices.length || confirming) return;
+    const post = notices.find(candidate => {
+      const live = manifest.get(candidate.slug);
+      if (!live) return false;
+      const {first_public_date, ...content} = live;
+      return same(content, candidate);
+    });
+    if (!post) return;
+    confirming = true;
+    let opened = false;
+    try {
+      const path = articlePath(post.slug);
+      const response = await fetch(path, { method: 'HEAD', cache: 'no-store' });
+      if (!response.ok || new URL(response.url, location.href).pathname !== path) return;
+      if (!notices.includes(post)) return;
+      const lang = byId('healthReviewLanguage').value;
+      const dialog = element('dialog', '');
+      dialog.setAttribute('aria-labelledby', 'healthPublishNoticeTitle');
+      dialog.style.cssText = 'width:min(420px,calc(100% - 32px));padding:24px;border:1px solid #dbe3ef;border-radius:14px;color:#17233a';
+      const title = element('h2', 'Blog published');
+      title.id = 'healthPublishNoticeTitle';
+      const category = tags[post.tag]?.[lang] || tags[post.tag]?.en || post.tag || 'Not set';
+      const country = post.target_country?.trim() || 'Not set';
+      const link = element('a', 'View live article');
+      link.href = path;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.className = 'blog-live-link';
+      const close = action('Done', () => dialog.close());
+      dialog.append(title, element('p', post.title[lang] || post.title.en),
+        element('p', 'Category: ' + category), element('p', 'Target country: ' + country), link, close);
+      dialog.addEventListener('close', () => {
+        dialog.remove();
+        confirming = false;
+        void confirmPublished(manifest, tags);
+      }, {once:true});
+      document.body.append(dialog);
+      dialog.showModal();
+      opened = true;
+      notices = notices.filter(candidate => candidate !== post);
+      rememberNotices();
+    } catch {
+      // A public check that fails is retried on the next refresh.
+    } finally {
+      if (!opened) confirming = false;
+    }
+  }
   async function save(row, changes, button) {
     button.disabled = true;
     try {
       const result = await queue().update(changes).eq('slot',row.slot).eq('revision',row.revision).select('slot').single();
       if (result.error) throw new Error(result.error.code === 'PGRST116' ? 'This blog changed in another session. Reopen the library before retrying.' : result.error.message);
+      const post = changes.post || row.post;
+      if (changes.status === 'approved' || (row.status === 'approved' && changes.post)) {
+        const live = publicPosts?.get(post.slug);
+        const {first_public_date, ...content} = live || {};
+        if (!live || !same(content, post)) {
+          notices = notices.filter(candidate => candidate.slug !== post.slug);
+          notices.push(structuredClone(post));
+          rememberNotices();
+        }
+      } else if (changes.status) {
+        notices = notices.filter(candidate => candidate.slug !== post.slug);
+        rememberNotices();
+      }
       editing = false;
       await refresh(true);
       if (!message.dataset.failed) message.textContent = 'Saved. Approved changes and removals go live after the website export.';
@@ -147,7 +218,7 @@
       const date = first_public_date || row.first_public_date;
       if (date) status += ' · Publication date: ' + date;
       const link = element('a','View live article');
-      link.href = '/health-blog/' + encodeURIComponent(post.slug) + '/';
+      link.href = articlePath(post.slug);
       link.target = '_blank'; link.rel = 'noopener';
       link.className = 'blog-live-link';
       entry.append(link);
@@ -224,6 +295,18 @@
       field('Title', post.title, 8);
       field('Summary', post.excerpt, 8);
       field('Author', post.author);
+      const countryLabel = element('label', 'Target country');
+      const country = element('input', '');
+      country.type = 'text';
+      country.maxLength = 80;
+      country.value = post.target_country || '';
+      country.oninput = () => {
+        const value = country.value.trim();
+        if (value) post.target_country = value;
+        else delete post.target_country;
+      };
+      countryLabel.append(country);
+      fields.append(countryLabel);
       fields = articleFields;
       post.points.forEach((value, index) => field('Key point ' + (index + 1), value, 8));
       for (const block of post.body) for (const [kind, value] of Object.entries(block)) {
@@ -345,14 +428,20 @@
         if (page.data.length < 100) break;
       }
       let manifest = null;
+      let tags = {};
       try {
         const response = await fetch('/data/health-blog.json',{cache:'no-store'});
-        if (response.ok) manifest = new Map((await response.json()).posts.map(p => [p.slug,p]));
+        if (response.ok) {
+          const published = await response.json();
+          manifest = new Map(published.posts.map(p => [p.slug,p]));
+          tags = published.tags || {};
+        }
       } catch {}
       if (id !== request || editing) return;
       const changed = JSON.stringify(data) !== JSON.stringify(rows) ||
           !same(publicPosts && Object.fromEntries(publicPosts),manifest && Object.fromEntries(manifest));
       rows = data; publicPosts = manifest;
+      void confirmPublished(manifest, tags);
       updateCount(rows.filter(r => r.status === 'draft').length);
       if (force || changed || message.dataset.failed) render();
       delete message.dataset.failed;

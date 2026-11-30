@@ -442,7 +442,7 @@ def generate_slot(day, slot, *, reserve=False):
     if any(norm(t) == norm(post["title"]["en"]) for t in titles):
         raise ValueError("Gemini repeated an existing title")
     post.update(slug=post["slug"][:62].rstrip("-") + "-" + slot_id, image=topic["images"][0],
-                date=str(day), tag=tag, minutes=max(3, round(words/200)), auto=True,
+                date=str(day), tag=tag, target_country=market, minutes=max(3, round(words/200)), auto=True,
                 author=dict.fromkeys(LANGS, "PrimezNews Health Desk"))
     if reserve:
         reviews("POST", "?on_conflict=slot", {"slot":slot_id, "post":post}, reserve=True)
