@@ -61,6 +61,207 @@
    "faq": [
     {
      "a": {
+      "en": "Measure your longest brush and widest compact, then test a loaded pouch in your usual suitcase.",
+      "hi": "सबसे लंबा ब्रश और चौड़ा कॉम्पैक्ट मापें, फिर भरा पाउच अपने सूटकेस में रखें।",
+      "pa": "ਸਭ ਤੋਂ ਲੰਮਾ ਬੁਰਸ਼ ਅਤੇ ਚੌੜਾ ਕੰਪੈਕਟ ਮਾਪੋ, ਫਿਰ ਭਰਿਆ ਪਾਊਚ ਆਪਣੇ ਸੂਟਕੇਸ ਵਿੱਚ ਰੱਖੋ।"
+     },
+     "q": {
+      "en": "What size should I buy?",
+      "hi": "कौन सा आकार खरीदना चाहिए?",
+      "pa": "ਕਿਹੜਾ ਆਕਾਰ ਖ਼ਰੀਦਣਾ ਚਾਹੀਦਾ ਹੈ?"
+     }
+    },
+    {
+     "a": {
+      "en": "It can help if your kit changes between trips. Test the zip with both sides filled.",
+      "hi": "यदि यात्राओं के बीच किट बदलती है तो यह मदद कर सकता है। दोनों तरफ भरकर ज़िप परखें।",
+      "pa": "ਸਫ਼ਰਾਂ ਵਿਚਕਾਰ ਕਿੱਟ ਬਦਲਦੀ ਹੋਵੇ ਤਾਂ ਇਹ ਕੰਮ ਆ ਸਕਦੀ ਹੈ। ਦੋਵੇਂ ਪਾਸੇ ਭਰ ਕੇ ਜ਼ਿਪ ਪਰਖੋ।"
+     },
+     "q": {
+      "en": "Is a removable divider useful?",
+      "hi": "क्या हटने वाला डिवाइडर उपयोगी है?",
+      "pa": "ਕੀ ਹਟਣ ਵਾਲੀ ਵੰਡ ਲਾਭਦਾਇਕ ਹੈ?"
+     }
+    },
+    {
+     "a": {
+      "en": "Close the caps and keep the bottles together in a separate closed pouch away from brushes.",
+      "hi": "ढक्कन बंद करें और बोतलें ब्रश से अलग बंद पाउच में रखें।",
+      "pa": "ਢੱਕਣ ਬੰਦ ਕਰੋ ਅਤੇ ਬੋਤਲਾਂ ਨੂੰ ਬੁਰਸ਼ਾਂ ਤੋਂ ਵੱਖ ਬੰਦ ਪਾਊਚ ਵਿੱਚ ਰੱਖੋ।"
+     },
+     "q": {
+      "en": "How do I pack bottles separately?",
+      "hi": "बोतलें अलग कैसे पैक करें?",
+      "pa": "ਬੋਤਲਾਂ ਵੱਖ ਕਿਵੇਂ ਪੈਕ ਕਰੀਏ?"
+     }
+    },
+    {
+     "a": {
+      "en": "Use your existing pouch if it fits your kit, closes easily and can be cleaned as directed.",
+      "hi": "मौजूदा पाउच इस्तेमाल करें यदि किट फिट हो, वह आसानी से बंद हो और निर्देशों के अनुसार साफ हो सके।",
+      "pa": "ਮੌਜੂਦਾ ਪਾਊਚ ਵਰਤੋ ਜੇ ਕਿੱਟ ਫਿੱਟ ਹੋਵੇ, ਜ਼ਿਪ ਸੌਖੀ ਬੰਦ ਹੋਵੇ ਅਤੇ ਹਦਾਇਤਾਂ ਮੁਤਾਬਕ ਸਾਫ਼ ਹੋ ਸਕੇ।"
+     },
+     "q": {
+      "en": "Do I need a new bag?",
+      "hi": "क्या मुझे नया बैग चाहिए?",
+      "pa": "ਕੀ ਮੈਨੂੰ ਨਵਾਂ ਬੈਗ ਚਾਹੀਦਾ ਹੈ?"
+     }
+    },
+    {
+     "a": {
+      "en": "A handle helps if you carry the bag between rooms. Check that it fits into your usual luggage.",
+      "hi": "कमरों के बीच बैग ले जाते हैं तो हैंडल उपयोगी है। अपने सामान्य सामान में उसका फिट जाँचें।",
+      "pa": "ਕਮਰਿਆਂ ਵਿਚਕਾਰ ਬੈਗ ਲੈ ਜਾਂਦੇ ਹੋ ਤਾਂ ਹੈਂਡਲ ਲਾਭਦਾਇਕ ਹੈ। ਆਮ ਸੂਟਕੇਸ ਵਿੱਚ ਇਸ ਦਾ ਆਕਾਰ ਪਰਖੋ।"
+     },
+     "q": {
+      "en": "Should I buy a bag with a handle?",
+      "hi": "क्या हैंडल वाला बैग लेना चाहिए?",
+      "pa": "ਕੀ ਹੈਂਡਲ ਵਾਲਾ ਬੈਗ ਲੈਣਾ ਚਾਹੀਦਾ ਹੈ?"
+     }
+    }
+   ],
+   "tag": "beauty",
+   "auto": true,
+   "body": [
+    {
+     "h2": {
+      "en": "Start with the kit you actually use",
+      "hi": "अपने असली सामान से शुरुआत करें",
+      "pa": "ਉਸ ਸਮਾਨ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ ਜੋ ਤੁਸੀਂ ਵਰਤਦੇ ਹੋ"
+     }
+    },
+    {
+     "p": {
+      "en": "A bag can look generous online and still be awkward when you try to close it around a long brush or a wide compact. Lay out the items you used on your last short trip. Put products you reached for every day in one group and products you carried home untouched in another. Measure the longest item and the widest item in the first group. Use those measurements to shortlist bags before looking at colours or extra compartments. If you switch between products often, test the largest version you are likely to take, rather than measuring only the smallest one you currently own.",
+      "hi": "ऑनलाइन बड़ा दिखने वाला बैग लंबा ब्रश या चौड़ा कॉम्पैक्ट रखने पर बंद करने में मुश्किल हो सकता है। पिछली छोटी यात्रा का सामान निकालें। रोज़ इस्तेमाल हुई चीज़ें और बिना इस्तेमाल वापस आई चीज़ें अलग करें। पहले समूह की सबसे लंबी और सबसे चौड़ी चीज़ मापें। रंग और जेबें देखने से पहले इन मापों से विकल्प चुनें। यदि आप उत्पाद बदलते रहते हैं, तो उस बड़े आकार को भी ध्यान में रखें जिसे अगली यात्रा में ले जा सकते हैं।",
+      "pa": "ਆਨਲਾਈਨ ਵੱਡਾ ਦਿਸਦਾ ਬੈਗ ਲੰਮਾ ਬੁਰਸ਼ ਜਾਂ ਚੌੜਾ ਕੰਪੈਕਟ ਰੱਖਣ ਮਗਰੋਂ ਬੰਦ ਕਰਨਾ ਔਖਾ ਹੋ ਸਕਦਾ ਹੈ। ਪਿਛਲੇ ਛੋਟੇ ਸਫ਼ਰ ਦਾ ਸਮਾਨ ਕੱਢੋ। ਹਰ ਰੋਜ਼ ਵਰਤੀਆਂ ਤੇ ਬਿਨਾਂ ਵਰਤੋਂ ਵਾਪਸ ਆਈਆਂ ਚੀਜ਼ਾਂ ਵੱਖ ਕਰੋ। ਪਹਿਲੇ ਗਰੁੱਪ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਤੇ ਚੌੜੀ ਚੀਜ਼ ਮਾਪੋ। ਰੰਗ ਅਤੇ ਜੇਬਾਂ ਵੇਖਣ ਤੋਂ ਪਹਿਲਾਂ ਇਨ੍ਹਾਂ ਮਾਪਾਂ ਨਾਲ ਚੋਣ ਕਰੋ। ਜੇ ਉਤਪਾਦ ਬਦਲਦੇ ਰਹਿੰਦੇ ਹੋ ਤਾਂ ਅਗਲੀ ਵਾਰ ਲੈ ਜਾਣ ਵਾਲਾ ਵੱਡਾ ਆਕਾਰ ਵੀ ਧਿਆਨ ਵਿੱਚ ਰੱਖੋ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Now do a packing test with a pouch you already own. Put your essentials inside, close the zip, and take out the item you reach for first. Did you have to tip everything onto the counter? Did the zip catch on a brush handle? Put the loaded pouch into the suitcase or backpack you normally carry. A shape that sits neatly on a shop shelf may steal more useful space than a slimmer pouch between folded clothes. Repeat the test with one extra item you might add for a wedding or a longer weekend.",
+      "hi": "अब अपने पास मौजूद पाउच में ज़रूरी सामान भरकर ज़िप बंद करें और सबसे पहले इस्तेमाल होने वाली चीज़ निकालें। क्या सब कुछ काउंटर पर खाली करना पड़ा या ज़िप ब्रश में अटकी? भरा पाउच अपने सामान्य सूटकेस या बैकपैक में रखें। दुकान में अच्छा दिखने वाला आकार कपड़ों के बीच रखे पतले पाउच से अधिक जगह ले सकता है। शादी या लंबे वीकेंड की एक अतिरिक्त चीज़ डालकर फिर परखें।",
+      "pa": "ਹੁਣ ਆਪਣੇ ਕੋਲ ਪਏ ਪਾਊਚ ਵਿੱਚ ਜ਼ਰੂਰੀ ਸਮਾਨ ਪਾ ਕੇ ਜ਼ਿਪ ਬੰਦ ਕਰੋ ਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਵਰਤਣ ਵਾਲੀ ਚੀਜ਼ ਕੱਢੋ। ਕੀ ਸਾਰਾ ਸਮਾਨ ਕਾਊਂਟਰ ਉੱਤੇ ਕੱਢਣਾ ਪਿਆ ਜਾਂ ਜ਼ਿਪ ਬੁਰਸ਼ ਵਿੱਚ ਫਸੀ? ਭਰਿਆ ਪਾਊਚ ਆਪਣੇ ਆਮ ਸੂਟਕੇਸ ਜਾਂ ਬੈਕਪੈਕ ਵਿੱਚ ਰੱਖੋ। ਦੁਕਾਨ ਵਿੱਚ ਸੋਹਣਾ ਦਿਸਦਾ ਆਕਾਰ ਕੱਪੜਿਆਂ ਵਿਚਕਾਰ ਪਏ ਪਤਲੇ ਪਾਊਚ ਤੋਂ ਵੱਧ ਥਾਂ ਲੈ ਸਕਦਾ ਹੈ। ਵਿਆਹ ਜਾਂ ਲੰਮੇ ਵੀਕਐਂਡ ਲਈ ਇੱਕ ਵਾਧੂ ਚੀਜ਼ ਪਾ ਕੇ ਫਿਰ ਪਰਖੋ।"
+     }
+    },
+    {
+     "h2": {
+      "en": "Choose an opening that suits where you get ready",
+      "hi": "तैयार होने की जगह के हिसाब से खुलने वाला बैग चुनें",
+      "pa": "ਤਿਆਰ ਹੋਣ ਵਾਲੀ ਥਾਂ ਮੁਤਾਬਕ ਖੁੱਲ੍ਹਣ ਵਾਲਾ ਬੈਗ ਚੁਣੋ"
+     }
+    },
+    {
+     "p": {
+      "en": "A wide opening is useful when you have a desk or bathroom shelf and want to see your kit in one place. It works less well if you usually get ready in a small shared bathroom where an open bag takes up most of the counter. A taller zip pouch can sit upright in a narrow space, but small items may disappear beneath bigger ones. Try setting a pouch on the amount of counter space you normally have. If you have to keep moving it to reach the tap or mirror, choose a narrower base.",
+      "hi": "चौड़ा खुलने वाला बैग डेस्क या शेल्फ पर पूरा सामान देखने में सहायक है। छोटे साझा बाथरूम में वह काउंटर भर सकता है। लंबा ज़िप पाउच कम जगह में खड़ा रहता है, लेकिन छोटी चीज़ें नीचे दब सकती हैं। अपने सामान्य काउंटर जितनी जगह पर पाउच रखकर देखें। यदि नल या शीशे के लिए उसे बार-बार हटाना पड़े, तो कम चौड़े आधार वाला बैग चुनें।",
+      "pa": "ਚੌੜਾ ਖੁੱਲ੍ਹਣ ਵਾਲਾ ਬੈਗ ਮੇਜ਼ ਜਾਂ ਸ਼ੈਲਫ਼ ਉੱਤੇ ਸਾਰਾ ਸਮਾਨ ਵੇਖਣ ਲਈ ਢੁੱਕਵਾਂ ਹੈ। ਛੋਟੇ ਸਾਂਝੇ ਬਾਥਰੂਮ ਵਿੱਚ ਉਹ ਕਾਊਂਟਰ ਭਰ ਸਕਦਾ ਹੈ। ਲੰਮਾ ਜ਼ਿਪ ਪਾਊਚ ਘੱਟ ਥਾਂ ਵਿੱਚ ਖੜ੍ਹਾ ਰਹਿੰਦਾ ਹੈ ਪਰ ਛੋਟੀਆਂ ਚੀਜ਼ਾਂ ਹੇਠਾਂ ਦੱਬ ਸਕਦੀਆਂ ਹਨ। ਆਪਣੀ ਆਮ ਜਗ੍ਹਾ ਜਿੰਨੀ ਥਾਂ ਉੱਤੇ ਪਾਊਚ ਰੱਖ ਕੇ ਵੇਖੋ। ਨਲ ਜਾਂ ਸ਼ੀਸ਼ੇ ਲਈ ਵਾਰ-ਵਾਰ ਹਟਾਉਣਾ ਪਵੇ ਤਾਂ ਤੰਗ ਤਲ ਵਾਲਾ ਬੈਗ ਲਵੋ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Think about how you put everything away as well as how you take it out. A row of elastic loops can keep long items visible, but it makes repacking fiddly if the loops grip tightly or sit close to the hinge. A single removable brush sleeve may work better for a kit you use in different rooms. If you get ready from one fixed place and use the same brushes every day, fixed loops may be worth the space. Try putting each item back with one hand while the bag is on the counter.",
+      "hi": "सामान निकालने के साथ वापस रखने का तरीका भी देखें। इलास्टिक लूप लंबी चीज़ें दिखाते हैं, पर बहुत तंग या जोड़ के पास होने पर पैक करना कठिन है। अलग निकाली जा सकने वाली ब्रश स्लीव अलग-अलग कमरों में तैयार होने पर सुविधाजनक हो सकती है। एक ही जगह और रोज़ वही ब्रश हों तो स्थायी लूप उपयोगी हो सकते हैं। बैग काउंटर पर रखकर एक हाथ से हर चीज़ वापस रखने की कोशिश करें।",
+      "pa": "ਸਮਾਨ ਕੱਢਣ ਦੇ ਨਾਲ ਵਾਪਸ ਰੱਖਣ ਦਾ ਤਰੀਕਾ ਵੀ ਵੇਖੋ। ਇਲਾਸਟਿਕ ਲੂਪ ਲੰਮੀਆਂ ਚੀਜ਼ਾਂ ਸਾਹਮਣੇ ਰੱਖਦੇ ਹਨ ਪਰ ਬਹੁਤ ਤੰਗ ਜਾਂ ਜੋੜ ਨੇੜੇ ਹੋਣ ਤਾਂ ਪੈਕ ਕਰਨਾ ਔਖਾ ਹੈ। ਵੱਖ ਕੱਢੀ ਜਾਣ ਵਾਲੀ ਬੁਰਸ਼ ਸਲੀਵ ਵੱਖ-ਵੱਖ ਕਮਰਿਆਂ ਵਿੱਚ ਤਿਆਰ ਹੋਣ ਵੇਲੇ ਚੰਗੀ ਹੋ ਸਕਦੀ ਹੈ। ਇੱਕੋ ਥਾਂ ਤੇ ਹਰ ਰੋਜ਼ ਉਹੀ ਬੁਰਸ਼ ਵਰਤਦੇ ਹੋ ਤਾਂ ਪੱਕੇ ਲੂਪ ਕੰਮ ਆ ਸਕਦੇ ਹਨ। ਬੈਗ ਕਾਊਂਟਰ ਉੱਤੇ ਰੱਖ ਕੇ ਇੱਕ ਹੱਥ ਨਾਲ ਚੀਜ਼ਾਂ ਵਾਪਸ ਰੱਖ ਕੇ ਵੇਖੋ।"
+     }
+    },
+    {
+     "h2": {
+      "en": "Compare the lining and the dividers",
+      "hi": "अंदर की परत और डिवाइडर की तुलना करें",
+      "pa": "ਅੰਦਰਲੀ ਪਰਤ ਅਤੇ ਵੰਡਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ"
+     }
+    },
+    {
+     "p": {
+      "en": "Look closely at the lining around the corners and under the zip. A smooth, accessible lining is easier to wipe than a lining hidden behind several stitched pockets. If you carry products that tend to mark the lining, a removable inner pouch lets you deal with the marked area separately. Check the care label before assuming the entire bag can go into a wash. If the listing says it resists splashes, still inspect how the seams and openings are built. Put any capped liquids you are concerned about in a separate closed pouch, especially when the bag goes next to clothes.",
+      "hi": "कोनों और ज़िप के नीचे की परत देखें। साफ़ करने के लिए चिकनी और आसानी से पहुँच वाली परत अच्छी है। दाग छोड़ने वाले उत्पादों के लिए निकालने योग्य अंदरूनी पाउच साफ करना आसान बनाता है। पूरे बैग को धोने से पहले केयर लेबल पढ़ें। हल्की छींटों से बचाव लिखा हो तब भी सिलाई और खुलने की जगह देखें। कपड़ों के पास रखते समय जिन तरल उत्पादों की चिंता हो, उन्हें ढक्कन के साथ अलग बंद पाउच में रखें।",
+      "pa": "ਕੋਨਿਆਂ ਅਤੇ ਜ਼ਿਪ ਹੇਠਲੀ ਪਰਤ ਵੇਖੋ। ਸਾਫ਼ ਕਰਨ ਲਈ ਮੁਲਾਇਮ ਤੇ ਸੌਖੀ ਪਹੁੰਚ ਵਾਲੀ ਪਰਤ ਚੰਗੀ ਹੈ। ਦਾਗ ਛੱਡਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਲਈ ਕੱਢਣਯੋਗ ਅੰਦਰਲਾ ਪਾਊਚ ਸਫ਼ਾਈ ਸੌਖੀ ਕਰਦਾ ਹੈ। ਸਾਰਾ ਬੈਗ ਧੋਣ ਤੋਂ ਪਹਿਲਾਂ ਕੇਅਰ ਲੇਬਲ ਪੜ੍ਹੋ। ਹਲਕੇ ਛਿੱਟਿਆਂ ਤੋਂ ਬਚਾਅ ਲਿਖਿਆ ਹੋਵੇ ਤਾਂ ਵੀ ਸਿਲਾਈ ਤੇ ਖੁੱਲ੍ਹਣ ਵਾਲੀ ਥਾਂ ਵੇਖੋ। ਕੱਪੜਿਆਂ ਕੋਲ ਰੱਖਦੇ ਸਮੇਂ ਚਿੰਤਾ ਵਾਲੇ ਤਰਲ ਉਤਪਾਦਾਂ ਨੂੰ ਢੱਕਣ ਸਮੇਤ ਵੱਖਰੇ ਬੰਦ ਪਾਊਚ ਵਿੱਚ ਰੱਖੋ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Many pockets sound helpful until the bag is almost full and half of them are too shallow for the products you carry. Test the actual pockets with the objects you plan to put in them. If the divider is removable, confirm the bag still closes when it is in place and both sides are loaded. If it is fixed, check whether your largest compact can sit flat without pushing into the zip. For a changing kit, two simple compartments may be easier to use than six pockets cut to specific shapes.",
+      "hi": "कई जेबें अच्छी लगती हैं, लेकिन कुछ आपके उत्पादों के लिए उथली हो सकती हैं। जिन वस्तुओं को रखना है, उन्हीं से जेबें परखें। हटने वाले डिवाइडर के साथ दोनों तरफ सामान भरकर ज़िप जाँचें। यदि डिवाइडर स्थायी है, तो देखें सबसे बड़ा कॉम्पैक्ट सपाट बैठता है या ज़िप पर दबाव डालता है। बदलते सामान के लिए छह तय आकार वाली जेबों से दो साधारण हिस्से आसान हो सकते हैं।",
+      "pa": "ਕਈ ਜੇਬਾਂ ਚੰਗੀਆਂ ਲੱਗਦੀਆਂ ਹਨ ਪਰ ਕੁਝ ਤੁਹਾਡੀਆਂ ਚੀਜ਼ਾਂ ਲਈ ਥੋੜ੍ਹੀਆਂ ਡੂੰਘੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਜਿਹੜੀਆਂ ਚੀਜ਼ਾਂ ਰੱਖਣੀਆਂ ਹਨ ਉਨ੍ਹਾਂ ਨਾਲ ਹੀ ਜੇਬਾਂ ਪਰਖੋ। ਹਟਣ ਵਾਲੀ ਵੰਡ ਨਾਲ ਦੋਵੇਂ ਪਾਸੇ ਸਮਾਨ ਭਰ ਕੇ ਜ਼ਿਪ ਵੇਖੋ। ਪੱਕੀ ਵੰਡ ਹੋਵੇ ਤਾਂ ਵੇਖੋ ਵੱਡਾ ਕੰਪੈਕਟ ਸਿੱਧਾ ਬੈਠਦਾ ਹੈ ਜਾਂ ਜ਼ਿਪ ਉੱਤੇ ਦਬਾਅ ਪਾਉਂਦਾ ਹੈ। ਬਦਲਦੇ ਸਮਾਨ ਲਈ ਛੇ ਤੈਅ ਆਕਾਰ ਵਾਲੀਆਂ ਜੇਬਾਂ ਦੀ ਥਾਂ ਦੋ ਸਾਦੇ ਹਿੱਸੇ ਸੌਖੇ ਹੋ ਸਕਦੇ ਹਨ।"
+     }
+    },
+    {
+     "h2": {
+      "en": "Decide what is worth paying for",
+      "hi": "तय करें किस सुविधा पर खर्च करना है",
+      "pa": "ਤੈਅ ਕਰੋ ਕਿਹੜੀ ਸਹੂਲਤ ਲਈ ਖ਼ਰਚ ਕਰਨਾ ਹੈ"
+     }
+    },
+    {
+     "p": {
+      "en": "A plain zip pouch can be enough for occasional travel. Spend extra only when a feature solves a recurring problem. If the zip has been the weak point in your previous bag, compare how smoothly it closes around the shape of a fully loaded kit. If spills have been your problem, a removable lining may be more useful than a carry handle. Compare any premium option with the pouch and brush sleeve you already have. If they both pass your packing test and you can clean them easily, you may already have the setup you need.",
+      "hi": "कभी-कभार के सफर के लिए साधारण ज़िप पाउच पर्याप्त हो सकता है। अतिरिक्त खर्च तब करें जब सुविधा बार-बार आने वाली समस्या हल करे। पुरानी ज़िप कमजोर रही है तो भरे बैग की ज़िप परखें। रिसाव समस्या रहा है तो हैंडल से अधिक उपयोगी निकालने योग्य परत हो सकती है। महंगे विकल्प को अपने पाउच और ब्रश स्लीव से तुलना करें। यदि मौजूदा दोनों सामान रखने और सफाई की जाँच पास करें, तो नया बैग ज़रूरी नहीं।",
+      "pa": "ਕਦੇ-ਕਦਾਈਂ ਦੇ ਸਫ਼ਰ ਲਈ ਸਾਦਾ ਜ਼ਿਪ ਪਾਊਚ ਕਾਫ਼ੀ ਹੋ ਸਕਦਾ ਹੈ। ਵਾਧੂ ਖ਼ਰਚ ਉਦੋਂ ਕਰੋ ਜਦੋਂ ਸਹੂਲਤ ਵਾਰ-ਵਾਰ ਆਉਂਦੀ ਮੁਸ਼ਕਲ ਹੱਲ ਕਰਦੀ ਹੋਵੇ। ਪੁਰਾਣੀ ਜ਼ਿਪ ਕਮਜ਼ੋਰ ਰਹੀ ਹੈ ਤਾਂ ਭਰੇ ਬੈਗ ਦੀ ਜ਼ਿਪ ਪਰਖੋ। ਰਿਸਾਅ ਦੀ ਸਮੱਸਿਆ ਹੈ ਤਾਂ ਹੈਂਡਲ ਨਾਲੋਂ ਕੱਢਣਯੋਗ ਪਰਤ ਕੰਮ ਆ ਸਕਦੀ ਹੈ। ਮਹਿੰਗੇ ਬੈਗ ਦੀ ਆਪਣੇ ਪਾਊਚ ਤੇ ਬੁਰਸ਼ ਸਲੀਵ ਨਾਲ ਤੁਲਨਾ ਕਰੋ। ਮੌਜੂਦਾ ਸੈੱਟ ਪੈਕਿੰਗ ਤੇ ਸਫ਼ਾਈ ਦੀ ਪਰਖ ਪਾਸ ਕਰੇ ਤਾਂ ਨਵਾਂ ਬੈਗ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Finally, set a clear limit for how much luggage space the bag may use. Put your finished kit beside your shoes, charger and other items that always go with you. If a larger bag forces you to reorganise the entire case, choose a smaller kit or divide occasional items into a second pouch that stays at home on shorter trips. For an online order, read the dimensions and returns terms before committing. Evaluate the bag at home with capped products and packaging intact so you can make an informed decision about keeping it.",
+      "hi": "अंत में तय करें कि बैग कितनी जगह ले सकता है। तैयार किट जूतों, चार्जर और नियमित सामान के पास रखें। बड़ा बैग सूटकेस की पूरी व्यवस्था बदल दे तो छोटी किट चुनें या कभी-कभार की चीज़ें दूसरे पाउच में रखें जिसे छोटी यात्रा में घर छोड़ सकें। ऑनलाइन ऑर्डर से पहले माप और वापसी की शर्तें पढ़ें। घर पर बंद उत्पादों और सही पैकेजिंग के साथ बैग परखें ताकि रखने का फैसला कर सकें।",
+      "pa": "ਅਖ਼ੀਰ ਤੈਅ ਕਰੋ ਕਿ ਬੈਗ ਕਿੰਨੀ ਥਾਂ ਲੈ ਸਕਦਾ ਹੈ। ਤਿਆਰ ਕਿੱਟ ਜੁੱਤਿਆਂ, ਚਾਰਜਰ ਤੇ ਨਿਯਮਤ ਸਮਾਨ ਕੋਲ ਰੱਖੋ। ਵੱਡਾ ਬੈਗ ਸੂਟਕੇਸ ਦਾ ਸਾਰਾ ਪ੍ਰਬੰਧ ਬਦਲ ਦੇਵੇ ਤਾਂ ਛੋਟੀ ਕਿੱਟ ਚੁਣੋ ਜਾਂ ਕਦੇ-ਕਦਾਈਂ ਵਰਤੀਆਂ ਚੀਜ਼ਾਂ ਦੂਜੇ ਪਾਊਚ ਵਿੱਚ ਪਾਓ ਜੋ ਛੋਟੇ ਸਫ਼ਰ ਵੇਲੇ ਘਰ ਰਹੇ। ਆਨਲਾਈਨ ਆਰਡਰ ਤੋਂ ਪਹਿਲਾਂ ਮਾਪ ਅਤੇ ਵਾਪਸੀ ਦੀਆਂ ਸ਼ਰਤਾਂ ਪੜ੍ਹੋ। ਘਰ ਵਿੱਚ ਬੰਦ ਉਤਪਾਦਾਂ ਤੇ ਸਹੀ ਪੈਕਿੰਗ ਨਾਲ ਬੈਗ ਪਰਖੋ ਤਾਂ ਜੋ ਰੱਖਣ ਦਾ ਫ਼ੈਸਲਾ ਕਰ ਸਕੋ।"
+     }
+    },
+    {
+     "p": {
+      "en": "When comparing two similar bags, write down the specific job each would do. For example, one might keep brushes separate in a cabin bag while the other might hold a larger kit flat on a dressing table. Put the kit into each option in the same order and compare how often you have to rearrange it. Then check the outside dimensions again with the bag packed. If both options solve the same problems, choose using price, ease of cleaning and the returns policy. That gives you practical reasons to decide and reduces the chance of paying for features you rarely use.",
+      "hi": "दो समान बैगों की तुलना करते समय लिखें कि हर बैग किस काम के लिए है। एक केबिन बैग में ब्रश अलग रख सकता है, दूसरा ड्रेसिंग टेबल पर बड़ी किट सपाट रख सकता है। दोनों में सामान एक ही क्रम में रखें और देखें कितनी बार उसे बदलना पड़ा। भरे बैग का बाहरी आकार दोबारा मापें। यदि दोनों एक जैसी समस्याएँ सुलझाते हैं, तो कीमत, सफाई और वापसी की नीति से फैसला करें।",
+      "pa": "ਦੋ ਮਿਲਦੇ-ਜੁਲਦੇ ਬੈਗਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦਿਆਂ ਲਿਖੋ ਕਿ ਹਰ ਬੈਗ ਕਿਸ ਕੰਮ ਲਈ ਹੈ। ਇੱਕ ਕੈਬਿਨ ਬੈਗ ਵਿੱਚ ਬੁਰਸ਼ ਵੱਖ ਰੱਖ ਸਕਦਾ ਹੈ, ਦੂਜਾ ਡ੍ਰੈਸਿੰਗ ਟੇਬਲ ਉੱਤੇ ਵੱਡੀ ਕਿੱਟ ਸਿੱਧੀ ਰੱਖ ਸਕਦਾ ਹੈ। ਦੋਵਾਂ ਵਿੱਚ ਸਮਾਨ ਇੱਕੋ ਤਰਤੀਬ ਨਾਲ ਪਾਓ ਤੇ ਵੇਖੋ ਕਿੰਨੀ ਵਾਰ ਥਾਂ ਬਦਲਣੀ ਪਈ। ਭਰੇ ਬੈਗ ਦਾ ਬਾਹਰਲਾ ਆਕਾਰ ਮੁੜ ਮਾਪੋ। ਦੋਵੇਂ ਇੱਕੋ ਕੰਮ ਕਰਨ ਤਾਂ ਕੀਮਤ, ਸਫ਼ਾਈ ਅਤੇ ਵਾਪਸੀ ਦੀ ਨੀਤੀ ਦੇ ਅਧਾਰ ਉੱਤੇ ਫ਼ੈਸਲਾ ਕਰੋ।"
+     }
+    }
+   ],
+   "date": "2026-11-30",
+   "slug": "choose-a-travel-makeup-bag-2026-11-30-morning",
+   "image": "people",
+   "title": {
+    "en": "How to choose a travel makeup bag that fits your routine",
+    "hi": "अपनी दिनचर्या के लिए सही ट्रैवल मेकअप बैग कैसे चुनें",
+    "pa": "ਆਪਣੀ ਰੁਟੀਨ ਲਈ ਢੁੱਕਵਾਂ ਟ੍ਰੈਵਲ ਮੇਕਅੱਪ ਬੈਗ ਕਿਵੇਂ ਚੁਣੀਏ"
+   },
+   "author": {
+    "en": "PrimezNews Health Desk",
+    "hi": "PrimezNews Health Desk",
+    "pa": "PrimezNews Health Desk"
+   },
+   "points": [
+    {
+     "en": "Pack your usual kit before measuring.",
+     "hi": "माप लेने से पहले अपना रोज़ का सामान इकट्ठा करें।",
+     "pa": "ਮਾਪ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣਾ ਰੋਜ਼ ਦਾ ਸਮਾਨ ਇਕੱਠਾ ਕਰੋ।"
+    },
+    {
+     "en": "Check the opening, seams and lining in person when possible.",
+     "hi": "संभव हो तो खुलने की जगह, सिलाई और अंदर की परत खुद देखें।",
+     "pa": "ਹੋ ਸਕੇ ਤਾਂ ਖੁੱਲ੍ਹਣ ਵਾਲੀ ਥਾਂ, ਸਿਲਾਈ ਅਤੇ ਅੰਦਰਲੀ ਪਰਤ ਖ਼ੁਦ ਵੇਖੋ।"
+    },
+    {
+     "en": "Set up separate spaces for brushes and capped liquids.",
+     "hi": "ब्रश और ढक्कन वाले तरल उत्पादों के लिए अलग जगह रखें।",
+     "pa": "ਬੁਰਸ਼ਾਂ ਅਤੇ ਢੱਕਣ ਵਾਲੀਆਂ ਤਰਲ ਚੀਜ਼ਾਂ ਲਈ ਵੱਖਰੀ ਥਾਂ ਰੱਖੋ।"
+    }
+   ],
+   "excerpt": {
+    "en": "Choose a travel makeup bag by testing your actual kit, comparing how it opens and cleans, and checking whether it fits the luggage you already use.",
+    "hi": "अपना सामान रखकर, बैग के खुलने और साफ होने का तरीका देखकर, और उसे अपने मौजूदा सामान में फिट करके ट्रैवल मेकअप बैग चुनें।",
+    "pa": "ਆਪਣਾ ਸਮਾਨ ਰੱਖ ਕੇ, ਬੈਗ ਦੇ ਖੁੱਲ੍ਹਣ ਤੇ ਸਾਫ਼ ਹੋਣ ਦਾ ਤਰੀਕਾ ਵੇਖ ਕੇ ਅਤੇ ਆਪਣੇ ਸੂਟਕੇਸ ਵਿੱਚ ਉਸ ਦਾ ਆਕਾਰ ਪਰਖ ਕੇ ਬੈਗ ਚੁਣੋ।"
+   },
+   "keyword": "travel makeup bag",
+   "minutes": 4,
+   "keywords": [
+    "travel makeup organiser",
+    "makeup pouch for luggage"
+   ],
+   "first_public_date": "2026-11-30"
+  },
+  {
+   "faq": [
+    {
+     "a": {
       "en": "Yes, provided the volume remains moderate and the fabric is washed regularly. Keep audio below sixty decibels to protect hearing, and clean headbands weekly to prevent skin irritation around the temples and forehead.",
       "hi": "हाँ, बशर्ते आवाज़ धीमी या मध्यम रहे और फैब्रिक को नियमित रूप से धोया जाए। सुनने की क्षमता को सुरक्षित रखने के लिए आवाज़ साठ डेसिबल से नीचे रखें, और माथे व कनपटियों के आसपास त्वचा में जलन या दानों से बचने के लिए हेडबैंड को हर हफ़्ते साफ़ करें।",
       "pa": "ਹਾਂ, ਬਸ਼ਰਤੇ ਆਵਾਜ਼ ਦਰਮਿਆਨੀ ਰਹੇ ਅਤੇ ਕੱਪੜਾ ਨਿਯਮਿਤ ਤੌਰ 'ਤੇ ਧੋਤਾ ਜਾਵੇ। ਸੁਣਨ ਸ਼ਕਤੀ ਦੀ ਸੁਰੱਖਿਆ ਲਈ ਆਵਾਜ਼ ਨੂੰ ਸੱਠ ਡੈਸੀਬਲ ਤੋਂ ਹੇਠਾਂ ਰੱਖੋ, ਅਤੇ ਮੱਥੇ ਅਤੇ ਕੰਨਾਂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਚਮੜੀ ਦੀ ਜਲਣ ਨੂੰ ਰੋਕਣ ਲਈ ਹੈੱਡਬੈਂਡ ਨੂੰ ਹਫ਼ਤੇ ਵਿੱਚ ਇੱਕ ਵਾਰ ਜ਼ਰੂਰ ਸਾਫ਼ ਕਰੋ।"
