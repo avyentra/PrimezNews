@@ -1,0 +1,38 @@
+name: Deploy blog detail redesign
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/css/blog-detail.css'
+      - 'assets/js/blog-detail.js'
+      - '.github/workflows/blog-detail-release.yml'
+permissions:
+  contents: read
+  pages: write
+concurrency:
+  group: blog-detail-release
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m py_compile scripts/build_health_blog.py scripts/generate_health_blogs.py
+      - run: node --check assets/js/blog-detail.js
+      - name: Verify article markup and editorial data
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          data = json.loads(pathlib.Path('data/health-blog.json').read_text())
+          for p in data['posts']:
+              path = pathlib.Path('health-blog') / p['slug'] / 'index.html'
+              page = path.read_text()
+              assert 'bl-hero-v2' in page, path
+              assert 'blog-detail.css' in page, path
+              assert page.count('<h1>') == 1, path
+          print('Blog detail markup verified')
+          PY
+      - name: Request Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" --jq '{status,url}'
