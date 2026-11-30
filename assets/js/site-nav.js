@@ -91,6 +91,19 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
     display: inline-flex;
     align-items: center;
   }
+@media(max-width:600px){
+ :host([data-dharm-nav].compact-nav) nav{flex-wrap:wrap;align-content:center}
+ :host([data-dharm-nav].compact-nav) .brand{flex:1;min-width:0}
+ :host([data-dharm-nav].compact-nav) .brand img{max-width:100%}
+ :host([data-dharm-nav].compact-nav) .market .quote,:host([data-dharm-nav].compact-nav) .market a{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:340px){
+ :host([data-dharm-nav].compact-nav) nav{gap:4px;padding-inline:6px}
+ :host([data-dharm-nav].compact-nav) .brand img{width:84px}
+}
+@media(max-width:270px){
+ :host([data-dharm-nav].compact-nav) .brand{flex-basis:calc(100% - 52px)}
+}
 </style><nav><button class="mobile" aria-expanded="false" aria-controls="sections">☰ <span></span></button><div id="sections"></div><a class="live" href="news/">◉ LIVE</a><button class="more" aria-controls="panel" aria-expanded="false"></button><button class="search" aria-label="Search" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><div id="panel" hidden><div class="cols"></div><footer></footer></div></nav><div class="wire"><div><b></b><div class="headlines"></div></div></div><div class="market"><div></div></div>`;
   const q = s => root.querySelector(s);
   const locale = () => ['pa','hi','en'].includes(document.documentElement.lang) ? document.documentElement.lang : 'pa';

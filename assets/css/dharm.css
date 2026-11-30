@@ -32,7 +32,8 @@
  .dharm-wrap {width:calc(100% - 32px)}
 }
 
-@media (max-width:760px) {
+@media (max-width:1000px) {
+ .dharm-page .pn-compact .pn-quick {display:none}
  .dharm-page .pn-compact .pn-topline {
   display:grid;
   grid-template-columns:minmax(0,1fr) auto auto;
@@ -48,4 +49,26 @@
  .dharm-page .pn-compact .pn-context {margin:0}
  .dharm-page .pn-compact .pn-topline > a {grid-column:2;grid-row:2}
  .dharm-page .pn-compact .pn-langs {grid-column:3;grid-row:2}
+}
+
+.dharm-reader article {overflow-wrap:anywhere}
+.dharm-reader h1 {font-size:clamp(27px,5vw,42px);line-height:1.25}
+.dharm-reader article > p {font-size:clamp(16px,2vw,18px);line-height:1.75}
+.dharm-reader .dharm-text {margin-block:24px;padding:clamp(12px,3vw,28px);background:#fcf5e6;border-radius:10px}
+.dharm-text h2,.dharm-text h3 {text-align:center;margin:0 0 12px}
+.dharm-text h3 {margin-top:24px;color:var(--gold)}
+.dharm-reader .dharm-verses {margin:0 0 16px}
+@media(max-width:380px) {
+ .dharm-reader {width:calc(100% - 20px);padding-top:16px}
+ .dharm-reader article {padding:12px}
+ .dharm-page .pn-compact .pn-topline {gap:4px;padding-inline:8px}
+ .dharm-page .pn-compact .pn-district {white-space:normal;text-align:center}
+ .dharm-page .pn-footgrid > * {min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:300px) {
+ .dharm-page .pn-compact .pn-topline {grid-template-columns:1fr 1fr}
+ .dharm-page .pn-compact .pn-context {grid-column:1/-1}
+ .dharm-page .pn-compact .pn-topline > a {grid-row:3;grid-column:1}
+ .dharm-page .pn-compact .pn-langs {grid-row:3;grid-column:2}
+ .dharm-page .pn-footgrid {grid-template-columns:1fr}
 }
