@@ -135,6 +135,12 @@ def card(p, tags, cls='bl-card'):
 
 
 def block(b):
+    if 'table' in b:
+        rows = b['table']
+        if not rows: return ''
+        header = '<tr>' + ''.join(f'<th scope="col">{L(c)}</th>' for c in rows[0]) + '</tr>'
+        body = ''.join('<tr>' + ''.join(f'<td>{L(c)}</td>' for c in row) + '</tr>' for row in rows[1:])
+        return '<div class="bl-table-scroll"><table><thead>' + header + '</thead><tbody>' + body + '</tbody></table></div>'
     if 'h2' in b: return f'<h2>{L(b["h2"])}</h2>'
     if 'p' in b: return f'<p>{L(b["p"])}</p>'
     if 'ul' in b: return '<ul>' + ''.join(f'<li>{L(x)}</li>' for x in b['ul']) + '</ul>'
@@ -160,6 +166,9 @@ def word_count(body):
     for b in body:
         for kind, v in b.items():
             if kind == 'h2': continue
+            if kind == 'table':
+                n += sum(len(cell['en'].split()) for row in v for cell in row)
+                continue
             n += sum(len(x['en'].split()) for x in v) if isinstance(v, list) else len(v['en'].split())
     return n
 
@@ -275,7 +284,7 @@ def build():
         share_url = f'{SITE}/media/share/blog-{p["slug"]}.jpg'
         url = f'{SITE}/health-blog/{p["slug"]}/'
         tag = tags[p['tag']]
-        related = [q for q in posts if q is not p][:2]
+        related = sorted((q for q in posts if q is not p), key=lambda q: q['tag'] != p['tag'])[:3]
         points = ''.join(f'<li>{L(x)}</li>' for x in p['points'])
         share = ('<div class="bl-share" data-url="' + url + '" data-title="' + e(p['title']['en'], quote=True) + '">'
                  '<span>' + L(T('ਸਾਂਝਾ ਕਰੋ', 'शेयर करें', 'Share')) + '</span>'
@@ -284,12 +293,14 @@ def build():
                  '<a class="x" href="https://twitter.com/intent/tweet?url=' + url + '" target="_blank" rel="noopener">X</a>'
                  '<button type="button" class="bl-copy">' + L(T('ਲਿੰਕ ਕਾਪੀ', 'लिंक कॉपी', 'Copy link')) + '</button></div>')
         article = (
-            '<main class="topic hb bl bl-post"><div class="hb-grid"><article class="hb-main bl-article">'
+            '<main class="topic hb bl bl-post bl-v2"><div class="hb-grid"><article class="hb-main bl-article">'
             '<nav class="bl-crumbs" aria-label="Breadcrumb"><a href="./">' + L(T('ਮੁੱਖ ਪੰਨਾ', 'मुख्य पृष्ठ', 'Home')) + '</a> / <a href="health-beauty">' + L(T('ਸਿਹਤ ਤੇ ਸੁੰਦਰਤਾ', 'स्वास्थ्य व सौंदर्य', 'Health & Beauty')) + '</a> / <a href="health-blog/">' + L(T('ਬਲੌਗ', 'ब्लॉग', 'Blog')) + '</a></nav>'
+            '<div class="bl-hero-v2"><div class="bl-hero-copy">'
             f'<a class="bl-tag" href="health-blog/#{e(p["tag"])}">{L(tag)}</a>'
             f'<h1>{L(p["title"])}</h1><p class="bl-lede">{L(p["excerpt"])}</p>'
             '<div class="bl-byline"><span class="bl-avatar" aria-hidden="true">PN</span><span><b>' + L(p['author']) + '</b><small>' + L(nice_date(p['date'])) + f' · {p["minutes"]} ' + L(T('ਮਿੰਟ ਪੜ੍ਹੋ', 'मिनट पढ़ें', 'min read')) + '</small></span></div>'
-            f'<figure class="bl-figure"><img src="{image_path(p["image"])}" alt="" width="1200" height="675" fetchpriority="high" decoding="async"></figure>'
+            '</div>'
+            f'<figure class="bl-figure"><img src="{image_path(p["image"])}" alt="{e(p["title"]["en"], quote=True)}" width="1200" height="675" fetchpriority="high" decoding="async"></figure></div>'
             '<section class="bl-points"><h2>' + L(T('ਮੁੱਖ ਗੱਲਾਂ', 'मुख्य बातें', 'Key points')) + f'</h2><ul>{points}</ul></section>'
             + toc_html(p['body'], p['slug']) +
             '<div class="bl-body">' + body_html(p['body']) + '</div>'
@@ -301,6 +312,7 @@ def build():
               'image': share_url, 'url': url, 'datePublished': p['date'], 'inLanguage': ['pa', 'hi', 'en'],
               'author': {'@type': 'Organization', 'name': 'PrimezNews', 'url': f'{SITE}/about-us'}, 'publisher': {'@type': 'Organization', 'name': 'PrimezNews', 'logo': {'@type': 'ImageObject', 'url': f'{SITE}/assets/images/primznews-logo-new.webp'}},
               'mainEntityOfPage': url, 'articleSection': tag['en'], 'wordCount': word_count(p['body'])}
+        if p.get('dateModified'): ld['dateModified'] = p['dateModified']
         if p.get('keywords') or p.get('keyword'):
             ld['keywords'] = ', '.join(([p['keyword']] if p.get('keyword') else []) + [k for k in p.get('keywords', []) if k != p.get('keyword')])
         extra_ld = ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace('</', '<\\/') + '</script>' for x in (faq_ld(p),) if x)
@@ -309,7 +321,7 @@ def build():
         h = set_meta(head, '../../', title, p['excerpt']['en'], url, share_url, 'article',
                      '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>' + extra_ld
                      + (f'<meta name="keywords" content="{e(", ".join(([p["keyword"]] if p.get("keyword") else []) + p.get("keywords", [])), quote=True)}">' if p.get('keyword') else ''))
-        (folder / 'index.html').write_text(h + '</head>\n' + pre + article + '\n' + post_html)
+        (folder / 'index.html').write_text(h + '<link rel="stylesheet" href="/assets/css/blog-detail.css?v=20261201a"><script defer src="/assets/js/blog-detail.js?v=20261201a"></script>' + '</head>\n' + pre + article + '\n' + post_html)
     # keep sitemap.xml in step: every blog page must be listed (the daily workflow does not run the news-pages builder)
     sm = ROOT / 'sitemap.xml'
     if sm.exists():

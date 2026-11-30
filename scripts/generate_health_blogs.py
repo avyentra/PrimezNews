@@ -471,6 +471,9 @@ def refill_reserve(today):
 def export_approved():
     data = load(DATA, {"posts":[], "tags":{}})
     published = {p["slug"]: p for p in data["posts"]}
+    baseline = load(ROOT / "data" / "health-blog-editorial-baseline.json", {})
+    editorial_fields = ("title", "excerpt", "body", "points", "faq")
+    preserve_fields = editorial_fields + ("sources", "keyword", "keywords", "minutes", "consumer_guide", "dateModified")
     fresh = []
     offset = 0
     while True:
@@ -482,7 +485,15 @@ def export_approved():
                 published.pop(slug, None)
             elif slug in published:
                 prior = published[slug]
-                published[slug] = dict(post)
+                old = baseline.get(slug)
+                incoming = {key: post.get(key) for key in editorial_fields}
+                if old is not None and incoming == old:
+                    revised = dict(post)
+                    for key in preserve_fields:
+                        if key in prior: revised[key] = prior[key]
+                    published[slug] = revised
+                else:
+                    published[slug] = dict(post)
                 if prior.get("first_public_date"):
                     published[slug]["first_public_date"] = prior["first_public_date"]
             else:
