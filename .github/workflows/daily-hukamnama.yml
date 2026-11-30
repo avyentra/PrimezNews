@@ -1,0 +1,39 @@
+name: Refresh daily SGPC Hukamnama
+on:
+  schedule:
+    - cron: '8,38 22,23,0,1,2,3 * * *'
+    - cron: '38 4,6,8,10,12,14,16,18,20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update_hukamnama.py'
+      - '.github/workflows/daily-hukamnama.yml'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: daily-sgpc-hukamnama
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/update_hukamnama.py
+      - name: Publish a changed Hukamnama
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/hukamnama.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh daily SGPC Hukamnama'
+            git pull --rebase origin main
+            git push origin HEAD:main
+            gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent
+          fi
