@@ -120,7 +120,18 @@
   async function save(row, changes, button) {
     button.disabled = true;
     try {
-      const result = await queue().update(changes).eq('slot',row.slot).eq('revision',row.revision).select('slot').single();
+      const livePost = publicPosts?.get(row.post.slug);
+      const liveCoverChanged = row.status === 'approved' && livePost && changes.post &&
+        changes.post.image !== livePost.image && /^https:\/\//.test(changes.post.image || '');
+      const result = liveCoverChanged
+        ? await window.PrimezAPI.db().rpc('save_live_health_blog_cover', {
+          blog_slot: row.slot, expected_revision: row.revision, updated_post: changes.post,
+          published_date: livePost.first_public_date || row.first_public_date || livePost.date
+        })
+        : await queue().update(changes).eq('slot',row.slot).eq('revision',row.revision).select('slot').single();
+      if (liveCoverChanged && !result.error && result.data !== row.slot) {
+        throw new Error('This blog changed in another session. Reopen it before retrying.');
+      }
       if (result.error) throw new Error(result.error.code === 'PGRST116' ? 'This blog changed in another session. Reopen the library before retrying.' : result.error.message);
       const post = changes.post || row.post;
       if (changes.status === 'approved' || (row.status === 'approved' && changes.post)) {
@@ -137,7 +148,9 @@
       }
       editing = false;
       await refresh(true);
-      if (!message.dataset.failed) message.textContent = 'Saved. Approved changes and removals go live after the website export.';
+      if (!message.dataset.failed) message.textContent = liveCoverChanged
+        ? 'Cover updated on the live website. Other saved changes go live after the website export.'
+        : 'Saved. Approved changes and removals go live after the website export.';
     } catch (error) { message.textContent = error.message; }
     finally { button.disabled = false; }
   }

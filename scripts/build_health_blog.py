@@ -224,7 +224,7 @@ def build():
         seen.add(p['slug']); image_path(p['image']); date.fromisoformat(p['date'])
         if p['tag'] not in tags: raise ValueError(f'Unknown tag {p["tag"]} in {p["slug"]}')
     head, pre, post_html = shell()
-    head = head.replace('topic-page.js?v=20261120k', 'topic-page.js?v=20261129-task18')
+    head = head.replace('topic-page.js?v=20261120k', 'topic-page.js?v=live-cover-20261130')
     OUT.mkdir(exist_ok=True)
 
     # ---- list page ----

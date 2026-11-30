@@ -138,3 +138,36 @@
     const old = btn.innerHTML; btn.textContent = '✓ Copied'; setTimeout(() => { btn.innerHTML = old; }, 1600);
   }));
 })();
+
+/* Refresh only the cover images of health blogs that already have public pages. */
+(async function () {
+  const images = new Map();
+  const add = (path, image) => {
+    const slug = /^\/(?:en\/|hi\/)?health-blog\/([a-z0-9-]+)\/$/.exec(path)?.[1];
+    if (!slug || !image) return;
+    if (!images.has(slug)) images.set(slug, []);
+    images.get(slug).push(image);
+  };
+  add(location.pathname, document.querySelector('.bl-figure img'));
+  for (const link of document.querySelectorAll('a.bl-card, a.hf-feat, a.hf-row, a.bl-lead')) {
+    add(new URL(link.href).pathname, link.querySelector('img'));
+  }
+  if (!images.size || !window.PrimezAPI?.configured) return;
+  const slugs = [...images.keys()];
+  try {
+    for (let start = 0; start < slugs.length; start += 30) {
+      const {data, error} = await window.PrimezAPI.db().rpc('live_health_blog_covers', {
+        blog_slugs: slugs.slice(start, start + 30)
+      });
+      if (error) return;
+      for (const {slug, image} of data) {
+        if (!window.PrimezAPI.safeUrl(image)) continue;
+        for (const img of images.get(slug) || []) {
+          if (img.src !== image) img.src = image;
+        }
+      }
+    }
+  } catch {
+    // The exported cover remains available when the live lookup fails.
+  }
+})();
