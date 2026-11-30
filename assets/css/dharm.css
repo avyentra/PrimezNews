@@ -31,3 +31,21 @@
  .dharm-grid {grid-template-columns:1fr}
  .dharm-wrap {width:calc(100% - 32px)}
 }
+
+@media (max-width:760px) {
+ .dharm-page .pn-compact .pn-topline {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto auto;
+  gap:4px 8px;
+  padding:4px 12px 8px;
+ }
+ .dharm-page .pn-compact .pn-topline > time {
+  grid-column:1/-1;
+  max-width:none;
+  white-space:nowrap;
+  text-align:center;
+ }
+ .dharm-page .pn-compact .pn-context {margin:0}
+ .dharm-page .pn-compact .pn-topline > a {grid-column:2;grid-row:2}
+ .dharm-page .pn-compact .pn-langs {grid-column:3;grid-row:2}
+}
