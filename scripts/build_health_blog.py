@@ -185,7 +185,19 @@ def faq_ld(p):
             'mainEntity': [{'@type': 'Question', 'name': f['q']['en'], 'acceptedAnswer': {'@type': 'Answer', 'text': f['a']['en']}} for f in faq]}
 
 
+def sources_html(p):
+    sources = p.get('sources') or []
+    if not sources:
+        return ''
+    links = ''.join(f'<li><a href="{e(x["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{L(x["label"])}</a></li>' for x in sources if x.get('url', '').startswith('https://'))
+    return '<section class="bl-body"><h2>' + L(T('ਅਧਿਕਾਰਤ ਸਰੋਤ', 'आधिकारिक स्रोत', 'Official sources')) + '</h2><ul>' + links + '</ul></section>' if links else ''
+
+
 def author_box(p):
+    if p.get('consumer_guide'):
+        return ('<aside class="bl-author"><span class="bl-avatar" aria-hidden="true">PN</span><div><b>' + L(p['author']) + '</b><p>'
+                + L(T('ਇਹ ਖ਼ਰੀਦਦਾਰੀ ਮਾਰਗਦਰਸ਼ਨ ਹੈ, ਉਤਪਾਦਾਂ ਦੀ ਲੈਬ ਪਰਖ ਨਹੀਂ।', 'यह खरीदारी मार्गदर्शन है, उत्पादों की प्रयोगशाला जाँच नहीं।', 'This is consumer buying guidance, not laboratory product testing.'))
+                + ' <a href="editorial-policy">' + L(T('ਸੰਪਾਦਕੀ ਨੀਤੀ →', 'संपादकीय नीति →', 'Editorial policy →')) + '</a></p></div></aside>')
     return ('<aside class="bl-author"><span class="bl-avatar" aria-hidden="true">PN</span><div><b>' + L(p['author']) + '</b><p>'
             + L(T('ਆਮ ਜਨਤਕ ਸਿਹਤ ਮਾਰਗਦਰਸ਼ਨ ਦੇ ਆਧਾਰ ’ਤੇ ਤਿਆਰ ਕੀਤਾ ਗਿਆ। ਇਹ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦਾ। ਸਾਡੀ ਸੰਪਾਦਕੀ ਨੀਤੀ ਪੜ੍ਹੋ।',
                 'आम जन-स्वास्थ्य मार्गदर्शन के आधार पर तैयार। यह डॉक्टर की सलाह का विकल्प नहीं है। हमारी संपादकीय नीति पढ़ें।',
@@ -281,8 +293,8 @@ def build():
             '<section class="bl-points"><h2>' + L(T('ਮੁੱਖ ਗੱਲਾਂ', 'मुख्य बातें', 'Key points')) + f'</h2><ul>{points}</ul></section>'
             + toc_html(p['body'], p['slug']) +
             '<div class="bl-body">' + body_html(p['body']) + '</div>'
-            + faq_html(p) +
-            f'<p class="topic-note">{L(DISCLAIMER)}</p>' + author_box(p) + share + AD_WIDE +
+            + faq_html(p) + sources_html(p) +
+            ('' if p.get('consumer_guide') else f'<p class="topic-note">{L(DISCLAIMER)}</p>') + author_box(p) + share + AD_WIDE +
             '<section class="bl-related"><h2 class="topic-section-title">' + L(T('ਹੋਰ ਪੜ੍ਹੋ', 'और पढ़ें', 'Read more')) + '</h2><div class="bl-grid">' + ''.join(card(q, tags) for q in related) + '</div></section>'
             '</article>' + side(active_tags) + '</div></main>')
         ld = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': p['title']['en'], 'description': p['excerpt']['en'],
