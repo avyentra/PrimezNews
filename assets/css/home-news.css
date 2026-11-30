@@ -153,3 +153,9 @@
  .home-paath-grid img {aspect-ratio:2.8/1}
  .home-paath-grid .home-paath-text {min-height:118px;padding-inline:50px}
 }
+
+.home-paath-arrow:hover {background:#253c63}
+.home-paath-toggle {top:8px;left:50%;transform:translateX(-50%);font-size:18px}
+@media(max-width:560px) {
+ .home-paath-arrow:not(.home-paath-toggle) {top:40%}
+}
