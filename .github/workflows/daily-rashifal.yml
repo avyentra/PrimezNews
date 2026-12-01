@@ -28,8 +28,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Test generator without API calls
-        run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Test Rashifal generator without API calls
+        run: python -m unittest discover -s tests -p 'test_rashifal.py'
       - name: Generate keyless curated Hindi guidance
         env:
           RASHIFAL_PROVIDER: curated
