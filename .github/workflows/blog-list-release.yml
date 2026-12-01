@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'assets/css/blog-list.css'
+      - 'data/health-blog.json'
       - 'assets/js/blog-list.js'
       - '.github/workflows/blog-list-release.yml'
 permissions:

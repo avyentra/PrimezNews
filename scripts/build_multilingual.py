@@ -45,6 +45,8 @@ def build():
     posts=json.loads((ROOT/'data/health-blog.json').read_text())['posts']
     entries={}; available=set()
     for p in posts:
+        if p.get('content_language') == 'en':
+            continue  # English-only article uses its canonical unprefixed route
         route='health-blog/'+p['slug']+'/'
         source=ROOT/route/'index.html'
         if source.exists(): entries[route]=(blog_source(source),p)

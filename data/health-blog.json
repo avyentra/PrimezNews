@@ -54,9 +54,1273 @@
       "pa": "ਚਮੜੀ ਦੀ ਦੇਖਭਾਲ",
       "hi": "त्वचा की देखभाल",
       "en": "Skin care"
+    },
+    "health-insurance": {
+      "en": "Health insurance",
+      "pa": "ਸਿਹਤ ਬੀਮਾ",
+      "hi": "स्वास्थ्य बीमा"
     }
   },
   "posts": [
+    {
+      "slug": "new-york-city-health-insurance-2027-usa",
+      "date": "2026-12-01",
+      "first_public_date": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "tag": "health-insurance",
+      "content_language": "en",
+      "target_country": "United States",
+      "target_city": "New York City",
+      "image": "new-york-city-health-insurance-2027-usa.png",
+      "title": {
+        "en": "Best Health Insurance Options in New York City for 2027: Costs, Eligibility and Enrollment Deadlines",
+        "pa": "ਨਿਊਯਾਰਕ ਸਿਟੀ ਵਿੱਚ 2027 ਲਈ ਸਿਹਤ ਬੀਮਾ: ਖ਼ਰਚੇ, ਯੋਗਤਾ ਅਤੇ ਅਰਜ਼ੀ ਦੀਆਂ ਤਾਰੀਖਾਂ",
+        "hi": "न्यूयॉर्क सिटी में 2027 के लिए स्वास्थ्य बीमा: खर्च, पात्रता और नामांकन की तारीखें"
+      },
+      "seo_title": "Best Health Insurance in NYC 2027: Plans & Costs",
+      "excerpt": {
+        "en": "Compare NYC health insurance options for 2027, including individual and family plans, costs, eligibility, subsidies and the December 15 enrollment deadline.",
+        "pa": "ਨਿਊਯਾਰਕ ਵਿੱਚ ਵਿਅਕਤੀਗਤ ਤੇ ਪਰਿਵਾਰਕ ਸਿਹਤ ਬੀਮਾ, ਖ਼ਰਚੇ, ਯੋਗਤਾ ਅਤੇ 15 ਦਸੰਬਰ ਦੀ ਅਰਜ਼ੀ ਦੀ ਮਿਆਦ ਜਾਣੋ।",
+        "hi": "न्यूयॉर्क में व्यक्तिगत व पारिवारिक स्वास्थ्य बीमा, खर्च, पात्रता और 15 दिसंबर की नामांकन समयसीमा जानें।"
+      },
+      "author": {
+        "en": "PrimezNews Editorial Desk",
+        "pa": "ਪ੍ਰਾਈਮਜ਼ਨਿਊਜ਼ ਸੰਪਾਦਕੀ ਡੈਸਕ",
+        "hi": "प्राइमज़न्यूज़ संपादकीय डेस्क"
+      },
+      "keyword": "health insurance NYC 2027",
+      "keywords": [
+        "best health insurance New York City",
+        "affordable health insurance NYC",
+        "health insurance quotes New York",
+        "compare health insurance plans NYC",
+        "private health insurance New York",
+        "individual health insurance NYC",
+        "family health insurance New York",
+        "health insurance for self-employed NYC",
+        "health insurance without a job NYC",
+        "low-cost health insurance New York",
+        "NY State of Health Marketplace",
+        "health insurance tax credits 2027",
+        "New York health insurance enrollment"
+      ],
+      "minutes": 10,
+      "points": [
+        {
+          "en": "Enroll by December 15, 2026, if you want eligible Marketplace coverage to begin January 1, 2027.",
+          "pa": "Enroll by December 15, 2026, if you want eligible Marketplace coverage to begin January 1, 2027.",
+          "hi": "Enroll by December 15, 2026, if you want eligible Marketplace coverage to begin January 1, 2027."
+        },
+        {
+          "en": "Compare annual healthcare expenses rather than monthly premiums alone.",
+          "pa": "Compare annual healthcare expenses rather than monthly premiums alone.",
+          "hi": "Compare annual healthcare expenses rather than monthly premiums alone."
+        },
+        {
+          "en": "Check eligibility for Medicaid, the Essential Plan and financial assistance before purchasing private coverage.",
+          "pa": "Check eligibility for Medicaid, the Essential Plan and financial assistance before purchasing private coverage.",
+          "hi": "Check eligibility for Medicaid, the Essential Plan and financial assistance before purchasing private coverage."
+        },
+        {
+          "en": "Confirm that your preferred doctors, hospitals and prescription medications are covered.",
+          "pa": "Confirm that your preferred doctors, hospitals and prescription medications are covered.",
+          "hi": "Confirm that your preferred doctors, hospitals and prescription medications are covered."
+        }
+      ],
+      "body": [
+        {
+          "p": {
+            "en": "Finding affordable health insurance in New York City is not simply about choosing the lowest monthly premium. A plan that appears inexpensive can become costly when prescription expenses, specialist visits, deductibles and hospital bills enter the picture.",
+            "pa": "Finding affordable health insurance in New York City is not simply about choosing the lowest monthly premium. A plan that appears inexpensive can become costly when prescription expenses, specialist visits, deductibles and hospital bills enter the picture.",
+            "hi": "Finding affordable health insurance in New York City is not simply about choosing the lowest monthly premium. A plan that appears inexpensive can become costly when prescription expenses, specialist visits, deductibles and hospital bills enter the picture."
+          }
+        },
+        {
+          "p": {
+            "en": "For 2027, New Yorkers have an additional reason to review their coverage carefully. The New York State Department of Financial Services has approved an average individual-market premium increase of 6%.",
+            "pa": "For 2027, New Yorkers have an additional reason to review their coverage carefully. The New York State Department of Financial Services has approved an average individual-market premium increase of 6%.",
+            "hi": "For 2027, New Yorkers have an additional reason to review their coverage carefully. The New York State Department of Financial Services has approved an average individual-market premium increase of 6%."
+          }
+        },
+        {
+          "p": {
+            "en": "Whether you are self-employed in Manhattan, raising a family in Queens, working in Brooklyn or looking for coverage after losing your job, choosing the right health insurance requires comparing your actual healthcare needs with the total financial commitment.",
+            "pa": "Whether you are self-employed in Manhattan, raising a family in Queens, working in Brooklyn or looking for coverage after losing your job, choosing the right health insurance requires comparing your actual healthcare needs with the total financial commitment.",
+            "hi": "Whether you are self-employed in Manhattan, raising a family in Queens, working in Brooklyn or looking for coverage after losing your job, choosing the right health insurance requires comparing your actual healthcare needs with the total financial commitment."
+          }
+        },
+        {
+          "p": {
+            "en": "This guide explains the available options, how to compare plans and where to obtain free enrollment assistance.",
+            "pa": "This guide explains the available options, how to compare plans and where to obtain free enrollment assistance.",
+            "hi": "This guide explains the available options, how to compare plans and where to obtain free enrollment assistance."
+          }
+        },
+        {
+          "h2": {
+            "en": "1. New York Health Insurance Enrollment Dates for 2027",
+            "pa": "1. New York Health Insurance Enrollment Dates for 2027",
+            "hi": "1. New York Health Insurance Enrollment Dates for 2027"
+          }
+        },
+        {
+          "p": {
+            "en": "The 2027 Qualified Health Plan enrollment period is currently underway through NY State of Health, New York's official health insurance marketplace.",
+            "pa": "The 2027 Qualified Health Plan enrollment period is currently underway through NY State of Health, New York's official health insurance marketplace.",
+            "hi": "The 2027 Qualified Health Plan enrollment period is currently underway through NY State of Health, New York's official health insurance marketplace."
+          }
+        },
+        {
+          "table": [
+            [
+              {
+                "en": "Enrollment milestone",
+                "pa": "Enrollment milestone",
+                "hi": "Enrollment milestone"
+              },
+              {
+                "en": "Date",
+                "pa": "Date",
+                "hi": "Date"
+              }
+            ],
+            [
+              {
+                "en": "Open enrollment began",
+                "pa": "Open enrollment began",
+                "hi": "Open enrollment began"
+              },
+              {
+                "en": "November 1, 2026",
+                "pa": "November 1, 2026",
+                "hi": "November 1, 2026"
+              }
+            ],
+            [
+              {
+                "en": "Deadline for January 1 coverage",
+                "pa": "Deadline for January 1 coverage",
+                "hi": "Deadline for January 1 coverage"
+              },
+              {
+                "en": "December 15, 2026",
+                "pa": "December 15, 2026",
+                "hi": "December 15, 2026"
+              }
+            ],
+            [
+              {
+                "en": "January coverage begins",
+                "pa": "January coverage begins",
+                "hi": "January coverage begins"
+              },
+              {
+                "en": "January 1, 2027",
+                "pa": "January 1, 2027",
+                "hi": "January 1, 2027"
+              }
+            ],
+            [
+              {
+                "en": "Open enrollment ends",
+                "pa": "Open enrollment ends",
+                "hi": "Open enrollment ends"
+              },
+              {
+                "en": "January 31, 2027",
+                "pa": "January 31, 2027",
+                "hi": "January 31, 2027"
+              }
+            ]
+          ]
+        },
+        {
+          "p": {
+            "en": "December 15 is particularly important for anyone seeking uninterrupted coverage at the beginning of the new year.",
+            "pa": "December 15 is particularly important for anyone seeking uninterrupted coverage at the beginning of the new year.",
+            "hi": "December 15 is particularly important for anyone seeking uninterrupted coverage at the beginning of the new year."
+          }
+        },
+        {
+          "p": {
+            "en": "However, it is not the final date of the entire enrollment period. Consumers applying later should confirm their applicable coverage start date with the Marketplace.",
+            "pa": "However, it is not the final date of the entire enrollment period. Consumers applying later should confirm their applicable coverage start date with the Marketplace.",
+            "hi": "However, it is not the final date of the entire enrollment period. Consumers applying later should confirm their applicable coverage start date with the Marketplace."
+          }
+        },
+        {
+          "p": {
+            "en": "Certain qualifying life events, including losing employer-sponsored coverage, may allow enrollment outside the regular enrollment window.",
+            "pa": "Certain qualifying life events, including losing employer-sponsored coverage, may allow enrollment outside the regular enrollment window.",
+            "hi": "Certain qualifying life events, including losing employer-sponsored coverage, may allow enrollment outside the regular enrollment window."
+          }
+        },
+        {
+          "h2": {
+            "en": "2. What Are the Best Health Insurance Options in NYC?",
+            "pa": "2. What Are the Best Health Insurance Options in NYC?",
+            "hi": "2. What Are the Best Health Insurance Options in NYC?"
+          }
+        },
+        {
+          "p": {
+            "en": "There is no single insurance company or plan that offers the best value for every New Yorker. Eligibility, household income, medical needs and provider networks determine which option makes the most sense.",
+            "pa": "There is no single insurance company or plan that offers the best value for every New Yorker. Eligibility, household income, medical needs and provider networks determine which option makes the most sense.",
+            "hi": "There is no single insurance company or plan that offers the best value for every New Yorker. Eligibility, household income, medical needs and provider networks determine which option makes the most sense."
+          }
+        },
+        {
+          "table": [
+            [
+              {
+                "en": "Coverage option",
+                "pa": "Coverage option",
+                "hi": "Coverage option"
+              },
+              {
+                "en": "Who should consider it?",
+                "pa": "Who should consider it?",
+                "hi": "Who should consider it?"
+              }
+            ],
+            [
+              {
+                "en": "Qualified Health Plans",
+                "pa": "Qualified Health Plans",
+                "hi": "Qualified Health Plans"
+              },
+              {
+                "en": "Individuals and families purchasing private Marketplace coverage",
+                "pa": "Individuals and families purchasing private Marketplace coverage",
+                "hi": "Individuals and families purchasing private Marketplace coverage"
+              }
+            ],
+            [
+              {
+                "en": "Essential Plan",
+                "pa": "Essential Plan",
+                "hi": "Essential Plan"
+              },
+              {
+                "en": "Eligible residents seeking low-cost coverage",
+                "pa": "Eligible residents seeking low-cost coverage",
+                "hi": "Eligible residents seeking low-cost coverage"
+              }
+            ],
+            [
+              {
+                "en": "Medicaid",
+                "pa": "Medicaid",
+                "hi": "Medicaid"
+              },
+              {
+                "en": "People meeting applicable eligibility requirements",
+                "pa": "People meeting applicable eligibility requirements",
+                "hi": "People meeting applicable eligibility requirements"
+              }
+            ],
+            [
+              {
+                "en": "Child Health Plus",
+                "pa": "Child Health Plus",
+                "hi": "Child Health Plus"
+              },
+              {
+                "en": "Families seeking health coverage for eligible children",
+                "pa": "Families seeking health coverage for eligible children",
+                "hi": "Families seeking health coverage for eligible children"
+              }
+            ],
+            [
+              {
+                "en": "Employer-sponsored insurance",
+                "pa": "Employer-sponsored insurance",
+                "hi": "Employer-sponsored insurance"
+              },
+              {
+                "en": "Employees with workplace benefits",
+                "pa": "Employees with workplace benefits",
+                "hi": "Employees with workplace benefits"
+              }
+            ],
+            [
+              {
+                "en": "Medicare",
+                "pa": "Medicare",
+                "hi": "Medicare"
+              },
+              {
+                "en": "People eligible under federal Medicare rules",
+                "pa": "People eligible under federal Medicare rules",
+                "hi": "People eligible under federal Medicare rules"
+              }
+            ],
+            [
+              {
+                "en": "NYC Care",
+                "pa": "NYC Care",
+                "hi": "NYC Care"
+              },
+              {
+                "en": "Eligible residents unable to obtain or afford insurance",
+                "pa": "Eligible residents unable to obtain or afford insurance",
+                "hi": "Eligible residents unable to obtain or afford insurance"
+              }
+            ]
+          ]
+        },
+        {
+          "p": {
+            "en": "NYC Care is a healthcare access program rather than a conventional health insurance policy. Its services are provided through NYC Health + Hospitals.",
+            "pa": "NYC Care is a healthcare access program rather than a conventional health insurance policy. Its services are provided through NYC Health + Hospitals.",
+            "hi": "NYC Care is a healthcare access program rather than a conventional health insurance policy. Its services are provided through NYC Health + Hospitals."
+          }
+        },
+        {
+          "p": {
+            "en": "Start by determining which programs you qualify for instead of immediately requesting private insurance quotes.",
+            "pa": "Start by determining which programs you qualify for instead of immediately requesting private insurance quotes.",
+            "hi": "Start by determining which programs you qualify for instead of immediately requesting private insurance quotes."
+          }
+        },
+        {
+          "h2": {
+            "en": "3. How Much Will Health Insurance Cost in New York in 2027?",
+            "pa": "3. How Much Will Health Insurance Cost in New York in 2027?",
+            "hi": "3. How Much Will Health Insurance Cost in New York in 2027?"
+          }
+        },
+        {
+          "p": {
+            "en": "New York's insurance regulator approved an average 6% increase in individual-market premium rates for 2027, compared with the 20.6% increase originally requested by insurers.",
+            "pa": "New York's insurance regulator approved an average 6% increase in individual-market premium rates for 2027, compared with the 20.6% increase originally requested by insurers.",
+            "hi": "New York's insurance regulator approved an average 6% increase in individual-market premium rates for 2027, compared with the 20.6% increase originally requested by insurers."
+          }
+        },
+        {
+          "p": {
+            "en": "This statewide average does not establish the price of any individual policy.",
+            "pa": "This statewide average does not establish the price of any individual policy.",
+            "hi": "This statewide average does not establish the price of any individual policy."
+          }
+        },
+        {
+          "p": {
+            "en": "Your actual monthly payment will depend on the selected plan, applicable rating region, household coverage and eligibility for financial assistance.",
+            "pa": "Your actual monthly payment will depend on the selected plan, applicable rating region, household coverage and eligibility for financial assistance.",
+            "hi": "Your actual monthly payment will depend on the selected plan, applicable rating region, household coverage and eligibility for financial assistance."
+          }
+        },
+        {
+          "p": {
+            "en": "For example, someone paying $500 per month whose particular premium increases by exactly 6% would pay $530 per month before changes to subsidies.",
+            "pa": "For example, someone paying $500 per month whose particular premium increases by exactly 6% would pay $530 per month before changes to subsidies.",
+            "hi": "For example, someone paying $500 per month whose particular premium increases by exactly 6% would pay $530 per month before changes to subsidies."
+          }
+        },
+        {
+          "p": {
+            "en": "That represents an additional $360 annually.",
+            "pa": "That represents an additional $360 annually.",
+            "hi": "That represents an additional $360 annually."
+          }
+        },
+        {
+          "p": {
+            "en": "This is an illustrative calculation, not a current insurance quote.",
+            "pa": "This is an illustrative calculation, not a current insurance quote.",
+            "hi": "This is an illustrative calculation, not a current insurance quote."
+          }
+        },
+        {
+          "p": {
+            "en": "Consumers should obtain personalized estimates through the official NY State of Health Marketplace.",
+            "pa": "Consumers should obtain personalized estimates through the official NY State of Health Marketplace.",
+            "hi": "Consumers should obtain personalized estimates through the official NY State of Health Marketplace."
+          }
+        },
+        {
+          "h2": {
+            "en": "4. Bronze vs. Silver vs. Gold vs. Platinum Health Insurance",
+            "pa": "4. Bronze vs. Silver vs. Gold vs. Platinum Health Insurance",
+            "hi": "4. Bronze vs. Silver vs. Gold vs. Platinum Health Insurance"
+          }
+        },
+        {
+          "p": {
+            "en": "Marketplace plans are organized into metal categories that reflect different cost-sharing arrangements.",
+            "pa": "Marketplace plans are organized into metal categories that reflect different cost-sharing arrangements.",
+            "hi": "Marketplace plans are organized into metal categories that reflect different cost-sharing arrangements."
+          }
+        },
+        {
+          "table": [
+            [
+              {
+                "en": "Plan category",
+                "pa": "Plan category",
+                "hi": "Plan category"
+              },
+              {
+                "en": "Typical premium tendency",
+                "pa": "Typical premium tendency",
+                "hi": "Typical premium tendency"
+              },
+              {
+                "en": "Typical cost when receiving care",
+                "pa": "Typical cost when receiving care",
+                "hi": "Typical cost when receiving care"
+              }
+            ],
+            [
+              {
+                "en": "Bronze",
+                "pa": "Bronze",
+                "hi": "Bronze"
+              },
+              {
+                "en": "Lower",
+                "pa": "Lower",
+                "hi": "Lower"
+              },
+              {
+                "en": "Higher",
+                "pa": "Higher",
+                "hi": "Higher"
+              }
+            ],
+            [
+              {
+                "en": "Silver",
+                "pa": "Silver",
+                "hi": "Silver"
+              },
+              {
+                "en": "Moderate",
+                "pa": "Moderate",
+                "hi": "Moderate"
+              },
+              {
+                "en": "Moderate",
+                "pa": "Moderate",
+                "hi": "Moderate"
+              }
+            ],
+            [
+              {
+                "en": "Gold",
+                "pa": "Gold",
+                "hi": "Gold"
+              },
+              {
+                "en": "Higher",
+                "pa": "Higher",
+                "hi": "Higher"
+              },
+              {
+                "en": "Lower",
+                "pa": "Lower",
+                "hi": "Lower"
+              }
+            ],
+            [
+              {
+                "en": "Platinum",
+                "pa": "Platinum",
+                "hi": "Platinum"
+              },
+              {
+                "en": "Highest",
+                "pa": "Highest",
+                "hi": "Highest"
+              },
+              {
+                "en": "Generally lowest",
+                "pa": "Generally lowest",
+                "hi": "Generally lowest"
+              }
+            ]
+          ]
+        },
+        {
+          "p": {
+            "en": "Bronze plans may be worth considering if you use relatively few medical services and can manage potentially significant out-of-pocket expenses.",
+            "pa": "Bronze plans may be worth considering if you use relatively few medical services and can manage potentially significant out-of-pocket expenses.",
+            "hi": "Bronze plans may be worth considering if you use relatively few medical services and can manage potentially significant out-of-pocket expenses."
+          }
+        },
+        {
+          "p": {
+            "en": "Silver plans deserve particular attention from consumers eligible for income-based cost-sharing reductions.",
+            "pa": "Silver plans deserve particular attention from consumers eligible for income-based cost-sharing reductions.",
+            "hi": "Silver plans deserve particular attention from consumers eligible for income-based cost-sharing reductions."
+          }
+        },
+        {
+          "p": {
+            "en": "Gold and Platinum plans may offer better overall value for people expecting frequent medical visits, ongoing treatment or expensive covered prescriptions.",
+            "pa": "Gold and Platinum plans may offer better overall value for people expecting frequent medical visits, ongoing treatment or expensive covered prescriptions.",
+            "hi": "Gold and Platinum plans may offer better overall value for people expecting frequent medical visits, ongoing treatment or expensive covered prescriptions."
+          }
+        },
+        {
+          "p": {
+            "en": "These categories do not indicate the quality of medical care. Compare the actual policy documents, because benefits and costs vary.",
+            "pa": "These categories do not indicate the quality of medical care. Compare the actual policy documents, because benefits and costs vary.",
+            "hi": "These categories do not indicate the quality of medical care. Compare the actual policy documents, because benefits and costs vary."
+          }
+        },
+        {
+          "h2": {
+            "en": "5. The True Annual Cost of Health Insurance",
+            "pa": "5. The True Annual Cost of Health Insurance",
+            "hi": "5. The True Annual Cost of Health Insurance"
+          }
+        },
+        {
+          "p": {
+            "en": "One common mistake when comparing health insurance quotes in New York is focusing exclusively on the monthly payment.",
+            "pa": "One common mistake when comparing health insurance quotes in New York is focusing exclusively on the monthly payment.",
+            "hi": "One common mistake when comparing health insurance quotes in New York is focusing exclusively on the monthly payment."
+          }
+        },
+        {
+          "p": {
+            "en": "A more useful calculation is:",
+            "pa": "A more useful calculation is:",
+            "hi": "A more useful calculation is:"
+          }
+        },
+        {
+          "p": {
+            "en": "Estimated annual cost = 12 monthly premiums + expected out-of-pocket healthcare expenses.",
+            "pa": "Estimated annual cost = 12 monthly premiums + expected out-of-pocket healthcare expenses.",
+            "hi": "Estimated annual cost = 12 monthly premiums + expected out-of-pocket healthcare expenses."
+          }
+        },
+        {
+          "p": {
+            "en": "Consider two hypothetical insurance plans:",
+            "pa": "Consider two hypothetical insurance plans:",
+            "hi": "Consider two hypothetical insurance plans:"
+          }
+        },
+        {
+          "table": [
+            [
+              {
+                "en": "Expense",
+                "pa": "Expense",
+                "hi": "Expense"
+              },
+              {
+                "en": "Plan A",
+                "pa": "Plan A",
+                "hi": "Plan A"
+              },
+              {
+                "en": "Plan B",
+                "pa": "Plan B",
+                "hi": "Plan B"
+              }
+            ],
+            [
+              {
+                "en": "Monthly premium",
+                "pa": "Monthly premium",
+                "hi": "Monthly premium"
+              },
+              {
+                "en": "$350",
+                "pa": "$350",
+                "hi": "$350"
+              },
+              {
+                "en": "$500",
+                "pa": "$500",
+                "hi": "$500"
+              }
+            ],
+            [
+              {
+                "en": "Annual premiums",
+                "pa": "Annual premiums",
+                "hi": "Annual premiums"
+              },
+              {
+                "en": "$4,200",
+                "pa": "$4,200",
+                "hi": "$4,200"
+              },
+              {
+                "en": "$6,000",
+                "pa": "$6,000",
+                "hi": "$6,000"
+              }
+            ],
+            [
+              {
+                "en": "Estimated annual out-of-pocket expenses",
+                "pa": "Estimated annual out-of-pocket expenses",
+                "hi": "Estimated annual out-of-pocket expenses"
+              },
+              {
+                "en": "$3,500",
+                "pa": "$3,500",
+                "hi": "$3,500"
+              },
+              {
+                "en": "$1,200",
+                "pa": "$1,200",
+                "hi": "$1,200"
+              }
+            ],
+            [
+              {
+                "en": "Estimated total annual cost",
+                "pa": "Estimated total annual cost",
+                "hi": "Estimated total annual cost"
+              },
+              {
+                "en": "$7,700",
+                "pa": "$7,700",
+                "hi": "$7,700"
+              },
+              {
+                "en": "$7,200",
+                "pa": "$7,200",
+                "hi": "$7,200"
+              }
+            ]
+          ]
+        },
+        {
+          "p": {
+            "en": "In this example, Plan B costs $150 more each month but could save $500 over the year under the assumed medical usage.",
+            "pa": "In this example, Plan B costs $150 more each month but could save $500 over the year under the assumed medical usage.",
+            "hi": "In this example, Plan B costs $150 more each month but could save $500 over the year under the assumed medical usage."
+          }
+        },
+        {
+          "p": {
+            "en": "If the consumer receives substantially less medical care, the outcome could reverse.",
+            "pa": "If the consumer receives substantially less medical care, the outcome could reverse.",
+            "hi": "If the consumer receives substantially less medical care, the outcome could reverse."
+          }
+        },
+        {
+          "p": {
+            "en": "These figures are original hypothetical budgeting scenarios, not advertised New York insurance rates.",
+            "pa": "These figures are original hypothetical budgeting scenarios, not advertised New York insurance rates.",
+            "hi": "These figures are original hypothetical budgeting scenarios, not advertised New York insurance rates."
+          }
+        },
+        {
+          "p": {
+            "en": "Also compare each policy's out-of-pocket maximum. Adding annual premiums to that maximum can help estimate potential spending in a high-use year for covered, in-network services. Non-covered services and certain out-of-network costs may fall outside that protection.",
+            "pa": "Also compare each policy's out-of-pocket maximum. Adding annual premiums to that maximum can help estimate potential spending in a high-use year for covered, in-network services. Non-covered services and certain out-of-network costs may fall outside that protection.",
+            "hi": "Also compare each policy's out-of-pocket maximum. Adding annual premiums to that maximum can help estimate potential spending in a high-use year for covered, in-network services. Non-covered services and certain out-of-network costs may fall outside that protection."
+          }
+        },
+        {
+          "h2": {
+            "en": "6. Affordable Health Insurance for Self-Employed New Yorkers",
+            "pa": "6. Affordable Health Insurance for Self-Employed New Yorkers",
+            "hi": "6. Affordable Health Insurance for Self-Employed New Yorkers"
+          }
+        },
+        {
+          "p": {
+            "en": "Freelancers, independent contractors, consultants, delivery workers and small business owners frequently need to arrange their own health coverage.",
+            "pa": "Freelancers, independent contractors, consultants, delivery workers and small business owners frequently need to arrange their own health coverage.",
+            "hi": "Freelancers, independent contractors, consultants, delivery workers and small business owners frequently need to arrange their own health coverage."
+          }
+        },
+        {
+          "p": {
+            "en": "If your earnings fluctuate, prepare a realistic estimate of your expected annual household income. The Marketplace uses applicable income and household information to assess eligibility for financial assistance.",
+            "pa": "If your earnings fluctuate, prepare a realistic estimate of your expected annual household income. The Marketplace uses applicable income and household information to assess eligibility for financial assistance.",
+            "hi": "If your earnings fluctuate, prepare a realistic estimate of your expected annual household income. The Marketplace uses applicable income and household information to assess eligibility for financial assistance."
+          }
+        },
+        {
+          "p": {
+            "en": "Do not rely exclusively on last month's earnings.",
+            "pa": "Do not rely exclusively on last month's earnings.",
+            "hi": "Do not rely exclusively on last month's earnings."
+          }
+        },
+        {
+          "p": {
+            "en": "Review your income estimate during the year and report relevant changes. Incorrect income projections can affect premium tax credits and may create financial consequences when filing federal tax returns.",
+            "pa": "Review your income estimate during the year and report relevant changes. Incorrect income projections can affect premium tax credits and may create financial consequences when filing federal tax returns.",
+            "hi": "Review your income estimate during the year and report relevant changes. Incorrect income projections can affect premium tax credits and may create financial consequences when filing federal tax returns."
+          }
+        },
+        {
+          "p": {
+            "en": "Self-employed residents should compare:",
+            "pa": "Self-employed residents should compare:",
+            "hi": "Self-employed residents should compare:"
+          }
+        },
+        {
+          "ul": [
+            {
+              "en": "Monthly premiums after eligible financial assistance.",
+              "pa": "Monthly premiums after eligible financial assistance.",
+              "hi": "Monthly premiums after eligible financial assistance."
+            },
+            {
+              "en": "Deductibles and out-of-pocket maximums.",
+              "pa": "Deductibles and out-of-pocket maximums.",
+              "hi": "Deductibles and out-of-pocket maximums."
+            },
+            {
+              "en": "Prescription drug coverage.",
+              "pa": "Prescription drug coverage.",
+              "hi": "Prescription drug coverage."
+            },
+            {
+              "en": "Specialist access.",
+              "pa": "Specialist access.",
+              "hi": "Specialist access."
+            },
+            {
+              "en": "Provider networks near home and work.",
+              "pa": "Provider networks near home and work.",
+              "hi": "Provider networks near home and work."
+            },
+            {
+              "en": "Potential costs during a year with significant medical needs.",
+              "pa": "Potential costs during a year with significant medical needs.",
+              "hi": "Potential costs during a year with significant medical needs."
+            }
+          ]
+        },
+        {
+          "p": {
+            "en": "If you are transitioning from salaried employment to freelance work, review Marketplace enrollment options and any available continuation coverage before your existing insurance ends.",
+            "pa": "If you are transitioning from salaried employment to freelance work, review Marketplace enrollment options and any available continuation coverage before your existing insurance ends.",
+            "hi": "If you are transitioning from salaried employment to freelance work, review Marketplace enrollment options and any available continuation coverage before your existing insurance ends."
+          }
+        },
+        {
+          "h2": {
+            "en": "7. Choosing Family Health Insurance in New York City",
+            "pa": "7. Choosing Family Health Insurance in New York City",
+            "hi": "7. Choosing Family Health Insurance in New York City"
+          }
+        },
+        {
+          "p": {
+            "en": "Families should examine the healthcare requirements of each household member rather than selecting a policy based solely on the advertised family premium.",
+            "pa": "Families should examine the healthcare requirements of each household member rather than selecting a policy based solely on the advertised family premium.",
+            "hi": "Families should examine the healthcare requirements of each household member rather than selecting a policy based solely on the advertised family premium."
+          }
+        },
+        {
+          "p": {
+            "en": "A family with young children may prioritize pediatric care, vaccinations and nearby urgent care facilities. A household with ongoing medical needs may require access to particular specialists or prescription medications.",
+            "pa": "A family with young children may prioritize pediatric care, vaccinations and nearby urgent care facilities. A household with ongoing medical needs may require access to particular specialists or prescription medications.",
+            "hi": "A family with young children may prioritize pediatric care, vaccinations and nearby urgent care facilities. A household with ongoing medical needs may require access to particular specialists or prescription medications."
+          }
+        },
+        {
+          "p": {
+            "en": "Children may qualify for Child Health Plus even when their parents need a different coverage arrangement.",
+            "pa": "Children may qualify for Child Health Plus even when their parents need a different coverage arrangement.",
+            "hi": "Children may qualify for Child Health Plus even when their parents need a different coverage arrangement."
+          }
+        },
+        {
+          "p": {
+            "en": "Review both individual and family deductibles, along with how the policy applies its out-of-pocket limits.",
+            "pa": "Review both individual and family deductibles, along with how the policy applies its out-of-pocket limits.",
+            "hi": "Review both individual and family deductibles, along with how the policy applies its out-of-pocket limits."
+          }
+        },
+        {
+          "p": {
+            "en": "The most practical family health insurance option is one that balances manageable routine expenses with protection against unexpected medical costs.",
+            "pa": "The most practical family health insurance option is one that balances manageable routine expenses with protection against unexpected medical costs.",
+            "hi": "The most practical family health insurance option is one that balances manageable routine expenses with protection against unexpected medical costs."
+          }
+        },
+        {
+          "h2": {
+            "en": "8. Compare Provider Networks Across New York City's Five Boroughs",
+            "pa": "8. Compare Provider Networks Across New York City's Five Boroughs",
+            "hi": "8. Compare Provider Networks Across New York City's Five Boroughs"
+          }
+        },
+        {
+          "p": {
+            "en": "Health insurance decisions in NYC should account for geography.",
+            "pa": "Health insurance decisions in NYC should account for geography.",
+            "hi": "Health insurance decisions in NYC should account for geography."
+          }
+        },
+        {
+          "p": {
+            "en": "Someone living in Queens and commuting to Manhattan may need convenient healthcare access in both locations.",
+            "pa": "Someone living in Queens and commuting to Manhattan may need convenient healthcare access in both locations.",
+            "hi": "Someone living in Queens and commuting to Manhattan may need convenient healthcare access in both locations."
+          }
+        },
+        {
+          "p": {
+            "en": "Before enrolling, consider your routine across:",
+            "pa": "Before enrolling, consider your routine across:",
+            "hi": "Before enrolling, consider your routine across:"
+          }
+        },
+        {
+          "ul": [
+            {
+              "en": "Manhattan",
+              "pa": "Manhattan",
+              "hi": "Manhattan"
+            },
+            {
+              "en": "Brooklyn",
+              "pa": "Brooklyn",
+              "hi": "Brooklyn"
+            },
+            {
+              "en": "Queens",
+              "pa": "Queens",
+              "hi": "Queens"
+            },
+            {
+              "en": "The Bronx",
+              "pa": "The Bronx",
+              "hi": "The Bronx"
+            },
+            {
+              "en": "Staten Island",
+              "pa": "Staten Island",
+              "hi": "Staten Island"
+            }
+          ]
+        },
+        {
+          "p": {
+            "en": "If you prefer physicians associated with Mount Sinai, NYU Langone, NewYork-Presbyterian, Northwell Health or NYC Health + Hospitals, confirm their participation in the exact insurance product you are considering.",
+            "pa": "If you prefer physicians associated with Mount Sinai, NYU Langone, NewYork-Presbyterian, Northwell Health or NYC Health + Hospitals, confirm their participation in the exact insurance product you are considering.",
+            "hi": "If you prefer physicians associated with Mount Sinai, NYU Langone, NewYork-Presbyterian, Northwell Health or NYC Health + Hospitals, confirm their participation in the exact insurance product you are considering."
+          }
+        },
+        {
+          "p": {
+            "en": "An insurer may offer multiple plans with different provider networks. Recognizing the insurer's brand does not establish that your particular doctor accepts every plan it sells.",
+            "pa": "An insurer may offer multiple plans with different provider networks. Recognizing the insurer's brand does not establish that your particular doctor accepts every plan it sells.",
+            "hi": "An insurer may offer multiple plans with different provider networks. Recognizing the insurer's brand does not establish that your particular doctor accepts every plan it sells."
+          }
+        },
+        {
+          "p": {
+            "en": "Check directly with both the insurance company and the healthcare provider before making a decision.",
+            "pa": "Check directly with both the insurance company and the healthcare provider before making a decision.",
+            "hi": "Check directly with both the insurance company and the healthcare provider before making a decision."
+          }
+        },
+        {
+          "h2": {
+            "en": "9. Can You Get Health Insurance Without a Job in NYC?",
+            "pa": "9. Can You Get Health Insurance Without a Job in NYC?",
+            "hi": "9. Can You Get Health Insurance Without a Job in NYC?"
+          }
+        },
+        {
+          "p": {
+            "en": "Employment is not the only route to healthcare coverage in New York.",
+            "pa": "Employment is not the only route to healthcare coverage in New York.",
+            "hi": "Employment is not the only route to healthcare coverage in New York."
+          }
+        },
+        {
+          "p": {
+            "en": "Depending on your circumstances, you may qualify for Marketplace financial assistance, Medicaid or the Essential Plan.",
+            "pa": "Depending on your circumstances, you may qualify for Marketplace financial assistance, Medicaid or the Essential Plan.",
+            "hi": "Depending on your circumstances, you may qualify for Marketplace financial assistance, Medicaid or the Essential Plan."
+          }
+        },
+        {
+          "p": {
+            "en": "The Essential Plan offers coverage without a monthly premium to qualifying residents. Eligibility rules have changed, so avoid relying on older income-limit charts when assessing your 2027 options.",
+            "pa": "The Essential Plan offers coverage without a monthly premium to qualifying residents. Eligibility rules have changed, so avoid relying on older income-limit charts when assessing your 2027 options.",
+            "hi": "The Essential Plan offers coverage without a monthly premium to qualifying residents. Eligibility rules have changed, so avoid relying on older income-limit charts when assessing your 2027 options."
+          }
+        },
+        {
+          "p": {
+            "en": "New Yorkers unable to qualify for or afford insurance may also explore NYC Care.",
+            "pa": "New Yorkers unable to qualify for or afford insurance may also explore NYC Care.",
+            "hi": "New Yorkers unable to qualify for or afford insurance may also explore NYC Care."
+          }
+        },
+        {
+          "p": {
+            "en": "An enrollment counselor can explain available programs and help identify an appropriate coverage pathway.",
+            "pa": "An enrollment counselor can explain available programs and help identify an appropriate coverage pathway.",
+            "hi": "An enrollment counselor can explain available programs and help identify an appropriate coverage pathway."
+          }
+        },
+        {
+          "p": {
+            "en": "Do not assume that losing your job automatically makes you ineligible for health insurance.",
+            "pa": "Do not assume that losing your job automatically makes you ineligible for health insurance.",
+            "hi": "Do not assume that losing your job automatically makes you ineligible for health insurance."
+          }
+        },
+        {
+          "h2": {
+            "en": "10. Prescription Drugs, Dental Care and Mental Health Coverage",
+            "pa": "10. Prescription Drugs, Dental Care and Mental Health Coverage",
+            "hi": "10. Prescription Drugs, Dental Care and Mental Health Coverage"
+          }
+        },
+        {
+          "p": {
+            "en": "A competitive monthly premium can hide important differences in healthcare expenses.",
+            "pa": "A competitive monthly premium can hide important differences in healthcare expenses.",
+            "hi": "A competitive monthly premium can hide important differences in healthcare expenses."
+          }
+        },
+        {
+          "p": {
+            "en": "Before purchasing a plan, review its prescription drug formulary. Confirm whether medications you currently use are covered and whether prior authorization or other restrictions apply.",
+            "pa": "Before purchasing a plan, review its prescription drug formulary. Confirm whether medications you currently use are covered and whether prior authorization or other restrictions apply.",
+            "hi": "Before purchasing a plan, review its prescription drug formulary. Confirm whether medications you currently use are covered and whether prior authorization or other restrictions apply."
+          }
+        },
+        {
+          "p": {
+            "en": "Check mental health benefits, including access to participating therapists and psychiatrists.",
+            "pa": "Check mental health benefits, including access to participating therapists and psychiatrists.",
+            "hi": "Check mental health benefits, including access to participating therapists and psychiatrists."
+          }
+        },
+        {
+          "p": {
+            "en": "If dental or vision benefits are important to you, establish whether they are included or require separate coverage.",
+            "pa": "If dental or vision benefits are important to you, establish whether they are included or require separate coverage.",
+            "hi": "If dental or vision benefits are important to you, establish whether they are included or require separate coverage."
+          }
+        },
+        {
+          "p": {
+            "en": "An insurance plan that supports your existing healthcare routine may offer more value than a cheaper policy that makes access difficult.",
+            "pa": "An insurance plan that supports your existing healthcare routine may offer more value than a cheaper policy that makes access difficult.",
+            "hi": "An insurance plan that supports your existing healthcare routine may offer more value than a cheaper policy that makes access difficult."
+          }
+        },
+        {
+          "h2": {
+            "en": "11. How to Apply for New York Health Insurance",
+            "pa": "11. How to Apply for New York Health Insurance",
+            "hi": "11. How to Apply for New York Health Insurance"
+          }
+        },
+        {
+          "p": {
+            "en": "Start with the official NY State of Health Marketplace.",
+            "pa": "Start with the official NY State of Health Marketplace.",
+            "hi": "Start with the official NY State of Health Marketplace."
+          }
+        },
+        {
+          "p": {
+            "en": "Its comparison tool allows consumers to explore estimated plan costs without immediately creating an account.",
+            "pa": "Its comparison tool allows consumers to explore estimated plan costs without immediately creating an account.",
+            "hi": "Its comparison tool allows consumers to explore estimated plan costs without immediately creating an account."
+          }
+        },
+        {
+          "p": {
+            "en": "Enter your ZIP code, review potential eligibility and compare available coverage. Prepare the household, income and other information requested by the Marketplace before completing an application.",
+            "pa": "Enter your ZIP code, review potential eligibility and compare available coverage. Prepare the household, income and other information requested by the Marketplace before completing an application.",
+            "hi": "Enter your ZIP code, review potential eligibility and compare available coverage. Prepare the household, income and other information requested by the Marketplace before completing an application."
+          }
+        },
+        {
+          "p": {
+            "en": "Once you have selected a plan, follow the insurer's instructions for any required initial premium payment. Confirm your enrollment and effective date before assuming coverage is active.",
+            "pa": "Once you have selected a plan, follow the insurer's instructions for any required initial premium payment. Confirm your enrollment and effective date before assuming coverage is active.",
+            "hi": "Once you have selected a plan, follow the insurer's instructions for any required initial premium payment. Confirm your enrollment and effective date before assuming coverage is active."
+          }
+        },
+        {
+          "p": {
+            "en": "Free enrollment assistance is available:",
+            "pa": "Free enrollment assistance is available:",
+            "hi": "Free enrollment assistance is available:"
+          }
+        },
+        {
+          "p": {
+            "en": "NY State of Health: 855-355-5777",
+            "pa": "NY State of Health: 855-355-5777",
+            "hi": "NY State of Health: 855-355-5777"
+          }
+        },
+        {
+          "p": {
+            "en": "NYC Health Department: 866-467-8733",
+            "pa": "NYC Health Department: 866-467-8733",
+            "hi": "NYC Health Department: 866-467-8733"
+          }
+        },
+        {
+          "p": {
+            "en": "You can also visit nyc.gov/healthcoverage for local assistance.",
+            "pa": "You can also visit nyc.gov/healthcoverage for local assistance.",
+            "hi": "You can also visit nyc.gov/healthcoverage for local assistance."
+          }
+        },
+        {
+          "h2": {
+            "en": "12. Common Health Insurance Buying Mistakes",
+            "pa": "12. Common Health Insurance Buying Mistakes",
+            "hi": "12. Common Health Insurance Buying Mistakes"
+          }
+        },
+        {
+          "p": {
+            "en": "Avoid choosing a policy based entirely on an attractive monthly rate.",
+            "pa": "Avoid choosing a policy based entirely on an attractive monthly rate.",
+            "hi": "Avoid choosing a policy based entirely on an attractive monthly rate."
+          }
+        },
+        {
+          "p": {
+            "en": "Other common mistakes include assuming a preferred hospital is covered, overlooking medication restrictions, using outdated income estimates and failing to review renewal notices.",
+            "pa": "Other common mistakes include assuming a preferred hospital is covered, overlooking medication restrictions, using outdated income estimates and failing to review renewal notices.",
+            "hi": "Other common mistakes include assuming a preferred hospital is covered, overlooking medication restrictions, using outdated income estimates and failing to review renewal notices."
+          }
+        },
+        {
+          "p": {
+            "en": "Be cautious when visiting websites that advertise unusually cheap health insurance without clearly explaining the policy's benefits, exclusions and limitations.",
+            "pa": "Be cautious when visiting websites that advertise unusually cheap health insurance without clearly explaining the policy's benefits, exclusions and limitations.",
+            "hi": "Be cautious when visiting websites that advertise unusually cheap health insurance without clearly explaining the policy's benefits, exclusions and limitations."
+          }
+        },
+        {
+          "p": {
+            "en": "Use the official Marketplace or a properly licensed insurance professional when obtaining enrollment assistance.",
+            "pa": "Use the official Marketplace or a properly licensed insurance professional when obtaining enrollment assistance.",
+            "hi": "Use the official Marketplace or a properly licensed insurance professional when obtaining enrollment assistance."
+          }
+        },
+        {
+          "p": {
+            "en": "Never provide sensitive personal or financial information through an unverified website.",
+            "pa": "Never provide sensitive personal or financial information through an unverified website.",
+            "hi": "Never provide sensitive personal or financial information through an unverified website."
+          }
+        },
+        {
+          "h2": {
+            "en": "Final Thoughts",
+            "pa": "Final Thoughts",
+            "hi": "Final Thoughts"
+          }
+        },
+        {
+          "p": {
+            "en": "Choosing the best health insurance in New York City for 2027 requires more than finding the lowest premium.",
+            "pa": "Choosing the best health insurance in New York City for 2027 requires more than finding the lowest premium.",
+            "hi": "Choosing the best health insurance in New York City for 2027 requires more than finding the lowest premium."
+          }
+        },
+        {
+          "p": {
+            "en": "Start with your eligibility, estimate annual expenses, verify provider networks and compare coverage against the healthcare needs of your household.",
+            "pa": "Start with your eligibility, estimate annual expenses, verify provider networks and compare coverage against the healthcare needs of your household.",
+            "hi": "Start with your eligibility, estimate annual expenses, verify provider networks and compare coverage against the healthcare needs of your household."
+          }
+        },
+        {
+          "p": {
+            "en": "If you need coverage beginning January 1, act before the December 15 deadline.",
+            "pa": "If you need coverage beginning January 1, act before the December 15 deadline.",
+            "hi": "If you need coverage beginning January 1, act before the December 15 deadline."
+          }
+        },
+        {
+          "p": {
+            "en": "A well-chosen policy should offer both practical healthcare access and financial protection without creating an unnecessarily expensive monthly commitment.",
+            "pa": "A well-chosen policy should offer both practical healthcare access and financial protection without creating an unnecessarily expensive monthly commitment.",
+            "hi": "A well-chosen policy should offer both practical healthcare access and financial protection without creating an unnecessarily expensive monthly commitment."
+          }
+        },
+        {
+          "h2": {
+            "en": "Research Sources and Editorial Methodology",
+            "pa": "Research Sources and Editorial Methodology",
+            "hi": "Research Sources and Editorial Methodology"
+          }
+        },
+        {
+          "p": {
+            "en": "This article was prepared using public government guidance and original illustrative financial calculations. Sources were consulted on December 1, 2026, IST.",
+            "pa": "This article was prepared using public government guidance and original illustrative financial calculations. Sources were consulted on December 1, 2026, IST.",
+            "hi": "This article was prepared using public government guidance and original illustrative financial calculations. Sources were consulted on December 1, 2026, IST."
+          }
+        },
+        {
+          "p": {
+            "en": "Disclaimer: This AI-assisted editorial article provides general educational information and does not constitute personalized insurance, financial, tax or medical advice. Eligibility, premiums, subsidies and coverage terms may change. No individual insurance policies were independently tested or ranked. Consult official enrollment counselors or a licensed insurance professional for personal recommendations.",
+            "pa": "Disclaimer: This AI-assisted editorial article provides general educational information and does not constitute personalized insurance, financial, tax or medical advice. Eligibility, premiums, subsidies and coverage terms may change. No individual insurance policies were independently tested or ranked. Consult official enrollment counselors or a licensed insurance professional for personal recommendations.",
+            "hi": "Disclaimer: This AI-assisted editorial article provides general educational information and does not constitute personalized insurance, financial, tax or medical advice. Eligibility, premiums, subsidies and coverage terms may change. No individual insurance policies were independently tested or ranked. Consult official enrollment counselors or a licensed insurance professional for personal recommendations."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "What is the cheapest health insurance in New York City for 2027?",
+            "pa": "What is the cheapest health insurance in New York City for 2027?",
+            "hi": "What is the cheapest health insurance in New York City for 2027?"
+          },
+          "a": {
+            "en": "Eligible residents may qualify for Medicaid or the Essential Plan. For private coverage, the lowest-cost option depends on available policies, household circumstances and financial assistance.",
+            "pa": "Eligible residents may qualify for Medicaid or the Essential Plan. For private coverage, the lowest-cost option depends on available policies, household circumstances and financial assistance.",
+            "hi": "Eligible residents may qualify for Medicaid or the Essential Plan. For private coverage, the lowest-cost option depends on available policies, household circumstances and financial assistance."
+          }
+        },
+        {
+          "q": {
+            "en": "Can I purchase health insurance as a freelancer in NYC?",
+            "pa": "Can I purchase health insurance as a freelancer in NYC?",
+            "hi": "Can I purchase health insurance as a freelancer in NYC?"
+          },
+          "a": {
+            "en": "Yes. Freelancers can explore individual Marketplace coverage and other programs for which they may qualify.",
+            "pa": "Yes. Freelancers can explore individual Marketplace coverage and other programs for which they may qualify.",
+            "hi": "Yes. Freelancers can explore individual Marketplace coverage and other programs for which they may qualify."
+          }
+        },
+        {
+          "q": {
+            "en": "Is December 15 the final enrollment deadline?",
+            "pa": "Is December 15 the final enrollment deadline?",
+            "hi": "Is December 15 the final enrollment deadline?"
+          },
+          "a": {
+            "en": "No. December 15, 2026, is the enrollment deadline for January 1 coverage under the published NYC guidance. The regular Qualified Health Plan enrollment period ends January 31, 2027.",
+            "pa": "No. December 15, 2026, is the enrollment deadline for January 1 coverage under the published NYC guidance. The regular Qualified Health Plan enrollment period ends January 31, 2027.",
+            "hi": "No. December 15, 2026, is the enrollment deadline for January 1 coverage under the published NYC guidance. The regular Qualified Health Plan enrollment period ends January 31, 2027."
+          }
+        },
+        {
+          "q": {
+            "en": "Can I keep my current doctor when changing insurance?",
+            "pa": "Can I keep my current doctor when changing insurance?",
+            "hi": "Can I keep my current doctor when changing insurance?"
+          },
+          "a": {
+            "en": "Possibly. Verify that your doctor participates in the exact new plan's provider network before switching.",
+            "pa": "Possibly. Verify that your doctor participates in the exact new plan's provider network before switching.",
+            "hi": "Possibly. Verify that your doctor participates in the exact new plan's provider network before switching."
+          }
+        },
+        {
+          "q": {
+            "en": "Is private health insurance better than public coverage?",
+            "pa": "Is private health insurance better than public coverage?",
+            "hi": "Is private health insurance better than public coverage?"
+          },
+          "a": {
+            "en": "Not necessarily. The appropriate option depends on eligibility, benefits, provider access and total costs.",
+            "pa": "Not necessarily. The appropriate option depends on eligibility, benefits, provider access and total costs.",
+            "hi": "Not necessarily. The appropriate option depends on eligibility, benefits, provider access and total costs."
+          }
+        },
+        {
+          "q": {
+            "en": "Where can I compare official New York health insurance quotes?",
+            "pa": "Where can I compare official New York health insurance quotes?",
+            "hi": "Where can I compare official New York health insurance quotes?"
+          },
+          "a": {
+            "en": "Visit the NY State of Health Marketplace to explore available plans and personalized cost estimates.",
+            "pa": "Visit the NY State of Health Marketplace to explore available plans and personalized cost estimates.",
+            "hi": "Visit the NY State of Health Marketplace to explore available plans and personalized cost estimates."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nyc.gov/site/doh/health/health-topics/health-insurance.page",
+          "label": {
+            "en": "NYC Health Department — 2027 health insurance enrollment",
+            "pa": "NYC Health Department — 2027 health insurance enrollment",
+            "hi": "NYC Health Department — 2027 health insurance enrollment"
+          }
+        },
+        {
+          "url": "https://nystateofhealth.ny.gov/",
+          "label": {
+            "en": "NY State of Health — Official Marketplace",
+            "pa": "NY State of Health — Official Marketplace",
+            "hi": "NY State of Health — Official Marketplace"
+          }
+        },
+        {
+          "url": "https://myportal.dfs.ny.gov/en/web/prior-approval/ind-and-sg-medical/summary-of-2027-requested-rate-actions",
+          "label": {
+            "en": "New York Department of Financial Services — 2027 approved premium changes",
+            "pa": "New York Department of Financial Services — 2027 approved premium changes",
+            "hi": "New York Department of Financial Services — 2027 approved premium changes"
+          }
+        },
+        {
+          "url": "https://www.healthcare.gov/choose-a-plan/plans-categories/",
+          "label": {
+            "en": "HealthCare.gov — Health plan categories",
+            "pa": "HealthCare.gov — Health plan categories",
+            "hi": "HealthCare.gov — Health plan categories"
+          }
+        },
+        {
+          "url": "https://www.healthcare.gov/choose-a-plan/your-total-costs/",
+          "label": {
+            "en": "HealthCare.gov — Understanding total healthcare costs",
+            "pa": "HealthCare.gov — Understanding total healthcare costs",
+            "hi": "HealthCare.gov — Understanding total healthcare costs"
+          }
+        },
+        {
+          "url": "https://access.nyc.gov/programs/essential-plan/",
+          "label": {
+            "en": "ACCESS NYC — Essential Plan",
+            "pa": "ACCESS NYC — Essential Plan",
+            "hi": "ACCESS NYC — Essential Plan"
+          }
+        },
+        {
+          "url": "https://www.nyccare.nyc/about/",
+          "label": {
+            "en": "NYC Care — Healthcare access program",
+            "pa": "NYC Care — Healthcare access program",
+            "hi": "NYC Care — Healthcare access program"
+          }
+        },
+        {
+          "url": "https://nystateofhealth.ny.gov/specialenrollment",
+          "label": {
+            "en": "NY State of Health — Special enrollment periods",
+            "pa": "NY State of Health — Special enrollment periods",
+            "hi": "NY State of Health — Special enrollment periods"
+          }
+        }
+      ],
+      "consumer_guide": true,
+      "auto": false
+    },
     {
       "faq": [
         {

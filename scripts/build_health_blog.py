@@ -63,6 +63,10 @@ def image_path(name):
         r'[0-9a-f-]{36}/[0-9a-f-]{36}\.(jpg|png|webp)', name[len(upload_prefix):]
     ):
         return name
+    if re.fullmatch(r'[a-z0-9-]+\\.png', name or ''):
+        if not (ROOT / 'assets' / 'images' / name).is_file():
+            raise ValueError(f'Image assets/{name} not found')
+        return f'assets/images/{name}'
     if not re.fullmatch(r'[a-z0-9-]+', name or ''):
         raise ValueError(f'Bad image name: {name!r} (use a file name from assets/, without .webp)')
     if not (ROOT / 'assets' / 'images' / f'{name}.webp').exists():
@@ -321,7 +325,7 @@ def build():
             '<section class="bl-related"><h2 class="topic-section-title">' + L(T('ਹੋਰ ਪੜ੍ਹੋ', 'और पढ़ें', 'Read more')) + '</h2><div class="bl-grid">' + ''.join(card(q, tags) for q in related) + '</div></section>'
             '</article>' + side(active_tags) + '</div></main>')
         ld = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': p['title']['en'], 'description': p['excerpt']['en'],
-              'image': share_url, 'url': url, 'datePublished': p['date'], 'inLanguage': ['pa', 'hi', 'en'],
+              'image': share_url, 'url': url, 'datePublished': p['date'], 'inLanguage': p.get('content_language') or ['pa', 'hi', 'en'],
               'author': {'@type': 'Organization', 'name': 'PrimezNews', 'url': f'{SITE}/about-us'}, 'publisher': {'@type': 'Organization', 'name': 'PrimezNews', 'logo': {'@type': 'ImageObject', 'url': f'{SITE}/assets/images/primznews-logo-new.webp'}},
               'mainEntityOfPage': url, 'articleSection': tag['en'], 'wordCount': word_count(p['body'])}
         if p.get('dateModified'): ld['dateModified'] = p['dateModified']
@@ -330,9 +334,14 @@ def build():
         extra_ld = ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace('</', '<\\/') + '</script>' for x in (faq_ld(p),) if x)
         en_t = p['title']['en'].strip()
         title = en_t if len(en_t) + 13 > 70 and len(en_t) > 57 else f'{en_t} | PrimezNews'
+        title = p.get('seo_title') or title
         h = set_meta(head, '../../', title, p['excerpt']['en'], url, share_url, 'article',
                      '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>' + extra_ld
                      + (f'<meta name="keywords" content="{e(", ".join(([p["keyword"]] if p.get("keyword") else []) + p.get("keywords", [])), quote=True)}">' if p.get('keyword') else ''))
+        if p.get('content_language') == 'en':
+            h = re.sub(r'<html\\b[^>]*>', '<html lang="en" data-fixed-language="en">', h, count=1)
+            h = re.sub(r'<link\\b[^>]*hreflang="[^"]+"[^>]*>', '', h)
+            article = article.replace('<article class="hb-main bl-article">', '<article class="hb-main bl-article" lang="en">', 1)
         (folder / 'index.html').write_text(h + '<link rel="stylesheet" href="/assets/css/blog-detail.css?v=20261201a"><script defer src="/assets/js/blog-detail.js?v=20261201a"></script>' + '</head>\n' + pre + article + '\n' + post_html)
     # keep sitemap.xml in step: every blog page must be listed (the daily workflow does not run the news-pages builder)
     sm = ROOT / 'sitemap.xml'
