@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Daily workflow regression: keep this generator change-triggered and independently tested.
 """Generate validated Hindi entertainment copy. Never overwrite good data on failure."""
 import datetime
 import json
