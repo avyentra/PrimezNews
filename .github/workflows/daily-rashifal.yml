@@ -6,8 +6,8 @@ on:
       - '.github/workflows/daily-rashifal.yml'
       - 'scripts/*rashifal*.py'
   schedule:
-    # 00:47 UTC = 06:17 IST; scheduled runs may start late.
-    - cron: '47 0 * * *'
+    # 00:17 UTC = 05:47 IST; GitHub may start scheduled runs late.
+    - cron: '17 0 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
-    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -34,6 +34,19 @@ jobs:
         env:
           RASHIFAL_PROVIDER: curated
         run: python scripts/generate_rashifal.py
+      - name: Verify today's 12-sign payload
+        run: |
+          python - <<'PY'
+          import json, datetime, zoneinfo
+          from pathlib import Path
+          p = Path('data/rashifal/latest.json')
+          data = json.loads(p.read_text(encoding='utf-8'))
+          today = datetime.datetime.now(zoneinfo.ZoneInfo('Asia/Kolkata')).date().isoformat()
+          assert data.get('date') == today, f'Expected {today}, found {data.get("date")}'
+          assert data.get('provider') == 'curated', f'Unexpected provider: {data.get("provider")}'
+          assert len(data.get('signs', {})) == 12, 'Expected all 12 zodiac signs'
+          print(f'Validated {today}: all 12 signs')
+          PY
       - name: Commit only validated Rashifal data
         run: |
           git config user.name 'github-actions[bot]'
