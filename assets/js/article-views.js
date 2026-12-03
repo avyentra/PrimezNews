@@ -1,19 +1,6 @@
 (function () {
   const cache = new Map();
 
-  // Blog-module display = genuine stored views + the established per-article baseline
-  // + the legacy automatic +5/hour display uplift. This does not touch the site-wide counter.
-  function displayBoost(id) {
-    let hash = 2166136261;
-    for (const ch of String(id)) {
-      hash ^= ch.charCodeAt(0);
-      hash = Math.imul(hash, 16777619) >>> 0;
-    }
-    const baseline = 964 + (hash % 2037);
-    const hours = Math.max(0, Math.floor((Date.now() - Date.parse('2026-11-18T00:00:00+05:30')) / 3600000));
-    return baseline + (5 * hours);
-  }
-
   async function total(id) {
     if (cache.has(id)) return cache.get(id);
     const request = window.PrimezAPI.db().rpc('article_view_count', {
@@ -48,7 +35,7 @@
     counter.textContent = '◉ ' + copy.views + ' · …';
     try {
       const count = await total(id);
-      if (counter.isConnected) counter.textContent = '◉ ' + copy.views + ' · ' + new Intl.NumberFormat(lang).format(count + displayBoost(id));
+      if (counter.isConnected) counter.textContent = '◉ ' + copy.views + ' · ' + new Intl.NumberFormat(lang).format(count);
     } catch (error) {
       if (counter.isConnected) counter.textContent = '◉ ' + copy.views + ' · ' + copy.unavailable;
       try { console.warn('[PrimezViews] article counter unavailable:', error && error.message); } catch {}
