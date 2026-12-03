@@ -36,27 +36,37 @@ end $$;
 revoke all on function public.site_visitor_count(uuid, boolean) from public;
 grant execute on function public.site_visitor_count(uuid, boolean) to anon, authenticated;
 
--- Story views: a non-null browser_receipt means "this page was just opened" -> +1. Null = only read.
--- Result = real views + 5 per full hour since the story went live (built-in stories count from 18 Nov 2026).
+-- Story views: one real count per page load; no synthetic baseline or hourly inflation.
 create or replace function public.article_view_count(article_id text, browser_receipt uuid default null)
-returns bigint language plpgsql security definer set search_path = '' as $$
-declare n bigint; since timestamptz;
+returns bigint
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare n bigint;
 begin
   if article_id is null or length(article_id) not between 1 and 150 then return null; end if;
-  select publish_at into since from public.stories
-   where id = article_id and status in ('published', 'scheduled') and publish_at <= now();
-  if since is null then
-    if article_id not in ('lead','education','politics','sports','culture','faith2','faith3','water','services','safety','farm','learning','health','community') then return null; end if;
-    since := timestamptz '2026-11-18 00:00+05:30';
+
+  if not exists (
+    select 1 from public.stories
+    where id = article_id and status in ('published', 'scheduled') and publish_at <= now()
+  ) and article_id not in ('lead','education','politics','sports','culture','faith2','faith3','water','services','safety','farm','learning','health','community')
+    and article_id !~ '^[a-z0-9]+(-[a-z0-9]+){1,24}$' then
+    return null;
   end if;
+
   if browser_receipt is not null then
-    insert into newsroom_private.article_view_totals as t values (article_id, 1)
-      on conflict (story_key) do update set total = t.total + 1;
-    insert into newsroom_private.article_view_days as d values ((now() at time zone 'Asia/Kolkata')::date, article_id, 1)
-      on conflict (day, story_key) do update set total = d.total + 1;
+    insert into newsroom_private.article_view_totals as t (story_key, total)
+    values (article_id, 1)
+    on conflict (story_key) do update set total = t.total + 1;
+
+    insert into newsroom_private.article_view_days as d (day, story_key, total)
+    values ((now() at time zone 'Asia/Kolkata')::date, article_id, 1)
+    on conflict (day, story_key) do update set total = d.total + 1;
   end if;
+
   select total into n from newsroom_private.article_view_totals where story_key = article_id;
-  return coalesce(n, 0) + 5 * greatest(0, floor(extract(epoch from (now() - since)) / 3600))::bigint;
+  return coalesce(n, 0);
 end $$;
 revoke all on function public.article_view_count(text, uuid) from public;
 grant execute on function public.article_view_count(text, uuid) to anon, authenticated;
