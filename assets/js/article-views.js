@@ -31,7 +31,7 @@
       counter.dataset.articleViews = '';
       counter.setAttribute('role', 'status');
       counter.setAttribute('aria-live', 'polite');
-      counter.style.cssText = 'display:flex;align-items:center;gap:7px;margin:10px 0 0 48px;color:#64748b;font:600 12px/1.5 system-ui,sans-serif';
+      counter.style.cssText = 'display:flex;flex:0 0 100%;align-items:center;gap:7px;margin:8px 0 0 48px;color:#64748b;font:600 12px/1.5 system-ui,sans-serif';
       host.append(counter);
     }
     counter.textContent = '◉ ' + copy.views + ' · …';
