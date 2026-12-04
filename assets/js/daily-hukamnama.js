@@ -15,20 +15,28 @@
   let entry;
 
   function render() {
-    if (!entry) return;
     const lang = document.documentElement.lang;
-    const date = new Date(entry.date + 'T12:00:00+05:30');
-    const formatter = new Intl.DateTimeFormat(locale[lang] || locale.pa, { timeZone, dateStyle: 'long' });
-    const today = formatter.format(date) === formatter.format(new Date());
+    const now = new Date();
+    const date = entry ? new Date(entry.date + 'T12:00:00+05:30') : null;
+    const formatter = new Intl.DateTimeFormat((lang === 'pa' ? 'hi-IN' : locale[lang] || locale.en), { timeZone, day: 'numeric', month: 'long', year: 'numeric', calendar: 'gregory', numberingSystem: 'latn' });
+    const months = 'ਜਨਵਰੀ ਫਰਵਰੀ ਮਾਰਚ ਅਪ੍ਰੈਲ ਮਈ ਜੂਨ ਜੁਲਾਈ ਅਗਸਤ ਸਤੰਬਰ ਅਕਤੂਬਰ ਨਵੰਬਰ ਦਸੰਬਰ'.split(' ');
+    const format = d => {
+      if (lang !== 'pa') return formatter.format(d);
+      const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone, day: 'numeric', month: 'numeric', year: 'numeric' }).formatToParts(d).map(x => [x.type, x.value]));
+      return `${p.day} ${months[Number(p.month)-1]} ${p.year}`;
+    };
+    const today = date && format(date) === format(now);
     const [current, last, ang] = words[lang] || words.pa;
-    const label = `${today ? current : last} · ${formatter.format(date)} · ${ang} ${entry.ang}`;
+    const dateLabel = { pa: 'ਅੱਜ ਦੀ ਤਾਰੀਖ', hi: 'आज की तारीख', en: 'Today’s date' }[lang] || 'Today’s date';
+    const pending = { pa: 'ਅੱਜ ਦਾ ਹੁਕਮਨਾਮਾ ਉਡੀਕ ਵਿੱਚ', hi: 'आज के हुकमनामे की प्रतीक्षा', en: 'Awaiting today’s Hukamnama' }[lang] || 'Awaiting today’s Hukamnama';
+    const label = today ? `${current} · ${format(now)} · ${ang} ${entry.ang}` : `${dateLabel} · ${format(now)} · ${pending}${entry ? ` · ${last}: ${format(date)} · ${ang} ${entry.ang}` : ''}`;
     if (dateTag) {
-      dateTag.dateTime = entry.date;
+      dateTag.dateTime = new Intl.DateTimeFormat('sv-SE', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
       if (dateTag.textContent !== label) dateTag.textContent = label;
       dateTag.hidden = false;
     }
     if (status && status.textContent !== label) status.textContent = label;
-    if (heading) {
+    if (heading && entry) {
       heading.textContent = entry.heading;
       heading.hidden = !entry.heading || Boolean(reading && entry.lines?.length);
     }
@@ -91,6 +99,7 @@
   }
 
   refresh();
+  setInterval(render, 1000);
   setInterval(() => { if (!document.hidden) refresh(); }, 10 * 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
   new MutationObserver(render).observe(document.documentElement, { attributeFilter: ['lang'] });
