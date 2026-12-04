@@ -26,19 +26,22 @@
       return `${p.day} ${months[Number(p.month)-1]} ${p.year}`;
     };
     const today = date && format(date) === format(now);
-    const [current, last, ang] = words[lang] || words.pa;
+    const [, , ang] = words[lang] || words.pa;
     const dateLabel = { pa: 'ਅੱਜ ਦੀ ਤਾਰੀਖ', hi: 'आज की तारीख', en: 'Today’s date' }[lang] || 'Today’s date';
     const pending = { pa: 'ਅੱਜ ਦਾ ਹੁਕਮਨਾਮਾ ਉਡੀਕ ਵਿੱਚ', hi: 'आज के हुकमनामे की प्रतीक्षा', en: 'Awaiting today’s Hukamnama' }[lang] || 'Awaiting today’s Hukamnama';
-    const label = today ? `${current} · ${format(now)} · ${ang} ${entry.ang}` : `${dateLabel} · ${format(now)} · ${pending}${entry ? ` · ${last}: ${format(date)} · ${ang} ${entry.ang}` : ''}`;
+    const label = `${dateLabel} · ${format(now)}`;
     if (dateTag) {
       dateTag.dateTime = new Intl.DateTimeFormat('sv-SE', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
       if (dateTag.textContent !== label) dateTag.textContent = label;
       dateTag.hidden = false;
     }
-    if (status && status.textContent !== label) status.textContent = label;
-    if (heading && entry) {
-      heading.textContent = entry.heading;
-      heading.hidden = !entry.heading || Boolean(reading && entry.lines?.length);
+    const statusLabel = today ? label : `${label} · ${pending}`;
+    if (status && status.textContent !== statusLabel) status.textContent = statusLabel;
+    if (reading) reading.hidden = !today || !entry?.lines?.length;
+    if (credit) credit.hidden = !today || !entry?.lines?.length;
+    if (heading) {
+      heading.textContent = today ? entry.heading : '';
+      heading.hidden = !today || !entry?.heading || Boolean(reading && entry.lines?.length);
     }
   }
 
@@ -93,6 +96,7 @@
       if (!entry || (data.date >= entry.date && JSON.stringify(data) !== JSON.stringify(entry))) entry = data;
       render();
       renderReading();
+      render();
     } catch {
       // Keep the last verified date and the source links when offline.
     }
