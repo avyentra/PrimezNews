@@ -40,6 +40,13 @@ def parse(source_html):
     raise ValueError('SGPC page did not contain a recognizable Hukamnama heading, date and Ang')
 
 
+def heading_key(text):
+    # SGPC's ticker parser omits the final double danda; BaniDB may retain it.
+    # Preserve every Gurmukhi character and any punctuation inside the heading.
+    compact = ''.join(text.split())
+    return re.sub(r'(?<!॥)॥$', '', compact)
+
+
 def get_lines(payload, entry):
     day = date.fromisoformat(entry['date'])
     gregorian = payload['date']['gregorian']
@@ -51,9 +58,8 @@ def get_lines(payload, entry):
     lines = [verse['verse']['unicode'] for shabad in shabads for verse in shabad['verses']]
     if not lines or len(lines) > 200 or any(not re.search(r'[\u0a00-\u0a7f]', line) for line in lines):
         raise ValueError('BaniDB returned invalid Gurmukhi lines')
-    if not entry['heading'] or not any(
-        entry['heading'].replace(' ', '') == line.replace(' ', '') for line in lines[:3]
-    ):
+    heading = heading_key(entry['heading'])
+    if not heading or not any(heading == heading_key(line) for line in lines[:3]):
         raise ValueError('BaniDB and SGPC opening headings differ')
     return lines
 
