@@ -193,7 +193,7 @@ def article(root, row, rows):
                   'author': {'@type': 'Person', 'name': row['author']},
                   'publisher': {'@type': 'Organization', 'name': 'PrimezNews'}}
     faq_items = []
-    for question, answer in re.findall(r'<h3>(.*?)</h3>\\s*<p>(.*?)</p>', body, flags=re.I | re.S):
+    for question, answer in re.findall(r'<h3>(.*?)</h3>\s*<p>(.*?)</p>', body, flags=re.I | re.S):
         question_text = html.unescape(re.sub(r'<[^>]+>', '', question)).strip()
         answer_text = html.unescape(re.sub(r'<[^>]+>', '', answer)).strip()
         if question_text.endswith('?') and answer_text:
