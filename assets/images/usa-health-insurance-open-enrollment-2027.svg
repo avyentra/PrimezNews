@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1672" height="941" viewBox="0 0 1672 941" role="img" aria-labelledby="title desc">
+<title id="title">2027 Health Insurance Open Enrollment USA — December 15 Deadline</title>
+<desc id="desc">PrimezNews editorial cover explaining US Marketplace health insurance enrollment dates, plan costs and financial assistance.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071a3d"/><stop offset=".55" stop-color="#0b3670"/><stop offset="1" stop-color="#07172f"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#173f83"/><stop offset="1" stop-color="#061a42"/></linearGradient>
+ <linearGradient id="red" x2="1"><stop stop-color="#ff4a35"/><stop offset="1" stop-color="#c91524"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff4b5"/><stop offset=".5" stop-color="#ffd34d"/><stop offset="1" stop-color="#d68a13"/></linearGradient>
+ <linearGradient id="teal" x2="1" y2="1"><stop stop-color="#33d5ec"/><stop offset="1" stop-color="#1264c5"/></linearGradient>
+ <pattern id="stars" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M23 5l3.5 11 11.5 0-9.3 6.8 3.6 11L23 27l-9.3 6.8 3.6-11L8 16h11.5z" fill="#fff" opacity=".10"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1672" height="941" fill="url(#bg)"/>
+<rect width="1672" height="941" fill="url(#stars)"/>
+<circle cx="1340" cy="170" r="360" fill="#2d8bc9" opacity=".13"/>
+<circle cx="260" cy="850" r="430" fill="#1b75ac" opacity=".13"/>
+<!-- brand -->
+<image x="54" y="34" width="520" height="179" xlink:href="https://primeznews.com/assets/images/primznews-logo-new.webp" preserveAspectRatio="xMidYMid meet"/>
+<text x="70" y="244" fill="#d7e8ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">YOUR 2027 COVERAGE GUIDE</text>
+<!-- Capitol silhouette -->
+<g transform="translate(78 350)" opacity=".9">
+ <path d="M0 215h530v24H0z" fill="#b8d7ed" opacity=".35"/>
+ <path d="M48 210V130h430v80z" fill="#d7e7f4" opacity=".22"/>
+ <path d="M22 128h482l-35-24H57z" fill="#e5f0f8" opacity=".55"/>
+ <path d="M110 103h305l-34-20H144z" fill="#e5f0f8" opacity=".65"/>
+ <path d="M172 83h180l-22-18H194z" fill="#e5f0f8" opacity=".75"/>
+ <path d="M210 64q52-72 104 0z" fill="#d8e9f7" opacity=".8"/>
+ <path d="M228 58q34-46 68 0z" fill="#a9cce5"/>
+ <path d="M262 12v-30h6v30" stroke="#d9eaf7" stroke-width="5"/>
+ <g fill="#dcecf7" opacity=".58">
+  <path d="M75 131h30v79H75zM145 131h30v79h-30zM215 131h30v79h-30zM285 131h30v79h-30zM355 131h30v79h-30zM425 131h30v79h-30z"/>
+  <path d="M64 211h398v9H64z"/>
+ </g>
+</g>
+<!-- family illustration -->
+<g transform="translate(82 585)" filter="url(#shadow)">
+ <rect x="0" y="205" width="575" height="20" rx="10" fill="#d9e9f5" opacity=".65"/>
+ <path d="M20 198q20-95 122-95t125 95" fill="#1b477a" stroke="#8ec6e7" stroke-width="5"/>
+ <circle cx="140" cy="67" r="56" fill="#e8b38f"/><path d="M84 67q2-75 65-65 48 7 49 64-35-30-114 1" fill="#243347"/>
+ <path d="M53 193q10-88 89-88 78 0 91 88" fill="#2866a0"/>
+ <path d="M204 194q15-78 88-78t88 78" fill="#e9d8c4" stroke="#fff" stroke-width="4"/>
+ <circle cx="292" cy="66" r="48" fill="#f1c5a4"/><path d="M244 63q-3-63 50-67 54 1 54 65-46-27-104 2" fill="#49342f"/>
+ <path d="M245 196q8-76 73-76t77 76" fill="#e6d9c9"/>
+ <circle cx="425" cy="110" r="39" fill="#d9a27f"/><path d="M385 110q-2-51 42-53 42 1 42 52-34-22-84 1" fill="#46352e"/>
+ <path d="M375 203q5-59 53-59 50 0 56 59" fill="#65a5d4"/>
+ <circle cx="520" cy="128" r="31" fill="#efc19e"/><path d="M488 128q-1-42 34-43 34 0 33 42-24-18-67 1" fill="#7a4a35"/>
+ <path d="M480 204q5-48 40-48 39 0 42 48" fill="#f18b9b"/>
+</g>
+<!-- right content panel -->
+<rect x="700" y="45" width="918" height="310" rx="34" fill="url(#blue)" stroke="#5b8cc5" stroke-width="3" filter="url(#shadow)"/>
+<text x="760" y="150" fill="url(#gold)" font-family="Arial,sans-serif" font-size="112" font-weight="900">2027</text>
+<text x="1010" y="145" fill="#fff" font-family="Arial,sans-serif" font-size="62" font-weight="900">HEALTH INSURANCE</text>
+<text x="760" y="248" fill="#fff" font-family="Arial,sans-serif" font-size="76" font-weight="900">OPEN ENROLLMENT</text>
+<text x="1462" y="248" fill="#ffdc54" font-family="Arial,sans-serif" font-size="58" font-weight="900">USA</text>
+<rect x="700" y="382" width="918" height="160" rx="28" fill="url(#red)" stroke="#ff9b85" stroke-width="3" filter="url(#shadow)"/>
+<text x="1159" y="448" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="62" font-weight="900">DECEMBER 15</text>
+<text x="1159" y="510" text-anchor="middle" fill="#ffe35b" font-family="Arial,sans-serif" font-size="58" font-weight="900">JANUARY 1 COVERAGE DEADLINE</text>
+<text x="720" y="606" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="800">COSTS, SUBSIDIES &amp;</text>
+<text x="720" y="660" fill="#d8eaff" font-family="Arial,sans-serif" font-size="42" font-weight="800">HOW TO CHOOSE A PLAN</text>
+<!-- checklist -->
+<g transform="translate(720 716)" font-family="Arial,sans-serif" font-size="30" font-weight="700">
+ <rect width="260" height="58" rx="16" fill="#fff"/><circle cx="30" cy="29" r="18" fill="#17a56b"/><path d="M21 29l7 7 13-16" fill="none" stroke="#fff" stroke-width="5"/><text x="62" y="39" fill="#102b51">Plan Options</text>
+ <rect x="280" width="280" height="58" rx="16" fill="#fff"/><circle cx="310" cy="29" r="18" fill="#17a56b"/><path d="M301 29l7 7 13-16" fill="none" stroke="#fff" stroke-width="5"/><text x="342" y="39" fill="#102b51">Financial Help</text>
+ <rect x="580" width="260" height="58" rx="16" fill="#fff"/><circle cx="610" cy="29" r="18" fill="#17a56b"/><path d="M601 29l7 7 13-16" fill="none" stroke="#fff" stroke-width="5"/><text x="642" y="39" fill="#102b51">Expert Tips</text>
+</g>
+<text x="78" y="902" fill="#bcd5f0" font-family="Arial,sans-serif" font-size="22" letter-spacing="2">PRIMEZNEWS.COM  •  HEALTH &amp; INSURANCE  •  BY MANGAT SINGH</text>
+</svg>
