@@ -203,19 +203,6 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
     primary.replaceChildren(...mainItems.map(([url,...names])=>link([url,...names])));
     if(location.pathname === '/' || location.pathname === '/index.html') primary.firstChild.setAttribute('aria-current','page');
     /* All main destinations are visible once; secondary destinations stay in More. */
-    for(const [names,items,future] of []) {
-      const group = document.createElement('details'), title = document.createElement('summary'), box = document.createElement('div');
-      title.textContent = t(...names);
-      box.append(...items.map(link));
-      for(const country of future || []) {
-        const planned = document.createElement('small');
-        planned.textContent = country + ' · ' + t('ਜਲਦੀ','जल्द','Coming soon');
-        box.append(planned);
-      }
-      group.append(title,box);
-      group.ontoggle = () => { if(group.open) {closeGroups(group); setMore(false); mobile.setAttribute('aria-expanded','false');} };
-      primary.append(group);
-    }
   }
   primary.addEventListener('focusout',e=>{if(!primary.contains(e.relatedTarget))closeGroups();});
   root.addEventListener('keydown',e=>{if(e.key==='Escape'){const current=primary.querySelector('details[open]');if(current){current.open=false;current.querySelector('summary').focus();}}});
