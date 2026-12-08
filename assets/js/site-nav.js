@@ -104,6 +104,43 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
 @media(max-width:270px){
  :host([data-dharm-nav].compact-nav) .brand{flex-basis:calc(100% - 52px)}
 }
+
+/* PrimezNews global masthead refresh — shared across public pages */
+:host(.compact-nav){background:#071f43;color:#fff}
+:host(.compact-nav) nav{max-width:1800px;min-height:84px;padding-inline:clamp(18px,2.4vw,46px);gap:clamp(12px,1.6vw,28px);background:#071f43;color:#fff}
+:host(.compact-nav) nav::before{box-shadow:0 0 0 100vmax #071f43}
+:host(.compact-nav) .brand{flex:0 0 auto;margin:0 12px 0 0}
+:host(.compact-nav) .brand img{width:clamp(172px,13vw,224px);max-height:68px;object-fit:contain}
+:host(.compact-nav) .primary{justify-content:space-between;gap:clamp(10px,1.25vw,24px);min-width:0}
+:host(.compact-nav) .primary>a,:host(.compact-nav) .primary summary{font-size:clamp(14px,.95vw,17px);font-weight:700;letter-spacing:0;color:#fff;padding:18px 0;min-height:64px}
+:host(.compact-nav) .primary>a:hover,:host(.compact-nav) .primary summary:hover{color:#f7d98b}
+:host(.compact-nav) .primary [aria-current=page]{color:#fff!important;box-shadow:inset 0 -4px #e31837}
+:host(.compact-nav) .primary details>div{border:1px solid #dfe5ef;border-radius:10px;box-shadow:0 16px 38px #06152d35}
+:host(.compact-nav) .live{background:#c8102e;color:#fff;border-radius:7px;font-weight:800;padding:10px 14px;min-height:44px;white-space:nowrap}
+:host(.compact-nav) .live:hover{background:#a90d27}
+:host(.compact-nav) .more,:host(.compact-nav) .search{background:#fff;color:#102747;border:1px solid #d9e0eb;border-radius:8px;min-width:44px;min-height:44px}
+:host(.compact-nav) .more{font-weight:700;padding-inline:13px}
+:host(.compact-nav) .wire,:host(.compact-nav) .market{display:none!important}
+@media(max-width:1280px){
+ :host(.compact-nav) nav{gap:12px;padding-inline:18px}
+ :host(.compact-nav) .brand img{width:164px}
+ :host(.compact-nav) .primary{gap:10px}
+ :host(.compact-nav) .primary>a,:host(.compact-nav) .primary summary{font-size:13px}
+}
+@media(max-width:1100px){
+ :host(.compact-nav) nav{min-height:72px}
+ :host(.compact-nav) .brand img{width:176px}
+ :host(.compact-nav) .mobile{color:#fff;font-size:26px}
+ :host(.compact-nav) .mobile[aria-expanded=true]+#sections{background:#fff;color:#17243b;border:1px solid #dce3ed;border-radius:0 0 12px 12px}
+}
+@media(max-width:600px){
+ :host(.compact-nav) nav{min-height:64px;padding-inline:10px;gap:8px}
+ :host(.compact-nav) .brand{margin-right:auto}
+ :host(.compact-nav) .brand img{width:clamp(112px,34vw,150px);max-height:54px}
+ :host(.compact-nav) .live{font-size:12px;padding:7px 8px;min-height:40px}
+ :host(.compact-nav) .more,:host(.compact-nav) .search{min-width:40px;min-height:40px;padding:4px}
+ :host(.compact-nav) .mobile{font-size:23px;padding:3px}
+}
 </style><nav><button class="mobile" aria-expanded="false" aria-controls="sections">☰ <span></span></button><div id="sections"></div><a class="live" href="news/">◉ LIVE</a><button class="more" aria-controls="panel" aria-expanded="false"></button><button class="search" aria-label="Search" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><div id="panel" hidden><div class="cols"></div><footer></footer></div></nav><div class="wire"><div><b></b><div class="headlines"></div></div></div><div class="market"><div></div></div>`;
   const q = s => root.querySelector(s);
   const locale = () => ['pa','hi','en'].includes(document.documentElement.lang) ? document.documentElement.lang : 'pa';
