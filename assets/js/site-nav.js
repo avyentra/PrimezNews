@@ -187,10 +187,23 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
   function renderPrimary() {
     if (!quick) return;
     const link = ([url,...names]) => anchor(url,t(...names));
-    quick.replaceChildren(anchor('./','PrimezNews'), ...[sections[1],sections[2],sections[5],groups[2][1][0],sections[7],sections[8]].map(link));
-    primary.replaceChildren(anchor('./',t('ਹੋਮ','होम','Home')),link(sections[1]),link(sections[2]));
+    quick.replaceChildren(anchor('./','PrimezNews'));
+    const mainItems = [
+      [home,'ਹੋਮ','होम','Home'],
+      [sections[1][0],...sections[1].slice(1)],
+      [sections[2][0],...sections[2].slice(1)],
+      [sections[5][0],...sections[5].slice(1)],
+      [category('Education'),'ਸਿੱਖਿਆ','शिक्षा','Education'],
+      [category('Sports'),'ਖੇਡਾਂ','खेल','Sports'],
+      [category('National'),'ਦੇਸ਼','देश','India'],
+      [category('World'),'ਦੁਨੀਆ','दुनिया','World'],
+      ['nri','NRI ਖ਼ਬਰਾਂ','NRI खबरें','NRI'],
+      ['videos','ਵੀਡੀਓ','वीडियो','Videos']
+    ];
+    primary.replaceChildren(...mainItems.map(([url,...names])=>link([url,...names])));
     if(location.pathname === '/' || location.pathname === '/index.html') primary.firstChild.setAttribute('aria-current','page');
-    for(const [names,items,future] of groups) {
+    /* All main destinations are visible once; secondary destinations stay in More. */
+    for(const [names,items,future] of []) {
       const group = document.createElement('details'), title = document.createElement('summary'), box = document.createElement('div');
       title.textContent = t(...names);
       box.append(...items.map(link));
