@@ -53,6 +53,14 @@
     button.append(icon);
     return button;
   }
+  function englishWords(post) {
+    return post.body.flatMap(block => Object.entries(block).filter(([key]) => key !== 'h2').flatMap(([,v]) => Array.isArray(v) ? v : [v])).reduce((n,v) => n + (v.en || '').trim().split(/\s+/).filter(Boolean).length,0);
+  }
+  function publishProblem(post) {
+    if (englishWords(post) < 800) return 'The English article body needs at least 800 words before publication.';
+    return '';
+  }
+  const liveNote = 'Published. The page goes live on the website within about 15 minutes (next website export).';
   function same(a, b) {
     if (a === b) return true;
     if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return false;
@@ -343,8 +351,8 @@
       const button = action(row.status === 'approved' ? 'Save and publish changes' : 'Save draft changes', async () => {
         if (!form.reportValidity()) return;
         if (row.status === 'draft' || (row.status === 'approved' && !live && !row.first_public_date)) {
-          const words = post.body.flatMap(block => Object.entries(block).filter(([key]) => key !== 'h2').flatMap(([,v]) => Array.isArray(v) ? v : [v])).reduce((n,v) => n + v.en.trim().split(/\s+/).length,0);
-          if (words < 800) {message.textContent = 'The English article body needs at least 800 words before publication.'; return;}
+          const problem = publishProblem(post);
+          if (problem) {message.textContent = problem; return;}
         }
         button.disabled = true;
         try {
@@ -360,7 +368,30 @@
       const cancel = action('Cancel',() => {entry.dispatchEvent(new Event('blog-cover-close'));editing = false;render();});
       const detailsFields = document.createElement('div');
       detailsFields.append(...form.children);
-      publishFields.append(element('p', row.status === 'approved' ? 'Saved changes are queued for publication.' : 'Save your draft for editorial review.'));
+      if (row.status === 'approved') {
+        publishFields.append(element('p', 'This blog is approved. Use "Save and publish changes" below to update the live page.'));
+      } else {
+        publishFields.append(element('p', 'Check the details and article, then publish. The page goes live on the website within about 15 minutes.'));
+        const publishNow = action('🚀 Publish live', async () => {
+          if (!form.reportValidity()) return;
+          const problem = publishProblem(post);
+          if (problem) {message.textContent = problem; return;}
+          if (!confirm('Publish "' + (post.title.en || post.title[lang]) + '" on the website?')) return;
+          publishNow.disabled = true;
+          try {
+            if (chosenFile) {
+              post.image = await window.PrimezAPI.upload(chosenFile);
+              chosenFile = undefined;
+            }
+            await save(row, {post, status:'approved'}, publishNow);
+            if (!message.dataset.failed) message.textContent = liveNote;
+            entry.dispatchEvent(new Event('blog-cover-close'));
+          } catch (error) { message.textContent = error.message; }
+          finally { publishNow.disabled = false; }
+        });
+        publishNow.classList.add('blog-publish-live');
+        publishFields.append(publishNow);
+      }
       const steps = element('nav', '');
       steps.className = 'blog-steps';
       steps.setAttribute('aria-label','Edit blog');
@@ -398,8 +429,19 @@
         }
       });
       toolbar.append(editButton, deleteButton);
+      if (row.status === 'draft' || row.status === 'rejected') {
+        const publishNow = action('🚀 Publish live', async () => {
+          const problem = publishProblem(post);
+          if (problem) {message.textContent = problem; return;}
+          if (!confirm('Publish "' + (post.title.en || post.title[lang]) + '" on the website?')) return;
+          await save(row, {status:'approved'}, publishNow);
+          if (!message.dataset.failed) message.textContent = liveNote;
+        });
+        publishNow.classList.add('blog-publish-live');
+        toolbar.prepend(publishNow);
+      }
       card.append(toolbar);
-      for (const [status,label] of [['approved','Approve for publication'],['rejected','Reject']]) {
+      for (const [status,label] of [['rejected','Reject']]) {
         if (row.status !== 'draft' && !(row.status === 'rejected' && status === 'approved')) continue;
         const button = action(label, () => save(row, {status}, button));
         entry.append(button);
