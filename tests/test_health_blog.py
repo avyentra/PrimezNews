@@ -36,7 +36,9 @@ class HealthBlog(unittest.TestCase):
             self.assertIn(f'<link rel="canonical" href="https://primeznews.com/health-blog/{slug}/"', page)
             self.assertIn(f'content="https://primeznews.com/media/share/blog-{slug}.jpg"', page)
             self.assertIn('<base href="../../">', page)
-            self.assertNotRegex(page, r'href="[^"]*\.html[\"#?]', 'blog links must not show .html')
+            # Our own links must not show .html; external sources (e.g. canada.ca/...page.html) may.
+            self.assertNotRegex(page, r'href="(?!https?://(?!(?:www\.)?primeznews\.com))[^"]*\.html[\"#?]',
+                                'blog links must not show .html')
             share = ROOT / 'media' / 'share' / f'blog-{slug}.jpg'
             self.assertLessEqual(share.stat().st_size, 280 * 1024)
         self.assertIn('<!--blog-latest--><section', (ROOT / 'health-beauty.html').read_text())
