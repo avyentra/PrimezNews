@@ -1,0 +1,16 @@
+{
+  "name": "primeznews-blog-agent",
+  "version": "1.0.0",
+  "description": "Automatic research + blog drafting agent for PrimezNews with human approval on Telegram",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dry": "node src/generate.js --dry",
+    "generate": "node src/generate.js",
+    "approvals": "node src/approvals.js",
+    "test": "node test/smoke.js"
+  }
+}
