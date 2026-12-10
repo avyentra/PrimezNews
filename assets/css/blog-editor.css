@@ -74,3 +74,14 @@ textarea, select { font: inherit; border: 1px solid #cbd5e5; background: #f8f9fc
   .blog-reading-intro { flex-direction: column; }
   .blog-reading-intro img { width: min(100%, 260px); }
 }
+
+/* One-click "Publish live" in the Health & Beauty queue */
+.blog-publish-live { background: #c8091b; border-color: #c8091b; color: #fff; font-weight: 700; white-space: nowrap; height: 42px; }
+.blog-publish-live:hover, .blog-publish-live:focus-visible { background: #a7071b; border-color: #a7071b; color: #fff; }
+.blog-publish-live:disabled { opacity: .6; }
+.blog-entry:has(.blog-entry-toolbar .blog-publish-live) summary { padding-inline-end: 260px; }
+@media (max-width: 700px) {
+  .blog-entry:has(.blog-entry-toolbar .blog-publish-live) summary { padding-inline-end: 0; padding-block-start: 62px; }
+  .blog-entry-toolbar:has(.blog-publish-live) { inset-inline-start: 12px; }
+  .blog-entry-toolbar .blog-publish-live { margin-inline-end: auto; }
+}
