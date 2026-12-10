@@ -1,0 +1,69 @@
+name: Blog agent (research drafts)
+
+# Researches and writes blog drafts into the Blogs dashboard (editorial_blogs, status 'draft')
+# and talks to the editor on Telegram. It never publishes: editors publish from
+# blog-management.html, then editorial-blogs.yml builds the live page.
+on:
+  schedule:
+    - cron: '10 0 * * *'   # 05:40 IST daily → new draft(s)
+    - cron: '50 * * * *'   # hourly → Telegram replies and buttons
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'Which job to run now'
+        type: choice
+        options: [generate, approvals]
+        default: generate
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blog-agent-${{ github.event.schedule || inputs.job }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: _blog-agent
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_BLOGS || secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.BLOG_AGENT_GEMINI_MODEL }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      DEFAULT_LANGUAGE: ${{ vars.BLOG_AGENT_LANGUAGE }}
+      POSTS_PER_RUN: ${{ vars.BLOG_AGENT_POSTS_PER_RUN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check setup
+        run: |
+          missing=""
+          for v in GEMINI_API_KEY SUPABASE_URL SUPABASE_SERVICE_KEY TELEGRAM_BOT_TOKEN TELEGRAM_CHAT_ID; do
+            [ -z "${!v}" ] && missing="$missing $v"
+          done
+          if [ -n "$missing" ]; then
+            echo "::warning::Blog agent skipped — add these repository secrets:$missing"
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+
+      - name: Offline tests
+        if: env.SKIP != '1'
+        run: node test/smoke.js
+
+      - name: Generate drafts
+        if: env.SKIP != '1' && (github.event.schedule == '10 0 * * *' || (github.event_name == 'workflow_dispatch' && inputs.job == 'generate'))
+        run: node src/generate.js
+
+      - name: Process Telegram replies and buttons
+        if: env.SKIP != '1' && (github.event.schedule == '50 * * * *' || (github.event_name == 'workflow_dispatch' && inputs.job == 'approvals'))
+        run: node src/approvals.js
