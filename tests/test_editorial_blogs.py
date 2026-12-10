@@ -1,3 +1,5 @@
+import html
+import json
 import sys
 import tempfile
 import unittest
@@ -69,12 +71,48 @@ class EditorialBlogsTests(unittest.TestCase):
             build([post()], root)
             listing = (root / 'blogs/index.html').read_text()
             self.assertIn('href="/health-blog/how-to-compare-gym-memberships/"', listing)
-            self.assertIn('A gym membership that fits your real week', listing)
+            archived = json.loads((ROOT / 'data/health-blog.json').read_text(encoding='utf-8'))['posts']
+            gym = next(p for p in archived if p['slug'] == 'how-to-compare-gym-memberships')
+            self.assertIn(html.escape(gym['title']['en']), listing)
             self.assertIn('class="blog-card-cover"', listing)
             self.assertIn('site-nav.js', listing)
             self.assertNotIn('id="business-finance"', listing)
             self.assertIn(f'href="{SITE}/blogs/test-post/"', listing)
             self.assertFalse((root / 'blogs/how-to-compare-gym-memberships').exists())
+
+    def test_article_uses_sidebar_layout(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'health-beauty.html').write_bytes((ROOT / 'health-beauty.html').read_bytes())
+            body = '<h2>First part</h2><p>One.</p><h2>Second part</h2><p>Two.</p><h3>Is this a question?</h3><p>Yes.</p>'
+            build([post(body_html=body), post('other', title='Other story')], root)
+            page = (root / 'blogs/test-post/index.html').read_text()
+            for value in ('class="topic hb bl bl-post bl-v2" data-generator="editorial-blogs"', 'class="bl-hero-v2"',
+                          'class="bl-byline"', 'class="bl-toc"', '<h2 id="s1">First part</h2>',
+                          'href="https://primeznews.com/blogs/test-post/#s2"', 'class="bl-share"',
+                          'aside class="topic-side"', 'class="bl-related"', 'blog-detail.css', 'blog-detail.js',
+                          '"@type": "FAQPage"'):
+                self.assertIn(value, page)
+            self.assertNotIn('blog-management.css', page)
+
+    def test_hand_built_pages_are_kept_and_listed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'health-beauty.html').write_bytes((ROOT / 'health-beauty.html').read_bytes())
+            hand = (ROOT / 'blogs/uk-energy-bills-2027-london-uk/index.html').read_bytes()
+            for slug in ('uk-energy-bills-2027-london-uk', 'test-post'):
+                (root / 'blogs' / slug).mkdir(parents=True)
+                (root / 'blogs' / slug / 'index.html').write_bytes(hand)
+            build([post()], root)
+            # never deleted, never overwritten, even when a published row has the same slug
+            for slug in ('uk-energy-bills-2027-london-uk', 'test-post'):
+                self.assertEqual((root / 'blogs' / slug / 'index.html').read_bytes(), hand)
+            listing = (root / 'blogs/index.html').read_text()
+            self.assertIn('href="https://primeznews.com/blogs/uk-energy-bills-2027-london-uk/"', listing)
+            self.assertIn('UK Energy Bills 2027', listing)
+            self.assertIn('id="business-finance"', listing)
+            locs = [e.text for e in ET.parse(root / 'blog-sitemap.xml').findall('.//{*}loc')]
+            self.assertIn('https://primeznews.com/blogs/uk-energy-bills-2027-london-uk/', locs)
 
     def test_rejects_invalid_slug(self):
         with self.assertRaisesRegex(ValueError, 'slug'):
