@@ -342,7 +342,7 @@ def build():
             h = re.sub(r'<html\\b[^>]*>', '<html lang="en" data-fixed-language="en">', h, count=1)
             h = re.sub(r'<link\\b[^>]*hreflang="[^"]+"[^>]*>', '', h)
             article = article.replace('<article class="hb-main bl-article">', '<article class="hb-main bl-article" lang="en">', 1)
-        (folder / 'index.html').write_text(h + '<link rel="stylesheet" href="/assets/css/blog-detail.css?v=20261201a"><script defer src="/assets/js/blog-detail.js?v=20261201a"></script>' + '</head>\n' + pre + article + '\n' + post_html)
+        (folder / 'index.html').write_text(h + '<link rel="stylesheet" href="/assets/css/blog-detail.css?v=20261210a"><script defer src="/assets/js/blog-detail.js?v=20261201a"></script>' + '</head>\n' + pre + article + '\n' + post_html)
     # keep sitemap.xml in step: every blog page must be listed (the daily workflow does not run the news-pages builder)
     sm = ROOT / 'sitemap.xml'
     if sm.exists():
