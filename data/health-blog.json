@@ -66,6 +66,338 @@
    "faq": [
     {
      "a": {
+      "en": "Yes, provided you choose low rotational speeds, use fine-grit ceramic or paper sanding bands, and keep the drill head moving continually across the surface to prevent heat buildup and plate thinning.",
+      "hi": "हाँ, यदि आप कम गति चुनते हैं, बारीक सैंडिंग बैंड का उपयोग करते हैं और अत्यधिक गर्मी से बचने के लिए टूल को नाखून पर लगातार हिलाते रहते हैं, तो यह पूरी तरह सुरक्षित है।",
+      "pa": "ਹਾਂ, ਜੇਕਰ ਤੁਸੀਂ ਘੱਟ ਸਪੀਡ ਚੁਣਦੇ ਹੋ, ਬਾਰੀਕ ਸੈਂਡਿੰਗ ਬੈਂਡ ਵਰਤਦੇ ਹੋ ਅਤੇ ਗਰਮੀ ਤੋਂ ਬਚਣ ਲਈ ਟੂਲ ਨੂੰ ਨਹੁੰ ਉੱਤੇ ਲਗਾਤਾਰ ਹਿਲਾਉਂਦੇ ਰਹਿੰਦੇ ਹੋ ਤਾਂ ਇਹ ਬਿਲਕੁਲ ਸੁਰੱਖਿਅਤ ਹੈ।"
+     },
+     "q": {
+      "en": "Can I use an electric nail file on natural nails safely?",
+      "hi": "क्या मैं प्राकृतिक नाखूनों पर इलेक्ट्रिक नेल फाइल का सुरक्षित उपयोग कर सकता हूँ?",
+      "pa": "ਕੀ ਮੈਂ ਕੁਦਰਤੀ ਨਹੁੰਆਂ 'ਤੇ ਇਲੈਕਟ੍ਰਿਕ ਫਾਈਲ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਵਰਤ ਸਕਦਾ ਹਾਂ?"
+     }
+    },
+    {
+     "a": {
+      "en": "For shaping and buffing natural nails, a device offering between 2,000 and 10,000 RPM is ample. Higher speeds up to 25,000 RPM are generally reserved for thick acrylics or hard gel removal.",
+      "hi": "प्राकृतिक नाखूनों को आकार देने के लिए 2,000 से 10,000 RPM की गति पर्याप्त है। 25,000 RPM तक की उच्च गति केवल मोटे कृत्रिम नाखूनों या हार्ड जेल को हटाने के लिए होती है।",
+      "pa": "ਕੁਦਰਤੀ ਨਹੁੰਆਂ ਨੂੰ ਆਕਾਰ ਦੇਣ ਲਈ 2,000 ਤੋਂ 10,000 RPM ਦੀ ਸਪੀਡ ਕਾਫ਼ੀ ਹੁੰਦੀ ਹੈ। 25,000 RPM ਤੱਕ ਦੀ ਤੇਜ਼ ਸਪੀਡ ਸਿਰਫ਼ ਮੋਟੇ ਨਕਲੀ ਨਹੁੰਆਂ ਜਾਂ ਸਖ਼ਤ ਜੈੱਲ ਨੂੰ ਹਟਾਉਣ ਲਈ ਹੁੰਦੀ ਹੈ।"
+     },
+     "q": {
+      "en": "What rotational speed do I need for home manicure routines?",
+      "hi": "घरेलू मैनीक्योर के लिए मुझे कितनी रोटेशनल स्पीड की आवश्यकता है?",
+      "pa": "ਘਰੇਲੂ ਮੈਨੀਕਿਓਰ ਲਈ ਮੈਨੂੰ ਕਿੰਨੀ ਰੋਟੇਸ਼ਨਲ ਸਪੀਡ ਦੀ ਲੋੜ ਹੈ?"
+     }
+    },
+    {
+     "a": {
+      "en": "Rechargeable cordless models offer greater flexibility and ease of handling in domestic settings. Corded models suit prolonged sessions because they deliver constant power without battery fade, but they require a nearby UK mains plug.",
+      "hi": "कॉर्डलेस रिचार्जेबल मॉडल घरेलू उपयोग के लिए अधिक सुविधाजनक होते हैं। कॉर्डेड मॉडल लंबे समय तक निरंतर शक्ति प्रदान करते हैं, लेकिन उनके लिए पास में प्लग पॉइंट होना आवश्यक है।",
+      "pa": "ਬਿਨਾਂ ਤਾਰ ਵਾਲੇ ਰੀਚਾਰਜ ਹੋਣ ਵਾਲੇ ਮਾਡਲ ਘਰ ਵਿੱਚ ਵਰਤਣ ਲਈ ਬਹੁਤ ਸੁਵਿਧਾਜਨਕ ਹਨ। ਤਾਰ ਵਾਲੇ ਮਾਡਲ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਲਗਾਤਾਰ ਪਾਵਰ ਦਿੰਦੇ ਹਨ ਪਰ ਉਹਨਾਂ ਲਈ ਪਲੱਗ ਨੇੜੇ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+     },
+     "q": {
+      "en": "Should I purchase a corded or rechargeable electric nail drill?",
+      "hi": "क्या मुझे कॉर्डेड मॉडल खरीदना चाहिए या रिचार्जेबल वायरलेस मॉडल?",
+      "pa": "ਕੀ ਮੈਨੂੰ ਤਾਰ ਵਾਲੀ ਮਸ਼ੀਨ ਲੈਣੀ ਚਾਹੀਦੀ ਹੈ ਜਾਂ ਰੀਚਾਰਜ ਹੋਣ ਵਾਲੀ ਬੈਟਰੀ ਵਾਲੀ?"
+     }
+    },
+    {
+     "a": {
+      "en": "Single-use sanding bands must be discarded after every session for hygiene. Metal and ceramic drill bits can last several months with regular cleaning and disinfection, but replace them immediately if they become dull or chipped.",
+      "hi": "एकल-उपयोग वाले सैंडिंग बैंड को हर सत्र के बाद फेंक देना चाहिए। धातु और सिरेमिक बिट्स उचित सफाई के साथ महीनों तक चलते हैं, लेकिन घिस जाने पर उन्हें तुरंत बदल दें।",
+      "pa": "ਇੱਕ ਵਾਰ ਵਰਤਣ ਵਾਲੇ ਸੈਂਡਿੰਗ ਬੈਂਡ ਹਰ ਸੈਸ਼ਨ ਤੋਂ ਬਾਅਦ ਸੁੱਟ ਦਿਓ। ਧਾਤ ਅਤੇ ਸਿਰੇਮਿਕ ਬਿੱਟ ਸਫ਼ਾਈ ਨਾਲ ਕਈ ਮਹੀਨੇ ਚੱਲਦੇ ਹਨ, ਪਰ ਘਸ ਜਾਣ 'ਤੇ ਤੁਰੰਤ ਬਦਲ ਲਓ।"
+     },
+     "q": {
+      "en": "How often should I replace drill bits and sanding bands?",
+      "hi": "मुझे ड्रिल बिट्स और सैंडिंग बैंड कितनी बार बदलने चाहिए?",
+      "pa": "ਮੈਨੂੰ ਡ੍ਰਿਲ ਬਿੱਟ ਅਤੇ ਸੈਂਡਿੰਗ ਬੈਂਡ ਕਦੋਂ ਬਦਲਣੇ ਚਾਹੀਦੇ ਹਨ?"
+     }
+    }
+   ],
+   "tag": "beauty",
+   "auto": true,
+   "body": [
+    {
+     "p": {
+      "en": "Maintaining neat, well-groomed hands can feel challenging during British winters, when damp chills and indoor central heating leave natural nails brittle and prone to peeling. Frequent visits to high-street salons also add up quickly amidst current household budget pressures. Consequently, many households across the United Kingdom are turning to home manicure devices to keep their nails trimmed and tidy. Navigating the sheer variety of domestic grooming appliances requires clear information, which is why an honest electric nail file buying guide helps you select an apparatus that protects delicate nail beds while remaining easy on your wallet.",
+      "hi": "ब्रिटेन की सर्दियों में ठंडी हवा और इनडोर हीटिंग के कारण प्राकृतिक नाखून अक्सर कमजोर होकर टूटने लगते हैं। इसके अलावा, स्थानीय सैलून के लगातार बढ़ते खर्च भी घरेलू बजट को प्रभावित करते हैं। यही कारण है कि यूके में रहने वाले कई लोग अब नाखूनों की नियमित देखभाल के लिए घरेलू उपकरणों का रुख कर रहे हैं। उपलब्ध विकल्पों में से सही उपकरण चुनने के लिए एक स्पष्ट electric nail file buying guide आपकी मदद करती है, जिससे आप बिना अधिक खर्च किए नाखूनों को सुरक्षित रख सकें।",
+      "pa": "ਬ੍ਰਿਟੇਨ ਦੀਆਂ ਸਰਦੀਆਂ ਦੌਰਾਨ ਸਿੱਲ੍ਹੀ ਠੰਢ ਅਤੇ ਘਰਾਂ ਵਿੱਚ ਚੱਲਦੇ ਹੀਟਰਾਂ ਕਾਰਨ ਕੁਦਰਤੀ ਨਹੁੰ ਅਕਸਰ ਸੁੱਕ ਕੇ ਟੁੱਟਣ ਲੱਗ ਪੈਂਦੇ ਹਨ। ਅਜਿਹੇ ਵਿੱਚ ਸੈਲੂਨਾਂ ਦੇ ਵਧਦੇ ਖ਼ਰਚਿਆਂ ਤੋਂ ਬਚਣ ਲਈ ਯੂਕੇ ਵਿੱਚ ਬਹੁਤ ਸਾਰੇ ਪਰਿਵਾਰ ਹੁਣ ਘਰ ਵਿੱਚ ਹੀ ਨਹੁੰਆਂ ਦੀ ਦੇਖਭਾਲ ਲਈ ਨਵੇਂ ਟੂਲ ਅਪਣਾ ਰਹੇ ਹਨ। ਮਾਰਕੀਟ ਵਿੱਚ ਮੌਜੂਦ ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਸਹੀ ਸਾਧਨ ਲੱਭਣ ਲਈ ਇੱਕ ਭਰੋਸੇਯੋਗ electric nail file buying guide ਤੁਹਾਡੀ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ ਤਾਂ ਜੋ ਪੈਸੇ ਦੀ ਬੱਚਤ ਵੀ ਹੋਵੇ ਅਤੇ ਨਹੁੰਆਂ ਦੀ ਸੁਰੱਖਿਆ ਵੀ ਯਕੀਨੀ ਰਹੇ।"
+     }
+    },
+    {
+     "h2": {
+      "en": "Understanding Motor Speed and Torque for Home Use",
+      "hi": "घरेलू उपयोग के लिए मोटर की गति और टॉर्क को समझना",
+      "pa": "ਘਰੇਲੂ ਵਰਤੋਂ ਲਈ ਮੋਟਰ ਦੀ ਸਪੀਡ ਅਤੇ ਟਾਰਕ ਨੂੰ ਸਮਝਣਾ"
+     }
+    },
+    {
+     "p": {
+      "en": "When browsing online retail sites or local chemists, the primary metric you will encounter is revolutions per minute, commonly abbreviated as RPM. Entry-level consumer tools generally operate between 2,000 and 15,000 RPM, whereas professional-grade drills reach up to 35,000 RPM. For everyday maintenance on natural finger and toe nails, excessive speed presents an unnecessary hazard. High-speed rotation generates rapid thermal friction that can burn the underlying vascular bed, weaken nail structure, and lead to painful splitting.",
+      "hi": "ऑनलाइन या बाजार में उपकरण देखते समय सबसे प्रमुख बिंदु आरपीएम (RPM - प्रति मिनट चक्कर) होता है। सामान्य घरेलू उपकरण 2,000 से 15,000 आरपीएम पर काम करते हैं, जबकि पेशेवर मशीनें 35,000 आरपीएम तक पहुँचती हैं। प्राकृतिक नाखूनों के लिए अत्यधिक गति हानिकारक हो सकती है। तेज गति से घर्षण और गर्मी पैदा होती है, जो नाखूनों की निचली संवेदनशील परत को नुकसान पहुँचा सकती है और दर्द का कारण बन सकती है।",
+      "pa": "ਜਦੋਂ ਤੁਸੀਂ ਕਿਸੇ ਸਟੋਰ ਜਾਂ ਆਨਲਾਈਨ ਖਰੀਦਦਾਰੀ ਕਰਦੇ ਹੋ, ਤਾਂ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਚੀਜ਼ RPM (ਪ੍ਰਤੀ ਮਿੰਟ ਚੱਕਰ) ਹੁੰਦੀ ਹੈ। ਘਰੇਲੂ ਵਰਤੋਂ ਵਾਲੀਆਂ ਮਸ਼ੀਨਾਂ ਆਮ ਤੌਰ 'ਤੇ 2,000 ਤੋਂ 15,000 RPM ਤੱਕ ਚੱਲਦੀਆਂ ਹਨ, ਜਦੋਂ ਕਿ ਪੇਸ਼ੇਵਰ ਮਸ਼ੀਨਾਂ 35,000 RPM ਤੱਕ ਜਾ ਸਕਦੀਆਂ ਹਨ। ਕੁਦਰਤੀ ਨਹੁੰਆਂ ਲਈ ਜ਼ਿਆਦਾ ਸਪੀਡ ਨੁਕਸਾਨਦੇਹ ਹੋ ਸਕਦੀ ਹੈ। ਬਹੁਤ ਤੇਜ਼ ਸਪੀਡ ਰਗੜ ਪੈਦਾ ਕਰਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਨਹੁੰ ਗਰਮ ਹੋ ਜਾਂਦੇ ਹਨ ਅਤੇ ਹੇਠਲੀ ਚਮੜੀ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚ ਸਕਦਾ ਹੈ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Torque represents the motor's ability to maintain rotation under light surface contact. A low-grade motor often stalls under gentle pressure, prompting users to press down harder, which invariably causes uneven grooves. Look for devices engineered with smooth, steady torque at lower RPM bands. This enables precise shaping without demanding heavy hand pressure, preserving the integrity of thin or fragile nails throughout the colder months.",
+      "hi": "टॉर्क का अर्थ है हल्के दबाव में भी मोटर की घूमने की क्षमता का बने रहना। कमजोर मोटर दबाव पड़ने पर रुक जाती है, जिससे उपयोगकर्ता अधिक जोर लगाता है और नाखून की सतह पर गड्ढे बन जाते हैं। ऐसा उपकरण चुनें जो कम गति पर भी सुचारू रूप से चले, जिससे सर्दियों के दौरान पतले नाखूनों को बिना नुकसान पहुँचाए सही आकार दिया जा सके।",
+      "pa": "ਟਾਰਕ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਹਲਕਾ ਦਬਾਅ ਪੈਣ 'ਤੇ ਵੀ ਮੋਟਰ ਰੁਕੇ ਬਿਨਾਂ ਚੱਲਦੀ ਰਹੇ। ਕਮਜ਼ੋਰ ਮੋਟਰ ਅਕਸਰ ਦਬਾਅ ਪੈਣ 'ਤੇ ਰੁਕ ਜਾਂਦੀ ਹੈ, ਜਿਸ ਕਾਰਨ ਵਿਅਕਤੀ ਹੋਰ ਜ਼ੋਰ ਲਗਾਉਂਦਾ ਹੈ ਅਤੇ ਨਹੁੰਆਂ 'ਤੇ ਡੂੰਘੇ ਨਿਸ਼ਾਨ ਪੈ ਜਾਂਦੇ ਹਨ। ਅਜਿਹੀ ਮਸ਼ੀਨ ਚੁਣੋ ਜੋ ਘੱਟ ਸਪੀਡ 'ਤੇ ਵੀ ਬਿਨਾਂ ਰੁਕੇ ਸਹਿਜਤਾ ਨਾਲ ਚੱਲੇ, ਤਾਂ ਜੋ ਨਾਜ਼ੁਕ ਨਹੁੰਆਂ ਨੂੰ ਸਰਦੀਆਂ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਤਰਾਸ਼ਿਆ ਜਾ ਸਕੇ।"
+     }
+    },
+    {
+     "ul": [
+      {
+       "en": "Natural nails: Low speed settings between 2,000 and 6,000 RPM are safest for trimming, shaping, and cuticle clearing.",
+       "hi": "प्राकृतिक नाखून: नाखूनों को संवारने और क्यूटिकल साफ करने के लिए 2,000 से 6,000 आरपीएम सबसे सुरक्षित है।",
+       "pa": "ਕੁਦਰਤੀ ਨਹੁੰ: ਨਹੁੰਆਂ ਨੂੰ ਆਕਾਰ ਦੇਣ ਲਈ 2,000 ਤੋਂ 6,000 RPM ਦੀ ਹੌਲੀ ਸਪੀਡ ਸਭ ਤੋਂ ਸੁਰੱਖਿਅਤ ਹੈ।"
+      },
+      {
+       "en": "Hardened skin and toenails: Moderate speeds around 8,000 to 12,000 RPM help smooth thickened winter heels and stubborn side walls.",
+       "hi": "सख्त त्वचा और पैरों के नाखून: पैरों की सख्त त्वचा को चिकना करने के लिए 8,000 से 12,000 आरपीएम उपयुक्त है।",
+       "pa": "ਸਖ਼ਤ ਚਮੜੀ ਅਤੇ ਪੈਰਾਂ ਦੇ ਨਹੁੰ: ਪੈਰਾਂ ਦੀ ਮੋਟੀ ਚਮੜੀ ਲਈ 8,000 ਤੋਂ 12,000 RPM ਦੀ ਦਰਮਿਆਨੀ ਸਪੀਡ ਲਾਭਦਾਇਕ ਹੈ।"
+      },
+      {
+       "en": "Artificial overlays: Higher bands from 15,000 to 20,000 RPM should only be handled if you have formal training removing hard gels.",
+       "hi": "कृत्रिम नाखून: 15,000 से 20,000 आरपीएम की उच्च गति केवल प्रशिक्षित लोगों को ही इस्तेमाल करनी चाहिए।",
+       "pa": "ਨਕਲੀ ਨਹੁੰ: 15,000 ਤੋਂ 20,000 RPM ਦੀ ਤੇਜ਼ ਸਪੀਡ ਸਿਰਫ਼ ਤਜਰਬੇਕਾਰ ਲੋਕਾਂ ਨੂੰ ਹੀ ਵਰਤਣੀ ਚਾਹੀਦੀ ਹੈ।"
+      }
+     ]
+    },
+    {
+     "h2": {
+      "en": "Power Source Comparison: Corded Mains versus Cordless USB",
+      "hi": "बिजली स्रोत की तुलना: कॉर्डेड बनाम कॉर्डलेस यूएसबी मॉडल",
+      "pa": "ਪਾਵਰ ਸਰੋਤ: ਤਾਰ ਵਾਲੀ ਬਿਜਲੀ ਬਨਾਮ ਰੀਚਾਰਜ ਹੋਣ ਯੋਗ ਬੈਟਰੀ"
+     }
+    },
+    {
+     "p": {
+      "en": "The choice between a tethered mains unit and a rechargeable cordless wand impacts both comfort and practical utility in a typical UK home. Corded systems plug directly into a wall socket, providing continuous, unwavering power during extensive pedicure or manicure sessions. However, the presence of a rigid electrical lead can pull on your wrist, altering your filing angle and causing accidental nicks to adjacent skin folds.",
+      "hi": "तार वाले मॉडल और रिचार्जेबल बैटरी वाले मॉडल के बीच का चयन उपयोग की सुविधा को प्रभावित करता है। कॉर्डेड सिस्टम सीधे सॉकेट से जुड़ते हैं, जो लंबे समय तक बिना रुके बिजली प्रदान करते हैं। हालाँकि, तार का खिंचाव आपके हाथ की गति को बाधित कर सकता है, जिससे त्वचा पर कट लगने की संभावना बढ़ जाती है।",
+      "pa": "ਯੂਕੇ ਦੇ ਘਰਾਂ ਵਿੱਚ ਵਰਤੋਂ ਦੇ ਲਿਹਾਜ਼ ਨਾਲ ਤਾਰ ਵਾਲੀ ਮਸ਼ੀਨ ਅਤੇ ਬੈਟਰੀ ਵਾਲੀ ਮਸ਼ੀਨ ਵਿਚਕਾਰ ਚੋਣ ਕਰਨਾ ਅਹਿਮ ਹੈ। ਤਾਰ ਵਾਲਾ ਯੂਨਿਟ ਸਿੱਧਾ ਕੰਧ ਦੇ ਪਲੱਗ ਵਿੱਚ ਲੱਗਦਾ ਹੈ ਅਤੇ ਬਿਨਾਂ ਰੁਕੇ ਲਗਾਤਾਰ ਪਾਵਰ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ। ਪਰ ਇਸ ਦੀ ਲੰਬੀ ਤਾਰ ਹੱਥ ਦੀ ਹਰਕਤ ਵਿੱਚ ਰੁਕਾਵਟ ਬਣ ਸਕਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਨਹੁੰ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕੱਟ ਲੱਗਣ ਦਾ ਖ਼ਤਰਾ ਰਹਿੰਦਾ ਹੈ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Cordless models featuring lithium-ion batteries rechargeable via standard USB connections have surged in popularity. They allow comfortable grooming on a sofa or at a dressing table without trailing cables. The trade-off lies in battery degradation over time and occasional drops in rotational torque as the charge runs low. For basic fortnightly shaping, a lightweight cordless wand represents an accessible, clutter-free choice for domestic routines.",
+      "hi": "यूएसबी से चार्ज होने वाले कॉर्डलेस मॉडल आजकल बहुत लोकप्रिय हैं। इन्हें सोफे या ड्रेसिंग टेबल पर बैठकर आसानी से इस्तेमाल किया जा सकता है। समय के साथ इनकी बैटरी की क्षमता कुछ कम हो सकती है, लेकिन पखवाड़े में एक बार सामान्य देखभाल के लिए यह एक हल्का और बेहतरीन विकल्प है।",
+      "pa": "ਦੂਜੇ ਪਾਸੇ, USB ਨਾਲ ਚਾਰਜ ਹੋਣ ਵਾਲੇ ਬਿਨਾਂ ਤਾਰ ਵਾਲੇ ਮਾਡਲ ਅੱਜਕੱਲ੍ਹ ਕਾਫ਼ੀ ਪਸੰਦ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ। ਇਹਨਾਂ ਨੂੰ ਬੈਠਕ ਜਾਂ ਸ਼ੀਸ਼ੇ ਅੱਗੇ ਬੈਠ ਕੇ ਬੜੀ ਆਸਾਨੀ ਨਾਲ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਹਾਲਾਂਕਿ, ਸਮੇਂ ਦੇ ਨਾਲ ਇਹਨਾਂ ਦੀ ਬੈਟਰੀ ਕਮਜ਼ੋਰ ਹੋ ਸਕਦੀ ਹੈ। ਫਿਰ ਵੀ, ਹਰ ਦੋ ਹਫ਼ਤਿਆਂ ਬਾਅਦ ਆਮ ਸਫ਼ਾਈ ਲਈ ਹਲਕਾ ਰੀਚਾਰਜ ਹੋਣ ਵਾਲਾ ਟੂਲ ਘਰ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਰਹਿੰਦਾ ਹੈ।"
+     }
+    },
+    {
+     "ol": [
+      {
+       "en": "Examine your grooming space to confirm whether a nearby three-pin plug is accessible without stretching cables across walkways.",
+       "hi": "जांचें कि आपके बैठने के स्थान के पास तीन-पिन वाला प्लग आसानी से उपलब्ध है या नहीं।",
+       "pa": "ਆਪਣੇ ਕਮਰੇ ਵਿੱਚ ਦੇਖੋ ਕਿ ਕੀ ਬੈਠਣ ਵਾਲੀ ਥਾਂ ਦੇ ਨੇੜੇ ਕੋਈ ਤਿੰਨ-ਪਿੰਨ ਵਾਲਾ ਪਲੱਗ ਮੌਜੂਦ ਹੈ।"
+      },
+      {
+       "en": "Check battery capacity specifications, aiming for at least two hours of continuous operation on a single complete charge.",
+       "hi": "बैटरी की क्षमता देखें ताकि एक बार चार्ज करने पर यह कम से कम दो घंटे तक चल सके।",
+       "pa": "ਬੈਟਰੀ ਦੀ ਜਾਂਚ ਕਰੋ ਕਿ ਉਹ ਇੱਕ ਵਾਰ ਪੂਰਾ ਚਾਰਜ ਹੋਣ 'ਤੇ ਘੱਟੋ-ਘੱਟ ਦੋ ਘੰਟੇ ਚੱਲ ਸਕੇ।"
+      },
+      {
+       "en": "Assess whether the handpiece feels balanced in your palm, ensuring the internal battery does not make the top end heavy.",
+       "hi": "उपकरण को हाथ में पकड़कर देखें कि उसका वजन संतुलित है और हाथ में भारी तो नहीं लग रहा।",
+       "pa": "ਮਸ਼ੀਨ ਨੂੰ ਹੱਥ ਵਿੱਚ ਫੜ ਕੇ ਦੇਖੋ ਕਿ ਉਸਦਾ ਭਾਰ ਬਹੁਤ ਜ਼ਿਆਦਾ ਤਾਂ ਨਹੀਂ ਹੈ।"
+      }
+     ]
+    },
+    {
+     "h2": {
+      "en": "Drill Bit Attachments and Core Material Quality",
+      "hi": "ड्रिल बिट्स और सामग्री की गुणवत्ता",
+      "pa": "ਡ੍ਰਿਲ ਬਿੱਟ ਅਤੇ ਸਮੱਗਰੀ ਦੀ ਗੁਣਵੱਤਾ"
+     }
+    },
+    {
+     "p": {
+      "en": "A reliable home manicure kit must feature standardised chuck sizes, almost universally measuring 2.35 millimetres (three thirty-seconds of an inch). This international standard ensures that you can purchase replacement bits from any reputable British beauty supplier once original parts wear down. Avoid proprietary locking mechanisms that force you to buy expensive branded refills from a single vendor.",
+      "hi": "एक अच्छे घरेलू उपकरण में मानक आकार (2.35 मिमी या 3/32 इंच) के बिट्स लगने चाहिए। इस मानक आकार का लाभ यह है कि बिट्स के घिस जाने पर आप किसी भी स्थानीय दुकान से नए बिट्स खरीद सकते हैं। उन मशीनों से बचें जिनमें केवल विशेष ब्रांड के महंगे अटैचमेंट ही फिट होते हैं।",
+      "pa": "ਇੱਕ ਚੰਗੀ ਮਸ਼ੀਨ ਵਿੱਚ ਸਟੈਂਡਰਡ ਸਾਈਜ਼ (2.35 ਮਿਲੀਮੀਟਰ) ਦੇ ਬਿੱਟ ਲੱਗਣੇ ਚਾਹੀਦੇ ਹਨ। ਇਸ ਮਿਆਰੀ ਆਕਾਰ ਦਾ ਫ਼ਾਇਦਾ ਇਹ ਹੁੰਦਾ ਹੈ ਕਿ ਪੁਰਾਣੇ ਬਿੱਟ ਘਸ ਜਾਣ 'ਤੇ ਤੁਸੀਂ ਕਿਸੇ ਵੀ ਸਥਾਨਕ ਦੁਕਾਨ ਤੋਂ ਆਸਾਨੀ ਨਾਲ ਨਵੇਂ ਬਿੱਟ ਖਰੀਦ ਸਕਦੇ ਹੋ। ਅਜਿਹੀਆਂ ਮਸ਼ੀਨਾਂ ਤੋਂ ਬਚੋ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਖ਼ਾਸ ਕੰਪਨੀ ਦੇ ਮਹਿੰਗੇ ਬਿੱਟ ਹੀ ਫਿੱਟ ਹੁੰਦੇ ਹਨ।"
+     }
+    },
+    {
+     "p": {
+      "en": "The material composition of the included bits directly influences cutting efficiency, vibration, and thermal dispersion. Understanding these distinctions ensures you do not inadvertently thin your natural keratin plates during routine upkeep.",
+      "hi": "बिट्स की सामग्री सफाई और नाखूनों की सुरक्षा पर सीधा असर डालती है। सही सामग्री का ज्ञान आपको नाखूनों को नुकसान से बचाने में मदद करेगा।",
+      "pa": "ਬਿੱਟ ਕਿਸ ਧਾਤ ਦੇ ਬਣੇ ਹਨ, ਇਸ ਨਾਲ ਸਫ਼ਾਈ ਦੀ ਗੁਣਵੱਤਾ ਅਤੇ ਗਰਮੀ ਦੇ ਨਿਕਾਸ 'ਤੇ ਅਸਰ ਪੈਂਦਾ ਹੈ। ਸਹੀ ਜਾਣਕਾਰੀ ਨਾਲ ਤੁਸੀਂ ਆਪਣੇ ਨਹੁੰਆਂ ਨੂੰ ਖ਼ਰਾਬ ਹੋਣ ਤੋਂ ਬਚਾ ਸਕਦੇ ਹੋ।"
+     }
+    },
+    {
+     "ul": [
+      {
+       "en": "Ceramic bits: Dissipate friction heat efficiently and run smoothly, making them ideal for individuals sensitive to vibration.",
+       "hi": "सिरेमिक बिट्स: यह घर्षण की गर्मी को तेजी से कम करते हैं और संवेदनशील नाखूनों के लिए बहुत अच्छे हैं।",
+       "pa": "ਸਿਰੇਮਿਕ ਬਿੱਟ: ਇਹ ਰਗੜ ਨਾਲ ਪੈਦਾ ਹੋਈ ਗਰਮੀ ਨੂੰ ਜਲਦੀ ਬਾਹਰ ਕੱਢਦੇ ਹਨ ਅਤੇ ਕੰਬਣੀ ਘੱਟ ਕਰਦੇ ਹਨ।"
+      },
+      {
+       "en": "Diamond and sapphire heads: Excellent for precision work around hardened lateral folds and delicate cuticles without tearing living skin.",
+       "hi": "डायमंड और नीलम बिट्स: त्वचा को नुकसान पहुँचाए बिना किनारों की बारीक सफाई के लिए बेहतरीन हैं।",
+       "pa": "ਡਾਇਮੰਡ ਅਤੇ ਨੀਲਮ ਹੈੱਡ: ਚਮੜੀ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਏ ਬਿਨਾਂ ਨਹੁੰਆਂ ਦੇ ਕਿਨਾਰਿਆਂ ਦੀ ਬਾਰੀਕ ਸਫ਼ਾਈ ਲਈ ਵਧੀਆ ਹਨ।"
+      },
+      {
+       "en": "Mandrel with disposable sanding bands: Fine grit paper bands provide hygienic smoothing, but they must be discarded after every single session.",
+       "hi": "सैंडिंग बैंड: पेपर आधारित यह बैंड बहुत उपयोगी हैं, लेकिन इन्हें हर उपयोग के बाद फेंक देना चाहिए।",
+       "pa": "ਸੈਂਡਿੰਗ ਬੈਂਡ: ਕਾਗਜ਼ ਦੇ ਬਣੇ ਇਹ ਬੈਂਡ ਬਹੁਤ ਵਧੀਆ ਹੁੰਦੇ ਹਨ ਪਰ ਇਹਨਾਂ ਨੂੰ ਇੱਕ ਵਾਰ ਵਰਤ ਕੇ ਸੁੱਟ ਦੇਣਾ ਚਾਹੀਦਾ ਹੈ।"
+      },
+      {
+       "en": "Tungsten carbide cutters: Highly durable metal bits meant for rapid debulking, which are unsuitable for inexperienced users working on bare natural nails.",
+       "hi": "टंगस्टन कार्बाइड बिट्स: यह बहुत सख्त धातु के होते हैं और नए उपयोगकर्ताओं को प्राकृतिक नाखूनों पर इनसे बचना चाहिए।",
+       "pa": "ਟੰਗਸਟਨ ਕਾਰਬਾਈਡ ਬਿੱਟ: ਇਹ ਸਖ਼ਤ ਧਾਤ ਦੇ ਬਿੱਟ ਹੁੰਦੇ ਹਨ ਅਤੇ ਨਵੇਂ ਸਿੱਖਣ ਵਾਲਿਆਂ ਨੂੰ ਇਹਨਾਂ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕਰਨੀ ਚਾਹੀਦੀ।"
+      }
+     ]
+    },
+    {
+     "h2": {
+      "en": "Vibration, Ergonomics, and Hand Comfort",
+      "hi": "कंपन, एर्गोनॉमिक्स और हाथ का आराम",
+      "pa": "ਕੰਬਣੀ, ਬਣਤਰ ਅਤੇ ਹੱਥਾਂ ਦਾ ਆਰਾਮ"
+     }
+    },
+    {
+     "p": {
+      "en": "Vibration transfer is an often overlooked factor in entry-level nail appliances. Inexpensive units built with unshielded direct-drive motors send pronounced micro-vibrations directly into your fingers, wrists, and forearm tendons. Over twenty to thirty minutes, this vibration creates muscle fatigue, numbness, and shaky precision, which dramatically increases the likelihood of gouging the nail surface.",
+      "hi": "सस्ते उपकरणों में अत्यधिक कंपन एक बड़ी समस्या होती है। कमजोर मोटर सीधे उंगलियों और कलाई में झटके भेजती है। बीस मिनट के उपयोग के बाद हाथ सुन्न होने लगते हैं और पकड़ कमजोर हो जाती है, जिससे नाखून की सतह खराब होने का खतरा रहता है।",
+      "pa": "ਸਸਤੀਆਂ ਮਸ਼ੀਨਾਂ ਵਿੱਚ ਕੰਬਣੀ (ਵਾਈਬ੍ਰੇਸ਼ਨ) ਇੱਕ ਵੱਡੀ ਸਮੱਸਿਆ ਹੁੰਦੀ ਹੈ। ਜਿਨ੍ਹਾਂ ਯੂਨਿਟਾਂ ਵਿੱਚ ਸਸਤੀਆਂ ਮੋਟਰਾਂ ਹੁੰਦੀਆਂ ਹਨ, ਉਹ ਉਂਗਲਾਂ ਅਤੇ ਗੁੱਟ ਵਿੱਚ ਤੇਜ਼ ਝਟਕੇ ਭੇਜਦੀਆਂ ਹਨ। ਲਗਾਤਾਰ ਵੀਹ ਮਿੰਟ ਵਰਤਣ ਤੋਂ ਬਾਅਦ ਹੱਥ ਸੁੰਨ ਹੋਣ ਲੱਗ ਪੈਂਦੇ ਹਨ ਅਤੇ ਪਕੜ ਢਿੱਲੀ ਪੈ ਜਾਂਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਨਹੁੰ 'ਤੇ ਗ਼ਲਤ ਨਿਸ਼ਾਨ ਪੈਣ ਦਾ ਖ਼ਤਰਾ ਵਧ ਜਾਂਦਾ ਹੈ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Ergonomic designs incorporate dampening internal mounts and slender, contoured barrels that facilitate a natural pen-like grip. A lighter handpiece weighing under 150 grams allows fluid circular sweeps around curves. Look also for bi-directional rotation switches, which let both right-handed and left-handed individuals guide the rotating bit away from skin barriers smoothly.",
+      "hi": "उचित बनावट वाले उपकरण कंपन को सोख लेते हैं और पेन की तरह हाथ में फिट बैठते हैं। 150 ग्राम से कम वजन वाला उपकरण उपयोग में बेहद आसान होता है। इसके अलावा, दोनों दिशाओं में घूमने वाले स्विच से दाएं और बाएं दोनों हाथों से काम करना सरल हो जाता है।",
+      "pa": "ਸਹੀ ਬਣਤਰ ਵਾਲੇ ਉਪਕਰਣ ਕੰਬਣੀ ਨੂੰ ਸੋਖ ਲੈਂਦੇ ਹਨ ਅਤੇ ਕਲਮ ਵਾਂਗ ਹੱਥ ਵਿੱਚ ਆਰਾਮ ਨਾਲ ਫਿੱਟ ਹੋ ਜਾਂਦੇ ਹਨ। 150 ਗ੍ਰਾਮ ਤੋਂ ਘੱਟ ਭਾਰ ਵਾਲੀ ਮਸ਼ੀਨ ਨਾਲ ਕੰਮ ਕਰਨਾ ਬਹੁਤ ਸੁਖਾਲਾ ਹੁੰਦਾ ਹੈ। ਇਸ ਤੋਂ ਇਲਾਵਾ, ਦੋਵੇਂ ਪਾਸੇ ਘੁੰਮਣ ਵਾਲੇ (ਰਿਵਰਸ ਅਤੇ ਫਾਰਵਰਡ) ਸਵਿੱਚ ਨਾਲ ਸੱਜੇ ਅਤੇ ਖੱਬੇ ਦੋਵਾਂ ਹੱਥਾਂ ਨਾਲ ਕੰਮ ਕਰਨਾ ਸੌਖਾ ਹੋ ਜਾਂਦਾ ਹੈ।"
+     }
+    },
+    {
+     "h2": {
+      "en": "Trade-offs and When a Cheaper Device Is Adequate",
+      "hi": "सस्ता विकल्प कब पर्याप्त होता है?",
+      "pa": "ਸਸਤੇ ਵਿਕਲਪ ਕਦੋਂ ਕਾਫ਼ੀ ਹੁੰਦੇ ਹਨ?"
+     }
+    },
+    {
+     "p": {
+      "en": "Top-tier electric manicure stations equipped with brushless motors, digital RPM readouts, and foot pedal controls can cost well over one hundred pounds. For someone maintaining natural fingernails once every couple of weeks, investing in such elaborate hardware is entirely unnecessary. A modest, mid-priced cordless wand costing under thirty pounds will reliably trim edges, clean dry cuticles, and smooth winter ridges with equal precision.",
+      "hi": "डिजिटल स्क्रीन और पेडल वाली पेशेवर मशीनें काफी महंगी आती हैं। लेकिन यदि आप महीने में केवल दो बार अपने प्राकृतिक नाखून साफ करते हैं, तो इतना खर्च करने की आवश्यकता नहीं है। तीस पाउंड से कम कीमत का एक सामान्य रिचार्जेबल उपकरण भी घर पर बेहतरीन परिणाम दे सकता है।",
+      "pa": "ਡਿਜੀਟਲ ਸਕ੍ਰੀਨ ਅਤੇ ਪੈਰਾਂ ਵਾਲੇ ਪੈਡਲ ਵਾਲੀਆਂ ਵੱਡੀਆਂ ਮਸ਼ੀਨਾਂ ਬਹੁਤ ਮਹਿੰਗੀਆਂ ਮਿਲਦੀਆਂ ਹਨ। ਪਰ ਜੇਕਰ ਤੁਸੀਂ ਮਹੀਨੇ ਵਿੱਚ ਦੋ ਵਾਰ ਸਿਰਫ਼ ਆਪਣੇ ਕੁਦਰਤੀ ਨਹੁੰ ਸਾਫ਼ ਕਰਨੇ ਹਨ, ਤਾਂ ਇੰਨਾ ਖ਼ਰਚਾ ਕਰਨ ਦੀ ਬਿਲਕੁਲ ਲੋੜ ਨਹੀਂ ਹੈ। ਤੀਹ ਪੌਂਡ ਤੋਂ ਘੱਟ ਕੀਮਤ ਵਾਲੀ ਇੱਕ ਸਾਧਾਰਨ ਰੀਚਾਰਜ ਹੋਣ ਵਾਲੀ ਮਸ਼ੀਨ ਵੀ ਘਰ ਵਿੱਚ ਵਧੀਆ ਨਤੀਜੇ ਦੇ ਸਕਦੀ ਹੈ।"
+     }
+    },
+    {
+     "p": {
+      "en": "The primary trade-off with lower-priced units is motor lifespan and inability to grind down dense salon-applied acrylic enhancements. If your grooming routine centres strictly on neatening natural nails, managing dry toe margins, and refining cuticles, paying extra for industrial-level speed and steel construction delivers virtually no tangible benefit for day-to-day beauty regimens.",
+      "hi": "सस्ते मॉडल की सीमा केवल यह है कि वे सैलून जैसे सख्त कृत्रिम नाखूनों को तेजी से नहीं काट सकते। यदि आपका उद्देश्य केवल प्राकृतिक नाखूनों को सुंदर बनाना और सूखी त्वचा हटाना है, तो महंगे उपकरणों पर खर्च करने का कोई औचित्य नहीं है।",
+      "pa": "ਸਸਤੀ ਮਸ਼ੀਨ ਦੀ ਕਮੀ ਸਿਰਫ਼ ਇਹ ਹੁੰਦੀ ਹੈ ਕਿ ਉਹ ਸੈਲੂਨ ਵਰਗੇ ਬਹੁਤ ਸਖ਼ਤ ਨਕਲੀ ਨਹੁੰ ਕੱਟਣ ਲਈ ਨਹੀਂ ਹੁੰਦੀ। ਜੇ ਤੁਹਾਡਾ ਮਕਸਦ ਸਿਰਫ਼ ਕੁਦਰਤੀ ਨਹੁੰਆਂ ਨੂੰ ਤਰਾਸ਼ਣਾ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਸੁੱਕੀ ਚਮੜੀ ਸਾਫ਼ ਕਰਨਾ ਹੈ, ਤਾਂ ਮਹਿੰਗੇ ਉਦਯੋਗਿਕ ਮਾਡਲਾਂ ਪਿੱਛੇ ਪੈਸੇ ਖ਼ਰਚਣ ਦਾ ਕੋਈ ਲਾਭ ਨਹੀਂ ਹੈ।"
+     }
+    },
+    {
+     "h2": {
+      "en": "Common Myths versus Realities",
+      "hi": "आम मिथक और वास्तविकता",
+      "pa": "ਆਮ ਭੁਲੇਖੇ ਅਤੇ ਅਸਲੀਅਤ"
+     }
+    },
+    {
+     "p": {
+      "en": "A persistent myth surrounding electric nail files is that they inevitably thin, weaken, and ruin your natural nails over time. The reality is that user technique, not the motor itself, causes structural distress. Keeping a high-speed bit stationary on one spot creates friction rings that grind through the protective keratin layers. With light sweeps and low speeds, electric files cause far less physical trauma than blunt, aggressive manual metal boards.",
+      "hi": "एक आम मिथक यह है कि इलेक्ट्रिक फाइल प्राकृतिक नाखूनों को हमेशा कमजोर और पतला कर देती है। वास्तविकता यह है कि गलत तकनीक से नुकसान होता है, मशीन से नहीं। यदि तेज गति पर टूल को एक ही जगह रखा जाए तभी नाखून घिसते हैं। हल्के हाथों से कम गति पर चलाने पर यह सामान्य फाइलों की तुलना में अधिक सुरक्षित होती है।",
+      "pa": "ਇੱਕ ਵੱਡਾ ਭਰਮ ਇਹ ਹੈ ਕਿ ਇਲੈਕਟ੍ਰਿਕ ਫਾਈਲ ਦੀ ਵਰਤੋਂ ਨਾਲ ਨਹੁੰ ਹਮੇਸ਼ਾ ਪਤਲੇ ਅਤੇ ਕਮਜ਼ੋਰ ਹੋ ਜਾਂਦੇ ਹਨ। ਅਸਲੀਅਤ ਇਹ ਹੈ ਕਿ ਗ਼ਲਤ ਤਰੀਕੇ ਨਾਲ ਵਰਤਣ ਕਰਕੇ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ, ਮਸ਼ੀਨ ਕਰਕੇ ਨਹੀਂ। ਜੇਕਰ ਤੇਜ਼ ਸਪੀਡ 'ਤੇ ਮਸ਼ੀਨ ਨੂੰ ਇੱਕੋ ਥਾਂ ਰੱਖਿਆ ਜਾਵੇ ਤਾਂ ਹੀ ਨਹੁੰ ਘਸਦੇ ਹਨ। ਹਲਕੇ ਹੱਥਾਂ ਨਾਲ ਹੌਲੀ ਸਪੀਡ 'ਤੇ ਚਲਾਉਣ ਨਾਲ ਇਹ ਸਾਧਾਰਨ ਰੇਤੀਆਂ ਨਾਲੋਂ ਕਿਤੇ ਜ਼ਿਆਦਾ ਸੁਰੱਖਿਅਤ ਸਾਬਤ ਹੁੰਦੀ ਹੈ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Another widespread misconception suggests that electric files can safely grind away live cuticles down to the proximal nail fold. The eponychium and cuticle form a vital biological seal that shields your matrix from airborne pathogens and household water exposure. Using sharp electric bits to carve away this living tissue creates micro-tears that invite bacterial and fungal complications.",
+      "hi": "दूसरा भ्रम यह है कि इससे नाखूनों के पीछे की जीवित त्वचा (क्यूटिकल) को पूरी तरह हटा देना चाहिए। क्यूटिकल एक प्राकृतिक सुरक्षा कवच है जो नाखूनों को संक्रमण और पानी से बचाता है। इसे मशीन से ज्यादा छीलने से बैक्टीरिया और फंगल इन्फेक्शन का खतरा बढ़ जाता है।",
+      "pa": "ਦੂਜਾ ਭੁਲੇਖਾ ਇਹ ਹੈ ਕਿ ਇਸ ਨਾਲ ਨਹੁੰਆਂ ਦੇ ਪਿਛਲੇ ਹਿੱਸੇ ਦੀ ਚਮੜੀ (ਕਿਊਟੀਕਲ) ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਕੱਟ ਦੇਣਾ ਚਾਹੀਦਾ ਹੈ। ਇਹ ਚਮੜੀ ਇੱਕ ਕੁਦਰਤੀ ਪਰਦਾ ਹੈ ਜੋ ਨਹੁੰਆਂ ਨੂੰ ਕੀਟਾਣੂਆਂ ਅਤੇ ਪਾਣੀ ਤੋਂ ਬਚਾਉਂਦੀ ਹੈ। ਇਸ ਨੂੰ ਤੇਜ਼ ਮਸ਼ੀਨ ਨਾਲ ਜ਼ਿਆਦਾ ਛਿੱਲਣ ਨਾਲ ਇਨਫੈਕਸ਼ਨ ਦਾ ਖ਼ਤਰਾ ਬਹੁਤ ਵਧ ਜਾਂਦਾ ਹੈ।"
+     }
+    },
+    {
+     "h2": {
+      "en": "Hygiene and When to See a Doctor",
+      "hi": "स्वच्छता और डॉक्टर को कब दिखाना है",
+      "pa": "ਸਫ਼ਾਈ ਅਤੇ ਡਾਕਟਰ ਨੂੰ ਕਦੋਂ ਦਿਖਾਉਣਾ ਹੈ"
+     }
+    },
+    {
+     "p": {
+      "en": "Sharing electric nail bits among family members without thorough disinfection is a common conduit for spreading viral warts and fungal infections. Clean all metal and ceramic bits with warm soapy water and a soft nylon brush after every use, followed by soaking in an approved surgical spirit disinfectant. Never immerse motorized handpieces or charging ports in water.",
+      "hi": "परिवार के सदस्यों के साथ बिना साफ किए एक ही बिट साझा करने से फंगल संक्रमण फैल सकता है। हर उपयोग के बाद धातु और सिरेमिक बिट्स को साबुन के पानी और ब्रश से धोएं और कीटाणुरहित करें। मोटर या चार्जिंग पोर्ट को कभी भी पानी में न डालें।",
+      "pa": "ਪਰਿਵਾਰ ਦੇ ਮੈਂਬਰਾਂ ਨਾਲ ਬਿਨਾਂ ਸਾਫ਼ ਕੀਤੇ ਇੱਕੋ ਬਿੱਟ ਵਰਤਣ ਨਾਲ ਫੰਗਲ ਇਨਫੈਕਸ਼ਨ ਫੈਲ ਸਕਦੀ ਹੈ। ਹਰ ਵਰਤੋਂ ਤੋਂ ਬਾਅਦ ਧਾਤ ਅਤੇ ਸਿਰੇਮਿਕ ਬਿੱਟਾਂ ਨੂੰ ਕੋਸੇ ਸਾਬਣ ਵਾਲੇ ਪਾਣੀ ਨਾਲ ਧੋਵੋ ਅਤੇ ਡਿਸਇਨਫੈਕਟੈਂਟ ਨਾਲ ਸਾਫ਼ ਕਰੋ। ਮਸ਼ੀਨ ਦੀ ਮੋਟਰ ਜਾਂ ਚਾਰਜਿੰਗ ਪੁਆਇੰਟ ਨੂੰ ਕਦੇ ਵੀ ਪਾਣੀ ਵਿੱਚ ਨਾ ਡੋਬੋ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Electric tools should never be used as a treatment device for diseased or painful nail structures. If you observe dark brown streaks, yellowish crumbly thickening, persistent throbbing, swelling, or liquid discharge around the nail perimeter, pause all mechanical filing immediately. Schedule an appointment with an NHS GP or a registered HCPC podiatrist for an accurate clinical assessment and targeted advice.",
+      "hi": "यह उपकरण किसी बीमारी या दर्द वाले नाखूनों के इलाज के लिए नहीं हैं। यदि नाखूनों पर पीली या काली धारियां दिखें, नाखून मोटे होकर टूटने लगें, या आसपास सूजन और दर्द हो, तो तुरंत उपयोग बंद करें। उचित सलाह के लिए एनएचएस जीपी या पोडियाट्रिस्ट से संपर्क करें।",
+      "pa": "ਇਹ ਸੰਦ ਕਿਸੇ ਬਿਮਾਰੀ ਵਾਲੇ ਜਾਂ ਦਰਦ ਕਰਦੇ ਨਹੁੰਆਂ ਦੇ ਇਲਾਜ ਲਈ ਨਹੀਂ ਹਨ। ਜੇਕਰ ਤੁਹਾਡੇ ਨਹੁੰਆਂ 'ਤੇ ਕਾਲੀਆਂ ਜਾਂ ਪੀਲੀਆਂ ਧਾਰੀਆਂ ਦਿਖਾਈ ਦੇਣ, ਨਹੁੰ ਮੋਟੇ ਹੋ ਕੇ ਭੁਰਨ ਲੱਗਣ, ਜਾਂ ਆਲੇ-ਦੁਆਲੇ ਸੋਜ ਅਤੇ ਪੀਕ ਪੈ ਜਾਵੇ, ਤਾਂ ਮਸ਼ੀਨ ਦੀ ਵਰਤੋਂ ਤੁਰੰਤ ਬੰਦ ਕਰੋ। ਸਹੀ ਜਾਂਚ ਲਈ NHS ਦੇ ਜੀਪੀ ਜਾਂ ਮਾਹਰ ਡਾਕਟਰ ਨੂੰ ਦਿਖਾਓ।"
+     }
+    },
+    {
+     "p": {
+      "en": "Selecting the right electric nail file comes down to understanding your specific grooming goals, maintaining sensible rotational speeds, and respecting your skin's natural barriers. By prioritising smooth motor control, ergonomic balance, and replaceable standard bits, you can enjoy tidy, resilient nails throughout the British seasons from the comfort of your home.",
+      "hi": "सही इलेक्ट्रिक नेल फाइल का चयन आपकी जरूरत, सुरक्षित गति और त्वचा की देखभाल पर निर्भर करता है। सही तकनीक अपनाकर आप घर पर ही सुरक्षित तरीके से स्वस्थ और आकर्षक नाखून पा सकते हैं।",
+      "pa": "ਸਹੀ ਇਲੈਕਟ੍ਰਿਕ ਨਹੁੰ ਫਾਈਲ ਦੀ ਚੋਣ ਤੁਹਾਡੀ ਨਿੱਜੀ ਲੋੜ, ਹਲਕੀ ਰਫ਼ਤਾਰ ਅਤੇ ਚਮੜੀ ਦੀ ਸੁਰੱਖਿਆ 'ਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ। ਚੰਗੇ ਮਾਡਲ ਅਤੇ ਸਹੀ ਤਰੀਕੇ ਦੀ ਵਰਤੋਂ ਨਾਲ ਤੁਸੀਂ ਘਰ ਬੈਠੇ ਹੀ ਆਪਣੇ ਨਹੁੰਆਂ ਨੂੰ ਮਜ਼ਬੂਤ ਅਤੇ ਸੁੰਦਰ ਬਣਾ ਕੇ ਰੱਖ ਸਕਦੇ ਹੋ।"
+     }
+    },
+    {
+     "tip": {
+      "en": "Always angle your electric file parallel to the nail plate and maintain constant gliding motions; lingering in one spot for even two seconds can cause friction burns.",
+      "hi": "इलेक्ट्रिक फाइल को हमेशा नाखून की सतह के समानांतर रखें और लगातार हिलाते रहें; एक ही स्थान पर दो सेकंड भी रुकने से जलन हो सकती है।",
+      "pa": "ਇਲੈਕਟ੍ਰਿਕ ਫਾਈਲ ਨੂੰ ਹਮੇਸ਼ਾ ਨਹੁੰ ਦੇ ਬਰਾਬਰ ਸਮਤਲ ਰੱਖੋ ਅਤੇ ਲਗਾਤਾਰ ਹਿਲਾਉਂਦੇ ਰਹੋ; ਇੱਕੋ ਥਾਂ ਦੋ ਸਕਿੰਟ ਵੀ ਰੁਕਣ ਨਾਲ ਨਹੁੰ ਸੜ ਸਕਦਾ ਹੈ।"
+     }
+    }
+   ],
+   "date": "2026-12-10",
+   "slug": "electric-nail-file-buying-guide-uk-2026-12-10-evening",
+   "image": "nail-drill-low-rpm-cover",
+   "title": {
+    "en": "Electric Nail File Buying Guide: UK Home Manicure Tips",
+    "hi": "Electric Nail File Buying Guide: यूके घरेलू मैनीक्योर गाइड",
+    "pa": "Electric Nail File Buying Guide: ਘਰੇਲੂ ਮੈਨੀਕਿਓਰ ਲਈ ਸਹੀ ਸਲਾਹ"
+   },
+   "author": {
+    "en": "PrimezNews Health Desk",
+    "hi": "PrimezNews Health Desk",
+    "pa": "PrimezNews Health Desk"
+   },
+   "points": [
+    {
+     "en": "Select variable speed devices with low baseline RPM settings to protect natural nail beds from friction thinning.",
+     "hi": "प्राकृतिक नाखूनों को घर्षण और पतलेपन से बचाने के लिए कम आरपीएम गति वाले उपकरणों का चयन करें।",
+     "pa": "ਕੁਦਰਤੀ ਨਹੁੰਆਂ ਨੂੰ ਰਗੜ ਅਤੇ ਕਮਜ਼ੋਰੀ ਤੋਂ ਬਚਾਉਣ ਲਈ ਘੱਟ RPM ਸਪੀਡ ਵਾਲੇ ਯੰਤਰ ਦੀ ਚੋਣ ਕਰੋ।"
+    },
+    {
+     "en": "Evaluate whether cordless portability matches your lifestyle better than uninterrupted mains-powered torque.",
+     "hi": "मूल्यांकन करें कि आपकी दिनचर्या के लिए वायरलेस पोर्टेबिलिटी बेहतर है या निरंतर बिजली वाला कॉर्डेड मॉडल।",
+     "pa": "ਦੇਖੋ ਕਿ ਤੁਹਾਡੀ ਜੀਵਨ ਸ਼ੈਲੀ ਲਈ ਪੋਰਟੇਬਲ ਬੈਟਰੀ ਮਾਡਲ ਬਿਹਤਰ ਹੈ ਜਾਂ ਲਗਾਤਾਰ ਚੱਲਣ ਵਾਲਾ ਤਾਰ ਵਾਲਾ ਮਾਡਲ।"
+    },
+    {
+     "en": "Inspect nail health regularly and consult an NHS GP or podiatrist if persistent discoloration, pain, or inflammation occurs.",
+     "hi": "नाखूनों के स्वास्थ्य पर नजर रखें और दर्द, सूजन या रंग बदलने पर तुरंत एनएचएस डॉक्टर से परामर्श लें।",
+     "pa": "ਨਹੁੰਆਂ ਦੀ ਸਿਹਤ 'ਤੇ ਨਜ਼ਰ ਰੱਖੋ ਅਤੇ ਜੇਕਰ ਦਰਦ, ਸੋਜ ਜਾਂ ਰੰਗ ਬਦਲਣ ਦੀ ਸਮੱਸਿਆ ਹੋਵੇ ਤਾਂ NHS ਡਾਕਟਰ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।"
+    }
+   ],
+   "excerpt": {
+    "en": "Read our electric nail file buying guide to discover how to pick the right home manicure tool safely in the UK without overspending or damaging natural nails.",
+    "hi": "हमारी electric nail file buying guide पढ़ें और जानें कि यूके में प्राकृतिक नाखूनों को नुकसान पहुँचाए बिना सही मैनीक्योर टूल कैसे चुनें।",
+    "pa": "ਸਾਡੀ electric nail file buying guide ਪੜ੍ਹੋ ਅਤੇ ਜਾਣੋ ਕਿ ਯੂਕੇ ਵਿੱਚ ਕੁਦਰਤੀ ਨਹੁੰਆਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਏ ਬਿਨਾਂ ਘਰ ਲਈ ਸਹੀ ਟੂਲ ਕਿਵੇਂ ਚੁਣਨਾ ਹੈ।"
+   },
+   "keyword": "electric nail file buying guide",
+   "minutes": 6,
+   "keywords": [
+    "electric nail file buying guide",
+    "home nail drill uk",
+    "best e file for natural nails",
+    "cordless nail drill features",
+    "electric manicure set uk"
+   ],
+   "target_country": "United Kingdom",
+   "first_public_date": "2026-12-11"
+  },
+  {
+   "faq": [
+    {
+     "a": {
       "en": "Most quality thermal bags keep chilled food under four degrees Celsius for about four to six hours when paired with a frozen gel pack. Without ice packs, the safe cold window drops significantly to under two hours.",
       "hi": "अच्छी गुणवत्ता वाले थर्मल बैग फ्रोजन जेल पैक के साथ ठंडे भोजन को चार से छह घंटे तक चार डिग्री सेल्सियस से नीचे रखते हैं। बिना आइस पैक के यह समय घटकर दो घंटे से भी कम रह जाता है।",
       "pa": "ਜ਼ਿਆਦਾਤਰ ਚੰਗੇ ਥਰਮਲ ਬੈਗ ਜੰਮੇ ਹੋਏ ਜੈੱਲ ਪੈਕ ਨਾਲ ਠੰਢੇ ਖਾਣੇ ਨੂੰ ਚਾਰ ਡਿਗਰੀ ਸੈਲਸੀਅਸ ਤੋਂ ਹੇਠਾਂ ਚਾਰ ਤੋਂ ਛੇ ਘੰਟੇ ਰੱਖਦੇ ਹਨ। ਬਰਫ਼ ਦੇ ਪੈਕ ਤੋਂ ਬਿਨਾਂ ਇਹ ਸਮਾਂ ਘਟ ਕੇ ਦੋ ਘੰਟੇ ਤੋਂ ਵੀ ਘੱਟ ਰਹਿ ਜਾਂਦਾ ਹੈ।"
