@@ -1,0 +1,42 @@
+name: Health blog queue admin (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [inspect, publish]
+        default: inspect
+      match:
+        description: Words that must all appear in the draft
+        required: true
+      image:
+        description: Cover name in assets/images (without .webp), publish only
+        default: ''
+      slot:
+        description: Exact slot, if several drafts match
+        default: ''
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  run:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Queue
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          MODE: ${{ inputs.mode }}
+          MATCH: ${{ inputs.match }}
+          IMAGE: ${{ inputs.image }}
+          SLOT: ${{ inputs.slot }}
+        run: python3 scripts/health_blog_admin.py "$MODE" --match "$MATCH" --image "$IMAGE" --slot "$SLOT"
+      - name: Export now
+        if: inputs.mode == 'publish'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run health-blog-daily.yml --ref main -f slot=export
