@@ -50,3 +50,6 @@ html:is(:lang(hi), :lang(pa)) .pn-compact :is(.pn-quick a:not(:first-child), .pn
  .pn-compact .pn-langs{gap:4px}
  .pn-compact .pn-langs .language{font-size:12px;min-width:38px}
 }
+
+/* District picker removed from the top bar */
+.pn-header .pn-district{display:none}

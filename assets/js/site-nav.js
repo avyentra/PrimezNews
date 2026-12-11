@@ -163,7 +163,7 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
   if (masthead) {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'assets/css/masthead.css?v=3';
+    style.href = 'assets/css/masthead.css?v=4';
     document.head.append(style);
     masthead.classList.add('pn-compact');
     host.classList.add('compact-nav');
@@ -187,7 +187,7 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
   function renderPrimary() {
     if (!quick) return;
     const link = ([url,...names]) => anchor(url,t(...names));
-    quick.replaceChildren(anchor('./','PrimezNews'));
+    quick.replaceChildren();
     const mainItems = [
       [home,'ਹੋਮ','होम','Home'],
       [sections[1][0],...sections[1].slice(1)],
