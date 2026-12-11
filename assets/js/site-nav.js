@@ -197,7 +197,8 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
       [category('Sports'),'ਖੇਡਾਂ','खेल','Sports'],
       [category('National'),'ਦੇਸ਼','देश','India'],
       [category('World'),'ਦੁਨੀਆ','दुनिया','World'],
-      ['nri','NRI ਖ਼ਬਰਾਂ','NRI खबरें','NRI']
+      ['nri','NRI ਖ਼ਬਰਾਂ','NRI खबरें','NRI'],
+      ['dharm','ਧਰਮ','धर्म','Dharm']
     ];
     primary.replaceChildren(...mainItems.map(([url,...names])=>link([url,...names])));
     /* Blog sits in the main bar with its categories (filters on health-blog/ use the URL hash). */
@@ -232,6 +233,7 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
     blog.addEventListener('toggle', () => { if (blog.open) closeGroups(blog); });
     primary.append(blog);
     if(location.pathname === '/' || location.pathname === '/index.html') primary.firstChild.setAttribute('aria-current','page');
+    else { const norm=x=>x.replace(/\.html$|\/$/,''); primary.querySelectorAll(':scope>a[href]').forEach(a=>{ try{ const u=new URL(a.getAttribute('href'),document.baseURI); if(!u.search&&!u.hash&&norm(u.pathname)&&norm(u.pathname)===norm(location.pathname)) a.setAttribute('aria-current','page'); }catch{} }); }
     /* All main destinations are visible once; secondary destinations stay in More. */
   }
   primary.addEventListener('focusout',e=>{if(!primary.contains(e.relatedTarget))closeGroups();});
