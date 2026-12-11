@@ -122,7 +122,7 @@ class MobileLanguageTest(unittest.TestCase):
                         toggle.click();
                         return result;
                     """})
-                    self.assertEqual(nav[:3], ["true", 9, {"en": "Home", "hi": "होम", "pa": "ਮੁੱਖ ਪੰਨਾ"}[lang]])
+                    self.assertEqual(nav[:3], ["true", 10, {"en": "Home", "hi": "होम", "pa": "ਮੁੱਖ ਪੰਨਾ"}[lang]])
                     self.assertGreater(nav[3], 0)
                     self.assertEqual(nav[4], "Agriculture")
                     headings.add(state[3])
@@ -207,7 +207,7 @@ class MobileLanguageTest(unittest.TestCase):
                             toggle.click();
                             return result;
                         }""")
-                        self.assertEqual(nav[:3], ["true", 9, {"en": "Home", "hi": "होम", "pa": "ਮੁੱਖ ਪੰਨਾ"}[lang]])
+                        self.assertEqual(nav[:3], ["true", 10, {"en": "Home", "hi": "होम", "pa": "ਮੁੱਖ ਪੰਨਾ"}[lang]])
                         self.assertGreater(nav[3], 0)
                         self.assertEqual(nav[4], "Agriculture")
                         headings.add(state[3])
