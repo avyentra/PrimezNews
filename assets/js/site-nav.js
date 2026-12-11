@@ -120,7 +120,7 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
 :host(.compact-nav) .live:hover{background:#a90d27}
 :host(.compact-nav) .more,:host(.compact-nav) .search{background:#fff;color:#102747;border:1px solid #d9e0eb;border-radius:8px;min-width:44px;min-height:44px}
 :host(.compact-nav) .more{font-weight:700;padding-inline:13px}
-:host(.compact-nav) .wire,:host(.compact-nav) .market{display:none!important}
+:host(.compact-nav) .market{display:none!important}
 @media(max-width:1280px){
  :host(.compact-nav) nav{gap:12px;padding-inline:18px}
  :host(.compact-nav) .brand img{width:164px}
