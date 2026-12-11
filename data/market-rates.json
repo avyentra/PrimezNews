@@ -1,21 +1,21 @@
 {
   "gold": {
-    "price": 131230.0,
-    "date": "2026-12-10",
+    "price": 131240.0,
+    "date": "2026-12-11",
     "source": "https://www.goodreturns.in/gold-rates/chandigarh.html",
-    "checked": "2026-12-10T13:09+05:30",
-    "prev": 131170.0
+    "checked": "2026-12-11T07:05+05:30",
+    "prev": 131230.0
   },
   "petrol": {
     "price": 101.54,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "https://www.goodreturns.in/petrol-price-in-chandigarh.html",
-    "checked": "2026-12-10T13:09+05:30"
+    "checked": "2026-12-11T07:05+05:30"
   },
   "diesel": {
     "price": 89.47,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "https://www.goodreturns.in/diesel-price-in-chandigarh.html",
-    "checked": "2026-12-10T13:09+05:30"
+    "checked": "2026-12-11T07:05+05:30"
   }
 }
