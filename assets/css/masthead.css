@@ -52,4 +52,4 @@ html:is(:lang(hi), :lang(pa)) .pn-compact :is(.pn-quick a:not(:first-child), .pn
 }
 
 /* District picker removed from the top bar */
-.pn-header .pn-district{display:none}
+.pn-header .pn-district{display:none!important}

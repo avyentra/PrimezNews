@@ -163,7 +163,7 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
   if (masthead) {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'assets/css/masthead.css?v=4';
+    style.href = 'assets/css/masthead.css?v=5';
     document.head.append(style);
     masthead.classList.add('pn-compact');
     host.classList.add('compact-nav');
