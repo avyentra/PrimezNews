@@ -197,8 +197,7 @@ function pnDate(d,lang,short){const ist=new Date(d.getTime()+(d.getTimezoneOffse
       [category('Sports'),'ਖੇਡਾਂ','खेल','Sports'],
       [category('National'),'ਦੇਸ਼','देश','India'],
       [category('World'),'ਦੁਨੀਆ','दुनिया','World'],
-      ['nri','NRI ਖ਼ਬਰਾਂ','NRI खबरें','NRI'],
-      ['videos','ਵੀਡੀਓ','वीडियो','Videos']
+      ['nri','NRI ਖ਼ਬਰਾਂ','NRI खबरें','NRI']
     ];
     primary.replaceChildren(...mainItems.map(([url,...names])=>link([url,...names])));
     /* Blog sits in the main bar with its categories (filters on health-blog/ use the URL hash). */
